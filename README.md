@@ -1,5 +1,7 @@
 # Sistema inteligente de solicitudes de la UDI (ESCOM-IPN)
 
+[![Pruebas](https://github.com/EmilioHerreraRmz/sistema-solicitudes-udi/actions/workflows/pruebas.yml/badge.svg)](https://github.com/EmilioHerreraRmz/sistema-solicitudes-udi/actions/workflows/pruebas.yml)
+
 Trabajo Terminal **27-1-0015** — Escuela Superior de Cómputo, IPN.
 
 Plataforma web en la que alumnos y docentes describen su problema **en lenguaje natural** a un asistente conversacional. El asistente identifica el servicio que necesitan, pide solo los datos que faltan, valida las evidencias y genera un **ticket estructurado** que el personal de la Unidad de Informática atiende desde un tablero.
@@ -76,6 +78,7 @@ Requisitos: Docker Desktop, Python 3.12 y Node.js.
 
 ```powershell
 docker compose up -d                      # PostgreSQL + Mailpit
+.\descargar_modelos.ps1                   # modelos BETO del Release (~220 MB)
 cd backend
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
@@ -91,7 +94,7 @@ npm run dev                               # http://localhost:5173
 
 En Windows también puedes usar `Abrir TTR.cmd`, que levanta todo de una vez.
 
-> **Modelos:** los archivos ONNX de BETO (~105 MB cada uno) no están en el repositorio por el límite de tamaño de GitHub. Se regeneran con los scripts de [`ia/`](ia/README.md). Sin ellos, el asistente funciona con Gemini.
+> **Modelos:** los archivos ONNX de BETO (~110 MB cada uno) superan el límite de GitHub para el repositorio, así que se publican en el [Release `modelos-v1`](https://github.com/EmilioHerreraRmz/sistema-solicitudes-udi/releases/tag/modelos-v1). `descargar_modelos.ps1` los baja y verifica su suma SHA-256. Sin ellos, el asistente funciona solo con Gemini. Para entrenarlos desde cero, ver [`ia/`](ia/README.md).
 
 ## Autor
 
