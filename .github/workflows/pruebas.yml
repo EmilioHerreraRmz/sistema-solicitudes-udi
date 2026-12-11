@@ -33,7 +33,7 @@ jobs:
       PGPASSWORD: udi_local_dev
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Cargar esquema, semilla y datos de prueba
         run: |
@@ -50,7 +50,7 @@ jobs:
           mv /tmp/modelos/intencion-modelo.onnx backend/modelos/intencion/modelo.onnx
           mv /tmp/modelos/extractor-modelo.onnx backend/modelos/extractor/modelo.onnx
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -72,9 +72,9 @@ jobs:
         working-directory: frontend
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
           cache: npm
