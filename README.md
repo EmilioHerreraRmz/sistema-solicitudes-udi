@@ -18,7 +18,7 @@ Plataforma web en la que alumnos y docentes describen su problema **en lenguaje 
 
 ## Arquitectura
 
-![Contenedores](documento/figuras/fig_5_02_contenedores.svg)
+<p align="center"><img src="documento/figuras/fig_5_02_contenedores.svg" alt="Diagrama de contenedores" width="760"></p>
 
 - **Frontend:** React 19, TypeScript, Vite, Tailwind CSS 4. Responsivo (móvil y escritorio).
 - **Backend:** FastAPI, SQLAlchemy 2, PostgreSQL 16, JWT, inicio de sesión con Google (SSO).
