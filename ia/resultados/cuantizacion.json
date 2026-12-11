@@ -1,0 +1,29 @@
+{
+  "adoptado": "int8",
+  "fp32": {
+    "tamano_mb": 439.7,
+    "prueba": {
+      "exactitud": 0.9921,
+      "f1_macro": 0.9923,
+      "ms_mediana": 23.24
+    },
+    "dificil": {
+      "exactitud": 0.8684,
+      "f1_macro": 0.8733,
+      "ms_mediana": 11.29
+    }
+  },
+  "int8": {
+    "tamano_mb": 110.7,
+    "prueba": {
+      "exactitud": 0.9921,
+      "f1_macro": 0.9923,
+      "ms_mediana": 12.31
+    },
+    "dificil": {
+      "exactitud": 0.8684,
+      "f1_macro": 0.8733,
+      "ms_mediana": 6.02
+    }
+  }
+}

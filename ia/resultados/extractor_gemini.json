@@ -1,0 +1,2327 @@
+{
+  "hoy": "2026-11-09",
+  "conjuntos": {
+    "prueba": [
+      {
+        "texto": "Hola oigan una duda, ¿será que me pueden prestar una laptop para la clase de Redes con el profesor Pérez mañana de 9 a 11 en el laboratorio 3?",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Redes",
+          "docente": "Pérez",
+          "fecha": "2026-11-10",
+          "hora_inicio": "09:00",
+          "hora_fin": "11:00"
+        },
+        "error": null,
+        "ms": 1060
+      },
+      {
+        "texto": "Oigan necesito una lap de urgencia para hoy a las 7 de la mañana en el salon 2105 porfa",
+        "servicio": "laptop",
+        "datos": {
+          "fecha": "2026-11-09",
+          "hora_inicio": "07:00"
+        },
+        "error": null,
+        "ms": 922
+      },
+      {
+        "texto": "Buenas tardes, ¿me prestan una computadora para Inteligencia Artificial con la maestra Gómez el martes de 14 a 16 horas en el lab 5?",
+        "servicio": "laptop",
+        "datos": {},
+        "error": "Gemini no respondió: ServerError",
+        "ms": 31138
+      },
+      {
+        "texto": "Disculpen la molestia, ¿tendrán una laptop disponible para Bases de Datos con Ramírez el 4 de noviembre a las 11 en la PC 12?",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Bases de Datos",
+          "docente": "Ramírez",
+          "fecha": "2026-11-04",
+          "hora_inicio": "11:00"
+        },
+        "error": null,
+        "ms": 1071
+      },
+      {
+        "texto": "Hola, necesito que me presten una compu urgente para la práctica de Compilación con el profe Soto el 15/11 de 10 a 12 en el edificio 2",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Compilación",
+          "docente": "Soto",
+          "fecha": "2026-11-15",
+          "hora_inicio": "10:00",
+          "hora_fin": "12:00"
+        },
+        "error": null,
+        "ms": 1211
+      },
+      {
+        "texto": "Oigan una duda, ¿me prestan una laptop para la materia de Estructuras de Datos? Es para mañana de 7 a 9",
+        "datos": {
+          "asignatura": "Estructuras de Datos",
+          "fecha": "2026-11-10",
+          "hora_inicio": "07:00",
+          "hora_fin": "09:00"
+        },
+        "error": null,
+        "ms": 803,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Hola buenos días, ¿será que me prestan una máquina para la clase de Sistemas Operativos con López el jueves a las 15 horas en el laboratorio 1?",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Sistemas Operativos",
+          "docente": "López",
+          "fecha": "2026-11-12",
+          "hora_inicio": "15:00"
+        },
+        "error": null,
+        "ms": 792
+      },
+      {
+        "texto": "Ayuda por favor, necesito una laptop para Programación con Morales el viernes de 11 a 13 en el salón 3102",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Programación",
+          "docente": "Morales",
+          "fecha": "2026-11-13",
+          "hora_inicio": "11:00",
+          "hora_fin": "13:00"
+        },
+        "error": null,
+        "ms": 1166
+      },
+      {
+        "texto": "Oigan una pregunta rápida, ¿me prestan una compu para la clase de Arquitectura con Torres el 12 de octubre?",
+        "datos": {
+          "asignatura": "Arquitectura",
+          "docente": "Torres",
+          "fecha": "2026-10-12"
+        },
+        "error": null,
+        "ms": 1251,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Hola, ¿me pueden prestar una laptop para la práctica de Redes 2 con Hernández el próximo lunes a las 8 en el lab 4?",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Redes 2",
+          "docente": "Hernández",
+          "fecha": "2026-11-16",
+          "hora_inicio": "08:00"
+        },
+        "error": null,
+        "ms": 1104
+      },
+      {
+        "texto": "Buenas tardes, ¿tienen alguna laptop para la clase de Visión Artificial con Castillo hoy de 16 a 19 horas?",
+        "datos": {
+          "asignatura": "Visión Artificial",
+          "docente": "Castillo",
+          "fecha": "2026-11-09",
+          "hora_inicio": "16:00",
+          "hora_fin": "19:00"
+        },
+        "error": null,
+        "ms": 946,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Oigan tengo prisa, ¿me prestan una laptop para la clase de Ciberseguridad con Vázquez el miércoles a las 10?",
+        "datos": {
+          "asignatura": "Ciberseguridad",
+          "docente": "Vázquez",
+          "fecha": "2026-11-11",
+          "hora_inicio": "10:00"
+        },
+        "error": null,
+        "ms": 1244,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Hola, ¿será que me prestan una laptop para la materia de Minería de Datos con Mendoza el 20 de noviembre de 12 a 14 en la biblioteca?",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Minería de Datos",
+          "docente": "Mendoza",
+          "fecha": "2026-11-20",
+          "hora_inicio": "12:00",
+          "hora_fin": "14:00"
+        },
+        "error": null,
+        "ms": 1594
+      },
+      {
+        "texto": "Oigan una duda, ¿me prestan una compu para la clase de Robótica con el profesor Ríos mañana a las 13 horas?",
+        "datos": {
+          "asignatura": "Robótica",
+          "docente": "Ríos",
+          "fecha": "2026-11-10",
+          "hora_inicio": "13:00"
+        },
+        "error": null,
+        "ms": 877,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Buenas tardes, necesito que me presten un equipo para la práctica de Paradigmas con Vargas el viernes de 7 a 9 en el lab 6",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Paradigmas",
+          "docente": "Vargas",
+          "fecha": "2026-11-13",
+          "hora_inicio": "07:00",
+          "hora_fin": "09:00"
+        },
+        "error": null,
+        "ms": 971
+      },
+      {
+        "texto": "Hola, ¿me prestan una laptop para la clase de Web con Jiménez el lunes de 15 a 18 en el salón 402?",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Web",
+          "docente": "Jiménez",
+          "fecha": "2026-11-09",
+          "hora_inicio": "15:00",
+          "hora_fin": "18:00"
+        },
+        "error": null,
+        "ms": 1614
+      },
+      {
+        "texto": "Oigan una pregunta, ¿tienen una laptop para la clase de Redes Neuronales con Castro el martes a las 9?",
+        "datos": {
+          "asignatura": "Redes Neuronales",
+          "docente": "Castro",
+          "fecha": "2026-11-10",
+          "hora_inicio": "09:00"
+        },
+        "error": null,
+        "ms": 976,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Hola, necesito una laptop para hoy a las 12 para la clase de Interacción Humano Computadora con Rivas en el lab 3",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Interacci3n Humano Computadora",
+          "docente": "Rivas",
+          "fecha": "2026-11-09",
+          "hora_inicio": "12:00"
+        },
+        "error": null,
+        "ms": 1217
+      },
+      {
+        "texto": "Disculpen, ¿será que me prestan una máquina para la materia de Seguridad con el profesor Ortiz el 18 de diciembre de 10 a 12?",
+        "datos": {
+          "asignatura": "Seguridad",
+          "docente": "Ortiz",
+          "fecha": "2026-12-18",
+          "hora_inicio": "10:00",
+          "hora_fin": "12:00"
+        },
+        "error": null,
+        "ms": 956,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Oigan tengo prisa, ¿me prestan una compu para la clase de Modelado con Flores el jueves de 13 a 15 en el edificio 4?",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Modelado con Flores",
+          "docente": "Flores",
+          "fecha": "2026-11-12",
+          "hora_inicio": "13:00",
+          "hora_fin": "15:00"
+        },
+        "error": null,
+        "ms": 983
+      },
+      {
+        "texto": "Hola, ¿me prestan una laptop para la clase de Sistemas Inteligentes con Silva mañana de 9 a 11 en el laboratorio 2?",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Sistemas Inteligentes",
+          "docente": "Silva",
+          "fecha": "2026-11-10",
+          "hora_inicio": "09:00",
+          "hora_fin": "11:00"
+        },
+        "error": null,
+        "ms": 1227
+      },
+      {
+        "texto": "Oigan una duda, ¿me pueden prestar una computadora para la práctica de Cloud Computing con Rojas el miércoles a las 16?",
+        "datos": {
+          "asignatura": "Cloud Computing",
+          "docente": "Rojas",
+          "fecha": "2026-11-11",
+          "hora_inicio": "16:00"
+        },
+        "error": null,
+        "ms": 1172,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Buenas tardes, ¿tienen alguna laptop para la clase de Big Data con Medina el martes de 11 a 13 en el salon 120",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Big Data",
+          "docente": "Medina",
+          "fecha": "2026-11-10",
+          "hora_inicio": "11:00",
+          "hora_fin": "13:00"
+        },
+        "error": null,
+        "ms": 2713
+      },
+      {
+        "texto": "Hola, necesito que me presten una laptop para la materia de Procesamiento con Cruz el viernes a las 7 de la mañana en el lab 8",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Procesamiento",
+          "docente": "Cruz",
+          "fecha": "2026-11-13",
+          "hora_inicio": "07:00"
+        },
+        "error": null,
+        "ms": 2612
+      },
+      {
+        "texto": "Oigan una pregunta, ¿me prestan una compu para la clase de Graficación con Romero el lunes de 14 a 17?",
+        "datos": {
+          "asignatura": "Graficación",
+          "docente": "Romero",
+          "fecha": "2026-11-16",
+          "hora_inicio": "14:00",
+          "hora_fin": "17:00"
+        },
+        "error": null,
+        "ms": 1252,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Hola, ¿será que me prestan una laptop para la clase de Compilers con Navarro el 5 de enero de 10 a 12 en el edificio 1?",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Compilers",
+          "docente": "Navarro",
+          "fecha": "2027-01-05",
+          "hora_inicio": "10:00",
+          "hora_fin": "12:00"
+        },
+        "error": null,
+        "ms": 1117
+      },
+      {
+        "texto": "Buenas tardes, ¿me prestan un equipo para la clase de Simulación con Aguilar el jueves a las 15 en el lab 3?",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Simulación",
+          "docente": "Aguilar",
+          "fecha": "2026-11-12",
+          "hora_inicio": "15:00"
+        },
+        "error": null,
+        "ms": 1374
+      },
+      {
+        "texto": "Oigan tengo prisa, necesito una laptop para la clase de Linux con Domínguez hoy de 8 a 10 en la PC 5",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Linux",
+          "docente": "Domínguez",
+          "fecha": "2026-11-09",
+          "hora_inicio": "08:00",
+          "hora_fin": "10:00"
+        },
+        "error": null,
+        "ms": 970
+      },
+      {
+        "texto": "Hola, ¿me prestan una laptop para la clase de Periféricos con Vega mañana a las 11 en el salon 210",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Periféricos",
+          "docente": "Vega",
+          "fecha": "2026-11-10",
+          "hora_inicio": "11:00"
+        },
+        "error": null,
+        "ms": 1871
+      },
+      {
+        "texto": "Oigan una duda, ¿tienen una compu para la práctica de Redes Inalámbricas con Luna el martes de 13 a 15?",
+        "datos": {
+          "asignatura": "Redes Inalambricas",
+          "docente": "Luna",
+          "fecha": "2026-11-10",
+          "hora_inicio": "13:00",
+          "hora_fin": "15:00"
+        },
+        "error": null,
+        "ms": 1327,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Hola buenos días, ¿me prestan una laptop para la clase de Multimedia con Ramos el miércoles de 9 a 11 en el lab 1",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Multimedia",
+          "docente": "Ramos",
+          "fecha": "2026-11-11",
+          "hora_inicio": "09:00",
+          "hora_fin": "11:00"
+        },
+        "error": null,
+        "ms": 2324
+      },
+      {
+        "texto": "Disculpen, ¿será que me prestan una máquina para la materia de Tópicos con Guerrero el 22 de noviembre a las 17 horas?",
+        "datos": {
+          "asignatura": "Tópicos",
+          "docente": "Guerrero",
+          "fecha": "2026-11-22",
+          "hora_inicio": "17:00"
+        },
+        "error": null,
+        "ms": 862,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Oigan una pregunta rápida, ¿me prestan una laptop para la clase de Arquitectura de Computadoras con Mendez el lunes de 7 a 10?",
+        "datos": {
+          "asignatura": "Arquitectura de Computadoras",
+          "docente": "Mendez",
+          "fecha": "2026-11-16",
+          "hora_inicio": "07:00",
+          "hora_fin": "10:00"
+        },
+        "error": null,
+        "ms": 997,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Hola, necesito una computadora para la práctica de Interfaces con Salazar mañana de 11 a 13 en el salon 305",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Interfaces",
+          "docente": "Salazar",
+          "fecha": "2026-11-10",
+          "hora_inicio": "11:00",
+          "hora_fin": "13:00"
+        },
+        "error": null,
+        "ms": 1037
+      },
+      {
+        "texto": "Buenas tardes, ¿me prestan una laptop para la clase de Automatización con Leon el jueves a las 14 en el lab 7?",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Automatización",
+          "docente": "Leon",
+          "fecha": "2026-11-12"
+        },
+        "error": null,
+        "ms": 803
+      },
+      {
+        "texto": "Oigan tengo prisa, ¿me prestan una compu para la clase de Realidad Virtual con Soto el viernes de 16 a 18?",
+        "datos": {
+          "asignatura": "Realidad Virtual",
+          "docente": "Soto",
+          "fecha": "2026-11-13",
+          "hora_inicio": "16:00",
+          "hora_fin": "18:00"
+        },
+        "error": null,
+        "ms": 1032,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Hola, ¿será que me prestan una laptop para la clase de Dispositivos con Fuentes el 10 de octubre a las 9 en el edificio 3?",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Dispositivos con Fuentes",
+          "fecha": "2026-10-10",
+          "hora_inicio": "09:00"
+        },
+        "error": null,
+        "ms": 948
+      },
+      {
+        "texto": "Oigan una duda, ¿tienen una laptop para la clase de Bioingeniería con Pineda el lunes de 8 a 10 en el lab 4?",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Bioingeniería",
+          "docente": "Pineda",
+          "fecha": "2026-11-09",
+          "hora_inicio": "08:00",
+          "hora_fin": "10:00"
+        },
+        "error": null,
+        "ms": 1075
+      },
+      {
+        "texto": "Buenas tardes, ¿me prestan un equipo para la clase de Criptografía con Alanis hoy a las 15 horas?",
+        "datos": {
+          "asignatura": "Criptografia",
+          "docente": "Alanis",
+          "fecha": "2026-11-09",
+          "hora_inicio": "15:00"
+        },
+        "error": null,
+        "ms": 900,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Hola, necesito una laptop para la clase de Vision con Estrada mañana de 10 a 12 en el salon 102",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Vision",
+          "docente": "Estrada",
+          "fecha": "2026-11-10",
+          "hora_inicio": "10:00",
+          "hora_fin": "12:00"
+        },
+        "error": null,
+        "ms": 959
+      },
+      {
+        "texto": "Hola buenas tardes, disculpen la molestia pero el WiFi no agarra en el salón 2104 durante la clase de Redes de Computadoras con Hernández de 7 a 9.",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "salón 2104"
+        },
+        "error": null,
+        "ms": 834,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Oigan una duda, ¿a quién le puedo reportar que la máquina 8 del laboratorio 4 no prende? Es que la ocupamos ahorita a las 11.",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "laboratorio 4",
+          "equipo": "máquina 8"
+        },
+        "error": null,
+        "ms": 754,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Oigan qué onda con el internet, no hay internet en todo el edificio 1 desde las 8 de la mañana, urgentazo que lo revisen.",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "edificio 1"
+        },
+        "error": null,
+        "ms": 633,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Disculpen, en la compu 12 del lab 2 no abre el programa Matlab en la clase de Inteligencia Artificial.",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "lab 2",
+          "equipo": "compu 12"
+        },
+        "error": null,
+        "ms": 943,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Buenas noches, el 10 de octubre a las 15 h la PC 05 no conecta a la red durante Sistemas Operativos con López.",
+        "datos": {
+          "tipo_falla": "red",
+          "equipo": "PC 05"
+        },
+        "error": null,
+        "ms": 1044,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "¿Será que me pueden ayudar? En la máquina 192.168.1.45 del laboratorio 1 la pantalla se queda en negro.",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "laboratorio 1",
+          "equipo": "192.168.1.45"
+        },
+        "error": null,
+        "ms": 977,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Buenas mañanas, tenemos examen mañana de 8 a 10 y el WiFi no funciona en el salón 1205.",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "salón 1205"
+        },
+        "error": null,
+        "ms": 1013,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "El profesor Ramírez nos pidió avisar que la PC 3 no enciende en la biblioteca.",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "biblioteca",
+          "equipo": "PC 3"
+        },
+        "error": null,
+        "ms": 796,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Ayuda por favor, estamos en Algoritmos de 13:00 a 15:00 y la compu 22 se apaga sola.",
+        "datos": {
+          "tipo_falla": "equipo",
+          "equipo": "22"
+        },
+        "error": null,
+        "ms": 882,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Hola, en el lab 6 la red inalámbrica está caídísima, nadie se puede conectar desde las 10 de la mañana.",
+        "servicio": "soporte",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "lab 6"
+        },
+        "error": null,
+        "ms": 792
+      },
+      {
+        "texto": "Disculpe la molestia, el martes en la clase de Bases de Datos con Morales la compu 01 se congela feo.",
+        "datos": {
+          "tipo_falla": "equipo",
+          "equipo": "01"
+        },
+        "error": null,
+        "ms": 649,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "¿Dónde reporto que el 15/11 en el laboratorio 3 la máquina 14 no detecta el teclado?",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "laboratorio 3",
+          "equipo": "máquina 14"
+        },
+        "error": null,
+        "ms": 713,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Oigan, el internet está súper lento en el laboratorio 5 de 16:00 a 18:00.",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "laboratorio 5"
+        },
+        "error": null,
+        "ms": 1001,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Buenas tardes, en la materia de Visión por Computadora la PC 9 se reinicia a cada rato, estamos con Castro.",
+        "datos": {
+          "tipo_falla": "equipo",
+          "equipo": "PC 9"
+        },
+        "error": null,
+        "ms": 1372,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Hola, a las 12 h el equipo 192.168.1.102 se quedó sin conexión a internet en el lab 1.",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "lab 1",
+          "equipo": "192.168.1.102"
+        },
+        "error": null,
+        "ms": 856,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Oigan una pregunta rápida, ¿por qué no hay señal de red en el edificio 3 hoy?",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "edificio 3"
+        },
+        "error": null,
+        "ms": 805,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Disculpen pero la compu 7 del salón 2101 marca error de disco duro desde las 9.",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "salón 2101",
+          "equipo": "computadora 7"
+        },
+        "error": null,
+        "ms": 743,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Profe Mendoza nos dijo que la máquina con inventario 45321 hace un ruido raro y no enciende el monitor.",
+        "datos": {
+          "tipo_falla": "equipo",
+          "equipo": "45321"
+        },
+        "error": null,
+        "ms": 901,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Buenas, el viernes a las 14 h en Compiladores falló la red inalámbrica en el lab 4.",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "lab 4"
+        },
+        "error": null,
+        "ms": 857,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "¿Nos pueden tirar paro? En el laboratorio 2 la PC 17 se traba cuando ejecutamos el entorno de Aprendizaje Automático.",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "laboratorio 2",
+          "equipo": "PC 17"
+        },
+        "error": null,
+        "ms": 962,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Ahorita a las 17:30 la red tira mucho paquete en el salón 1108 durante la clase de Sistemas Distribuidos con Vargas.",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "salon 1108"
+        },
+        "error": null,
+        "ms": 861,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Hola, disculpen la molestia pero el 4 de noviembre en la máquina 03 no funcionaba el mouse.",
+        "datos": {
+          "tipo_falla": "equipo",
+          "equipo": "máquina 03"
+        },
+        "error": null,
+        "ms": 919,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Oigan reporto que la PC 10 del lab de redes no se conecta al servidor local.",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "lab de redes",
+          "equipo": "PC 10"
+        },
+        "error": null,
+        "ms": 1206,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Urge ayuda, de 11 a 13 el WiFi se desconecta cada 5 minutos en el salón 2002.",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "salón 2002"
+        },
+        "error": null,
+        "ms": 882,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Buen día, en la compu 18 del lab 3 no sirve el puerto ethernet.",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "lab 3",
+          "equipo": "compu 18"
+        },
+        "error": null,
+        "ms": 765,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Estimados soporte, en la clase de Procesamiento de Lenguaje Natural con Ortega la PC 25 dio pantalla azul.",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "Procesamiento de Lenguaje Natural",
+          "equipo": "PC 25"
+        },
+        "error": null,
+        "ms": 838,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Oigan una duda, ¿por qué la IP 192.168.1.15 no tiene acceso a internet desde ayer?",
+        "datos": {
+          "tipo_falla": "red",
+          "equipo": "192.168.1.15"
+        },
+        "error": null,
+        "ms": 829,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Buenas noches, el laboratorio 6 se quedó totalmente sin red a las 20 h.",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "laboratorio 6"
+        },
+        "error": null,
+        "ms": 885,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Disculpe, la compu 06 del salón 1004 no enciende el teclado ni el ratón.",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "salón 1004",
+          "equipo": "compu 06"
+        },
+        "error": null,
+        "ms": 957,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "El jueves a las 9 de la mañana en la máquina 11 la conexión de red se cae constante en la clase de Arquitectura de Computadoras.",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "Arquitectura de Computadoras",
+          "equipo": "máquina 11"
+        },
+        "error": null,
+        "ms": 832,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Hola, ¿podrían enviar a un técnico al laboratorio 1? La PC 02 saca humo.",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "laboratorio 1",
+          "equipo": "PC 02"
+        },
+        "error": null,
+        "ms": 926,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Buenas tardes, el internet no funciona de 15 a 17 en el edificio 2.",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "edificio 2"
+        },
+        "error": null,
+        "ms": 715,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Oigan, en la compu 30 no abre el software de Simulación con la profesora Juárez.",
+        "datos": {
+          "tipo_falla": "equipo",
+          "equipo": "computadora 30",
+          "ubicacion": "Simulación"
+        },
+        "error": null,
+        "ms": 864,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Buenas mañanas, reportando que la red de laboratorios no da dirección IP en el lab 5 a las 8.",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "lab 5"
+        },
+        "error": null,
+        "ms": 1003,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Hola, el 20/10 en el salón 2102 la máquina 5 tenía la pantalla rota.",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "salón 2102",
+          "equipo": "máquina 5"
+        },
+        "error": null,
+        "ms": 856,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Disculpen, estamos con el profesor Domínguez en Criptografía y la PC 16 perdió la red.",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "Criptografía",
+          "equipo": "PC 16"
+        },
+        "error": null,
+        "ms": 735,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "¿A qué hora van a reparar el internet del lab 4? Lleva sin conectar a la red desde las 14:00.",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "lab 4"
+        },
+        "error": null,
+        "ms": 843,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Buenas tardes, en la compu 13 del laboratorio 3 no arranca el sistema operativo.",
+        "servicio": "soporte",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "laboratorio 3",
+          "equipo": "compu 13"
+        },
+        "error": null,
+        "ms": 757
+      },
+      {
+        "texto": "Oigan, la IP 192.168.1.88 no responde a ping y se congeló el equipo durante la clase de Redes Neutras.",
+        "datos": {
+          "tipo_falla": "equipo",
+          "equipo": "192.168.1.88"
+        },
+        "error": null,
+        "ms": 1052,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Hola, mañana a las 7 de la mañana la compu 08 del lab 2 va a necesitar revisión porque no prende.",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "lab 2",
+          "equipo": "compu 08"
+        },
+        "error": null,
+        "ms": 921,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Oigan una duda, me sale que mi cuenta está bloqueada y no puedo entregar la práctica de Algoritmos el viernes",
+        "datos": {
+          "tipo_tramite": "bloqueo"
+        },
+        "error": null,
+        "ms": 836,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Buenas tardes, no me acuerdo de la contraseña de mi correo del politécnico, me urge para el examen de las 7 de la mañana con López en el salón 2001",
+        "datos": {
+          "tipo_tramite": "contrasena"
+        },
+        "error": null,
+        "ms": 846,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Hola, disculpen la molestia pero soy de primer semestre y no tengo correo institucional, ¿cómo le hago para crear mi cuenta?",
+        "datos": {
+          "tipo_tramite": "cuenta_nueva"
+        },
+        "error": null,
+        "ms": 683,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Profesor me urge solucionar esto, olvidé mi contraseña del correo y hoy a las 15:00 tengo entrega de Visión Artificial",
+        "datos": {
+          "tipo_tramite": "contrasena"
+        },
+        "error": null,
+        "ms": 1226,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Buenas, disculpen ¿dónde puedo ir si me bloquearon la cuenta del correo? En el laboratorio 4 me dijeron que aquí me ayudan",
+        "datos": {
+          "tipo_tramite": "bloqueo"
+        },
+        "error": null,
+        "ms": 880,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Hola a todos, una pregunta rápida: no me abre la página para restablecer contraseña del correo institucional, no me acuerdo de la contra desde el 10 de octubre",
+        "datos": {
+          "tipo_tramite": "contrasena"
+        },
+        "error": null,
+        "ms": 811,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Oigan me podrían ayudar a tramitar correo institucional nuevo? Es que acabo de dictaminar y no cuento con correo",
+        "servicio": "correo",
+        "datos": {
+          "tipo_tramite": "cuenta_nueva"
+        },
+        "error": null,
+        "ms": 1056
+      },
+      {
+        "texto": "Buenas tardes, mi cuenta de correo fue bloqueada después de varios intentos y tengo clase de Bases de Datos de 9 a 11 con Gómez",
+        "datos": {
+          "tipo_tramite": "bloqueo"
+        },
+        "error": null,
+        "ms": 914,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Oigan qué tal, se me olvidó la clave de mi correo del IPN y en la PC 10 del lab 1 no me deja iniciar sesión",
+        "datos": {
+          "tipo_tramite": "contrasena"
+        },
+        "error": null,
+        "ms": 1150,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Hola, disculpen ¿con quién puedo ver la solicitud para generar una cuenta nueva de correo para mi inscripción?",
+        "datos": {
+          "tipo_tramite": "cuenta_nueva"
+        },
+        "error": null,
+        "ms": 745,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Urge ayuda, me bloquearon el correo institucional por seguridad y el martes tengo evaluación con Hernández en el salón 1002 de 8:30 a 10:00",
+        "datos": {
+          "tipo_tramite": "bloqueo"
+        },
+        "error": null,
+        "ms": 767,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Buenas, perdí mi contraseña de correo y no puedo acceder al material de Aprendizaje Automático para mañana",
+        "datos": {
+          "tipo_tramite": "contrasena"
+        },
+        "error": null,
+        "ms": 897,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Disculpen la hora, ¿el trámite para dar de alta el correo institucional se hace en línea o presencial?",
+        "datos": {},
+        "error": null,
+        "ms": 667,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Hola, oigan, intento entrar a mi correo pero me marca correo bloqueado, fue hoy a las 12:00 en la biblioteca",
+        "datos": {
+          "tipo_tramite": "bloqueo"
+        },
+        "error": null,
+        "ms": 743,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Oigan una consulta, ¿cuánto tardan en restablecer la contraseña del correo institucional si olvidé la clave?",
+        "datos": {},
+        "error": null,
+        "ms": 6882,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Buenas tardes, requiero crear cuenta institucional porque soy nuevo ingreso en la maestría",
+        "datos": {
+          "tipo_tramite": "cuenta_nueva"
+        },
+        "error": null,
+        "ms": 843,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Ayuda por favor, mi cuenta sigue bloqueada desde el 15/11 y no puedo revisar las tareas de Estructuras de Datos",
+        "datos": {
+          "tipo_tramite": "bloqueo"
+        },
+        "error": null,
+        "ms": 1336,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Hola, me aparece error de autenticación porque no me sé mi contraseña de correo ipn, ¿a quién le puedo escribir?",
+        "datos": {
+          "tipo_tramite": "contrasena"
+        },
+        "error": null,
+        "ms": 1004,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Disculpen, ¿qué requisitos piden para la apertura de correo institucional nuevo?",
+        "datos": {},
+        "error": null,
+        "ms": 923,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Buenas noches, me da mensaje de cuenta bloqueada temporalmene al intentar entrar en la compu 14 del edificio 1",
+        "datos": {
+          "tipo_tramite": "bloqueo"
+        },
+        "error": null,
+        "ms": 1152,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Oigan, cambié de celular y no me acuerdo la contraseña de mi correo ipn, me urge para la clase de Redes Neuronales a las 14:00",
+        "datos": {
+          "tipo_tramite": "contrasena"
+        },
+        "error": null,
+        "ms": 676,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Hola, quisiera saber cómo solicitar correo institucional si aún no me han asignado uno",
+        "datos": {},
+        "error": null,
+        "ms": 869,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Profesor Martínez buenas tardes, disculpe pero me bloquearon la cuenta institucional y no me deja mandar el reporte",
+        "datos": {
+          "tipo_tramite": "bloqueo"
+        },
+        "error": null,
+        "ms": 876,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Hola, me marca contraseña incorrecta repetidamente y olvidé mi contraseña guardada en el navegador",
+        "datos": {
+          "tipo_tramite": "contrasena"
+        },
+        "error": null,
+        "ms": 693,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Buenas tardes, ¿cuál es el formato para pedir la reactivación de cuenta porque no tengo correo institucional activo?",
+        "servicio": "correo",
+        "datos": {},
+        "error": null,
+        "ms": 676
+      },
+      {
+        "texto": "Oigan en la máquina 7 del lab 5 el WiFi no agarra y además me sale mi correo bloqueado",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "lab 5",
+          "equipo": "máquina 7"
+        },
+        "error": null,
+        "ms": 950,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Disculpen, no me acuerdo de la contra de mi correo y tengo clase de Compiladores de 16 a 18 h",
+        "datos": {
+          "tipo_tramite": "contrasena"
+        },
+        "error": null,
+        "ms": 650,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Hola, necesito tramitar mi primer correo institucional para poder entrar al sistema de calificaciones",
+        "datos": {
+          "tipo_tramite": "cuenta_nueva"
+        },
+        "error": null,
+        "ms": 781,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Buenas noches, intenté ingresar en la PC 3 pero no abre el programa y para colmo mi correo fue bloqueado",
+        "datos": {
+          "tipo_falla": "equipo",
+          "equipo": "PC 3"
+        },
+        "error": null,
+        "ms": 818,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Oigan me urge ayuda, extravié mi contraseña de la cuenta del politécnico para la revisión del 4 de noviembre",
+        "datos": {
+          "tipo_tramite": "contrasena"
+        },
+        "error": null,
+        "ms": 1003,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Hola, quisiera saber si puedo tramitar nueva cuenta de correo institucional siendo egresado",
+        "datos": {},
+        "error": null,
+        "ms": 546,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Buenas tardes, se me bloqueó el correo institucional y la maestra Ruiz nos pidió subir la práctica antes de las 20:00",
+        "datos": {
+          "tipo_tramite": "bloqueo"
+        },
+        "error": null,
+        "ms": 931,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Disculpen una duda, no recuerdo mi contraseña del correo del IPN y hoy tengo examen a las 10:30 en el salón 2105",
+        "datos": {
+          "tipo_tramite": "contrasena"
+        },
+        "error": null,
+        "ms": 712,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Hola, ¿cuáles son los pasos para crear mi cuenta de correo por primera vez?",
+        "datos": {},
+        "error": null,
+        "ms": 740,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Oigan desde la mañana me sale cuenta bloqueada al intentar ingresar al correo, ¿con quién me dirijo?",
+        "datos": {
+          "tipo_tramite": "bloqueo"
+        },
+        "error": null,
+        "ms": 816,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Buenas tardes, olvidé la clave de mi correo del politécnico y necesito enviar un proyecto de Procesamiento Digital de Imágenes",
+        "datos": {
+          "tipo_tramite": "contrasena"
+        },
+        "error": null,
+        "ms": 854,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Hola, soy alumno de reingreso y no tengo correo institucional activado, ¿dónde solicito la alta?",
+        "datos": {},
+        "error": null,
+        "ms": 764,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Disculpen la prisa, me bloquearon la cuenta y no puedo descargar la guía de Sistemas Distribuidos con Torres",
+        "datos": {
+          "tipo_tramite": "bloqueo"
+        },
+        "error": null,
+        "ms": 721,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Oigan una pregunta, ¿dónde restablezco si no me sé la contraseña de mi correo ipn?",
+        "datos": {},
+        "error": null,
+        "ms": 560,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Hola buenas tardes, necesito registrarme para solicitar correo institucional nuevo ya que acabo de cambiar de carrera",
+        "datos": {
+          "tipo_tramite": "cuenta_nueva"
+        },
+        "error": null,
+        "ms": 708,
+        "servicio": "correo"
+      },
+      {
+        "texto": "el jueves de 10 a 12",
+        "datos": {
+          "fecha": "2026-11-12",
+          "hora_inicio": "10:00",
+          "hora_fin": "12:00"
+        },
+        "error": null,
+        "ms": 883,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Sistemas Operativos con la profa Herrera",
+        "datos": {
+          "asignatura": "Sistemas Operativos",
+          "docente": "profa Herrera"
+        },
+        "error": null,
+        "ms": 729,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "lab 4 pc 18",
+        "datos": {
+          "ubicacion": "lab 4",
+          "equipo": "pc 18"
+        },
+        "error": null,
+        "ms": 816,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "mañana a las 3",
+        "datos": {
+          "fecha": "2026-11-10",
+          "hora_inicio": "15:00"
+        },
+        "error": null,
+        "ms": 879,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "el WiFi no agarra",
+        "datos": {
+          "tipo_falla": "red"
+        },
+        "error": null,
+        "ms": 1103,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "olvidé la contraseña",
+        "datos": {
+          "tipo_tramite": "contrasena"
+        },
+        "error": null,
+        "ms": 1215,
+        "servicio": "correo"
+      },
+      {
+        "texto": "en el salón 1102",
+        "datos": {
+          "ubicacion": "salón 1102"
+        },
+        "error": null,
+        "ms": 1778,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Redes de Computadoras en el laboratorio 3",
+        "servicio": "laptop",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "laboratorio 3"
+        },
+        "error": null,
+        "ms": 1065
+      },
+      {
+        "texto": "con el profe García de 8 a 10 am",
+        "datos": {
+          "docente": "García",
+          "hora_inicio": "08:00",
+          "hora_fin": "10:00"
+        },
+        "error": null,
+        "ms": 743,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "mañana compu 14 no prende",
+        "datos": {
+          "tipo_falla": "equipo",
+          "equipo": "compu 14"
+        },
+        "error": null,
+        "ms": 776,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "me bloquearon la cuenta desde el lunes",
+        "datos": {
+          "tipo_tramite": "bloqueo"
+        },
+        "error": null,
+        "ms": 669,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Inteligencia Artificial",
+        "datos": {
+          "asignatura": "Inteligencia Artificial"
+        },
+        "error": null,
+        "ms": 906,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "el 15 de noviembre de 14:00 a 16:00",
+        "servicio": "laptop",
+        "datos": {
+          "fecha": "2026-11-15",
+          "hora_inicio": "14:00",
+          "hora_fin": "16:00"
+        },
+        "error": null,
+        "ms": 1035
+      },
+      {
+        "texto": "no tengo correo institucional",
+        "datos": {
+          "tipo_tramite": "cuenta_nueva"
+        },
+        "error": null,
+        "ms": 851,
+        "servicio": "correo"
+      },
+      {
+        "texto": "máquina 7 en salón 2204",
+        "servicio": "soporte",
+        "datos": {
+          "ubicacion": "salón 2204",
+          "equipo": "máquina 7"
+        },
+        "error": null,
+        "ms": 1184
+      },
+      {
+        "texto": "se congela la pantalla en lab 5",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "lab 5"
+        },
+        "error": null,
+        "ms": 990,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "el WiFi no agarra en el edificio 2",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "edificio 2"
+        },
+        "error": null,
+        "ms": 899,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "es para la clase de Compiladores con Ana Ruiz",
+        "datos": {
+          "asignatura": "Compiladores",
+          "docente": "Ana Ruiz"
+        },
+        "error": null,
+        "ms": 1365,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "el viernes a las 11",
+        "datos": {
+          "fecha": "2026-11-13",
+          "hora_inicio": "11:00"
+        },
+        "error": null,
+        "ms": 891,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "perdí mi contraseña de mi cuenta",
+        "datos": {
+          "tipo_tramite": "contrasena"
+        },
+        "error": null,
+        "ms": 899,
+        "servicio": "correo"
+      },
+      {
+        "texto": "PC 05 no abre el programa",
+        "datos": {
+          "tipo_falla": "equipo",
+          "equipo": "PC 05"
+        },
+        "error": null,
+        "ms": 708,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Bases de Datos con López el martes",
+        "datos": {
+          "asignatura": "Bases de Datos",
+          "docente": "López",
+          "fecha": "2026-11-10"
+        },
+        "error": null,
+        "ms": 925,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "de 7 a 9 de la mañana",
+        "datos": {
+          "hora_inicio": "07:00",
+          "hora_fin": "09:00"
+        },
+        "error": null,
+        "ms": 720,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "en laboratorio 6 máquina 12",
+        "datos": {
+          "ubicacion": "laboratorio 6",
+          "equipo": "máquina 12"
+        },
+        "error": null,
+        "ms": 842,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "crear mi cuenta por favor",
+        "datos": {
+          "tipo_tramite": "cuenta_nueva"
+        },
+        "error": null,
+        "ms": 1293,
+        "servicio": "correo"
+      },
+      {
+        "texto": "está bloqueado mi correo",
+        "datos": {
+          "tipo_tramite": "bloqueo"
+        },
+        "error": null,
+        "ms": 728,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Cálculo Multivariable en el salón 1005",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Cálculo Multivariable"
+        },
+        "error": null,
+        "ms": 784
+      },
+      {
+        "texto": "Visión por Computadora con Hernández hasta las 18:00",
+        "datos": {
+          "asignatura": "Visión por Computadora",
+          "docente": "Hernández",
+          "hora_fin": "18:00"
+        },
+        "error": null,
+        "ms": 720,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "24/11 de 15:00 a 17:00",
+        "datos": {
+          "fecha": "2026-11-24",
+          "hora_inicio": "15:00",
+          "hora_fin": "17:00"
+        },
+        "error": null,
+        "ms": 983,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "no se conecta a la red la PC 3",
+        "datos": {
+          "tipo_falla": "red",
+          "equipo": "PC 3"
+        },
+        "error": null,
+        "ms": 921,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Procesamiento del Lenguaje Natural con Morales",
+        "datos": {
+          "asignatura": "Procesamiento del Lenguaje Natural",
+          "docente": "Morales"
+        },
+        "error": null,
+        "ms": 677,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "hoy a las 13:30 en lab 2",
+        "servicio": "laptop",
+        "datos": {
+          "fecha": "2026-11-09",
+          "hora_inicio": "13:30"
+        },
+        "error": null,
+        "ms": 930
+      },
+      {
+        "texto": "se apaga sola la compu 22",
+        "datos": {
+          "tipo_falla": "equipo",
+          "equipo": "22"
+        },
+        "error": null,
+        "ms": 713,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "Álgebra Lineal con Carlos Pérez",
+        "datos": {
+          "asignatura": "Álgebra Lineal",
+          "docente": "Carlos Pérez"
+        },
+        "error": null,
+        "ms": 1051,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "mi cuenta figura bloqueada",
+        "servicio": "correo",
+        "datos": {
+          "tipo_tramite": "bloqueo"
+        },
+        "error": null,
+        "ms": 645
+      },
+      {
+        "texto": "Estructuras de Datos el miércoles de 9 a 11",
+        "datos": {
+          "asignatura": "Estructuras de Datos",
+          "fecha": "2026-11-11",
+          "hora_inicio": "09:00",
+          "hora_fin": "11:00"
+        },
+        "error": null,
+        "ms": 900,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "tramitar mi correo por primera vez",
+        "datos": {
+          "tipo_tramite": "cuenta_nueva"
+        },
+        "error": null,
+        "ms": 1282,
+        "servicio": "correo"
+      },
+      {
+        "texto": "no me acuerdo de mi clave",
+        "datos": {
+          "tipo_tramite": "contrasena"
+        },
+        "error": null,
+        "ms": 761,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Criptografía en el edificio 1",
+        "servicio": "laptop",
+        "datos": {
+          "asignatura": "Criptografía"
+        },
+        "error": null,
+        "ms": 880
+      },
+      {
+        "texto": "el 4 de noviembre a las 10 de la mañana",
+        "datos": {
+          "fecha": "2026-11-04",
+          "hora_inicio": "10:00"
+        },
+        "error": null,
+        "ms": 701,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "¿Cuándo es la entrega de documentos para la beca el 14 de octubre en el salón 1104?",
+        "servicio": "laptop",
+        "datos": {},
+        "error": null,
+        "ms": 715
+      },
+      {
+        "texto": "Hola, necesito una constancia de estudios para el trámite de servicio social mañana a las 10 de la mañana.",
+        "datos": {},
+        "error": null,
+        "ms": 712,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Disculpe, ¿a qué hora atienden para sellar la boleta global con el profesor Hernández el viernes de 9 a 11?",
+        "datos": {},
+        "error": null,
+        "ms": 906,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Buenas tardes, quisiera saber los requisitos para la credencial en el laboratorio 2 con la profesora Ramírez.",
+        "servicio": "laptop",
+        "datos": {
+          "ubicacion": "laboratorio 2",
+          "docente": "Ramírez"
+        },
+        "error": null,
+        "ms": 752
+      },
+      {
+        "texto": "¿El trámite de inscripción para Visión por Computadora será el 5 de noviembre en el edificio 1?",
+        "servicio": "laptop",
+        "datos": {},
+        "error": null,
+        "ms": 667
+      },
+      {
+        "texto": "¿Dónde entrego mi reporte de servicio social el martes a las 16:00 h?",
+        "datos": {},
+        "error": null,
+        "ms": 585,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Requiero información sobre la baja extemporánea de Sistemas Operativos a las 12 de la tarde.",
+        "datos": {},
+        "error": null,
+        "ms": 1118,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "¿El registro de becas de desempeño estará abierto hoy de 8 a 14 h en el salón 2108?",
+        "servicio": "laptop",
+        "datos": {},
+        "error": null,
+        "ms": 14587
+      },
+      {
+        "texto": "Tengo una duda con mi dictamen para la materia de Redes de Computadoras el 20 de noviembre.",
+        "datos": {},
+        "error": null,
+        "ms": 805,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "¿Hasta cuándo puedo entregar la liberación de servicio social con el docente Morales en la biblioteca?",
+        "servicio": "laptop",
+        "datos": {},
+        "error": null,
+        "ms": 904
+      },
+      {
+        "texto": "Quiero pedir un justificante para la clase de Inteligencia Artificial mañana de 7 a 9.",
+        "datos": {},
+        "error": null,
+        "ms": 826,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "¿Cuál es el proceso para tramitar el certificado parcial en el laboratorio 4 a las 11:00?",
+        "servicio": "laptop",
+        "datos": {},
+        "error": null,
+        "ms": 868
+      },
+      {
+        "texto": "Buenas noches, ¿la revalidación de materias se hace el 18 de mayo con el maestro Gómez?",
+        "datos": {},
+        "error": null,
+        "ms": 700,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Oigan, ¿cuándo es el último día para la solicitud de beca institucional en el edificio 3 de 10 a 15?",
+        "servicio": "laptop",
+        "datos": {},
+        "error": null,
+        "ms": 742
+      },
+      {
+        "texto": "¿Puedo solicitar una constancia con crédito promedio para Aprendizaje Automático el 12 de septiembre?",
+        "datos": {},
+        "error": null,
+        "ms": 925,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "¿A qué hora entregan credenciales reprogramadas en el salón 1002 este jueves?",
+        "servicio": "laptop",
+        "datos": {},
+        "error": null,
+        "ms": 1056
+      },
+      {
+        "texto": "Disculpe, para el trámite del título profesional, ¿atienden los viernes a las 15 de la tarde?",
+        "datos": {},
+        "error": null,
+        "ms": 1666,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "¿Necesito cita previa para el alta de electivas de Procesamiento de Lenguaje Natural a las 13 h?",
+        "datos": {},
+        "error": null,
+        "ms": 712,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "¿El sello de la constancia de inscripción con López se da en el lab 6?",
+        "servicio": "laptop",
+        "datos": {},
+        "error": null,
+        "ms": 673
+      },
+      {
+        "texto": "Buenas tardes, ¿cuándo abren la recepción de documentos de becas en el salón 2001 de 9 a 13?",
+        "servicio": "laptop",
+        "datos": {},
+        "error": null,
+        "ms": 708
+      }
+    ],
+    "dificil": [
+      {
+        "texto": "No puedo entrar a mi correo",
+        "datos": {
+          "tipo_tramite": "bloqueo"
+        },
+        "error": null,
+        "ms": 1202,
+        "servicio": null
+      },
+      {
+        "texto": "Se me olvidó mi contraseña",
+        "datos": {
+          "tipo_tramite": "contrasena"
+        },
+        "error": null,
+        "ms": 694,
+        "servicio": "correo"
+      },
+      {
+        "texto": "Necesito una compu para mi clase de las 3",
+        "datos": {
+          "hora_inicio": "15:00"
+        },
+        "error": null,
+        "ms": 994,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "No me conecta la red del laboratorio",
+        "datos": {
+          "tipo_falla": "red"
+        },
+        "error": null,
+        "ms": 732,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "El WiFi no agarra",
+        "datos": {
+          "tipo_falla": "red"
+        },
+        "error": null,
+        "ms": 878,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "La lap no prende",
+        "datos": {
+          "tipo_falla": "equipo"
+        },
+        "error": null,
+        "ms": 844,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "No abre el software de la materia",
+        "datos": {
+          "tipo_falla": "equipo"
+        },
+        "error": null,
+        "ms": 754,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "ocupo maquina pa la practica de las 7",
+        "datos": {
+          "hora_inicio": "07:00"
+        },
+        "error": null,
+        "ms": 871,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "lap pal jueves 10 a 12 redes con chavez",
+        "datos": {
+          "asignatura": "redes",
+          "docente": "chavez",
+          "fecha": "2026-11-12",
+          "hora_inicio": "10:00",
+          "hora_fin": "12:00"
+        },
+        "error": null,
+        "ms": 1260,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "me prestan compu mañana? tengo PLN a las 4 con la dra Salinas",
+        "datos": {
+          "asignatura": "PLN",
+          "docente": "Dra. Salinas",
+          "fecha": "2026-11-10",
+          "hora_inicio": "16:00"
+        },
+        "error": null,
+        "ms": 912,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "necesito laptop el 20 de nov de 13:00 a 15:00",
+        "datos": {
+          "fecha": "2026-11-20",
+          "hora_inicio": "13:00",
+          "hora_fin": "15:00"
+        },
+        "error": null,
+        "ms": 822,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "para bases de datos, profe Ortega, el lunes",
+        "datos": {
+          "asignatura": "bases de datos",
+          "docente": "Ortega",
+          "fecha": "2026-11-09"
+        },
+        "error": null,
+        "ms": 830,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "de 8:30 a 10",
+        "datos": {
+          "hora_inicio": "08:30",
+          "hora_fin": "10:00"
+        },
+        "error": null,
+        "ms": 706,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "hasta las 6 la regreso",
+        "datos": {
+          "hora_fin": "18:00"
+        },
+        "error": null,
+        "ms": 757,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "el viernes",
+        "datos": {
+          "fecha": "2026-11-13"
+        },
+        "error": null,
+        "ms": 4753,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "Calculo aplicado",
+        "datos": {
+          "asignatura": "Calculo aplicado"
+        },
+        "error": null,
+        "ms": 893,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "con la maestra Itzel Ramos",
+        "datos": {
+          "docente": "Itzel Ramos"
+        },
+        "error": null,
+        "ms": 829,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "pasado mañana a las once",
+        "servicio": "laptop",
+        "datos": {
+          "fecha": "2026-11-11",
+          "hora_inicio": "11:00"
+        },
+        "error": null,
+        "ms": 1166
+      },
+      {
+        "texto": "Buen día, solicito un equipo portátil para la sesión de Aprendizaje de Máquina del 3/12, de 9 a 11 h.",
+        "datos": {
+          "asignatura": "Aprendizaje de Máquina",
+          "fecha": "2026-12-03",
+          "hora_inicio": "09:00",
+          "hora_fin": "11:00"
+        },
+        "error": null,
+        "ms": 860,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "hoy en la tarde como a las 5",
+        "datos": {
+          "fecha": "2026-11-09",
+          "hora_inicio": "17:00"
+        },
+        "error": null,
+        "ms": 1047,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "una compu pa sistemas distribuidos hoy de 1 a 3",
+        "datos": {
+          "asignatura": "sistemas distribuidos",
+          "fecha": "2026-11-09",
+          "hora_inicio": "13:00",
+          "hora_fin": "15:00"
+        },
+        "error": null,
+        "ms": 7213,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "mi clase es con el profe y es mañana",
+        "datos": {
+          "fecha": "2026-11-10"
+        },
+        "error": null,
+        "ms": 1172,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "la de compiladores",
+        "datos": {
+          "asignatura": "compiladores"
+        },
+        "error": null,
+        "ms": 723,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "el martes de 7 a 8:30",
+        "datos": {
+          "fecha": "2026-11-10",
+          "hora_inicio": "07:00",
+          "hora_fin": "08:30"
+        },
+        "error": null,
+        "ms": 1792,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "la pc 12 del lab 3 no prende",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "lab 3",
+          "equipo": "pc 12"
+        },
+        "error": null,
+        "ms": 8562,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "no hay internet en el 2104",
+        "servicio": "soporte",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "2104"
+        },
+        "error": null,
+        "ms": 937
+      },
+      {
+        "texto": "se congela la compu 7 del laboratorio de redes",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "laboratorio de redes",
+          "equipo": "compu 7"
+        },
+        "error": null,
+        "ms": 6295,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "lab 5 maquina 22",
+        "datos": {
+          "ubicacion": "lab 5",
+          "equipo": "maquina 22"
+        },
+        "error": null,
+        "ms": 1076,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "la ip es 10.100.4.25",
+        "servicio": "soporte",
+        "datos": {
+          "equipo": "10.100.4.25"
+        },
+        "error": null,
+        "ms": 931
+      },
+      {
+        "texto": "en la biblioteca el wifi esta lentisimo",
+        "servicio": "soporte",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "biblioteca"
+        },
+        "error": null,
+        "ms": 902
+      },
+      {
+        "texto": "no jala el matlab en la 14",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "14",
+          "equipo": "matlab"
+        },
+        "error": null,
+        "ms": 1079,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "es de red",
+        "datos": {
+          "tipo_falla": "red"
+        },
+        "error": null,
+        "ms": 892,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "es la computadora",
+        "datos": {
+          "tipo_falla": "equipo"
+        },
+        "error": null,
+        "ms": 761,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "La lap que me prestaron no prende",
+        "servicio": "soporte",
+        "datos": {
+          "tipo_falla": "equipo"
+        },
+        "error": null,
+        "ms": 1006
+      },
+      {
+        "texto": "salon 1105, el proyector no da imagen",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "salon 1105",
+          "equipo": "proyector"
+        },
+        "error": null,
+        "ms": 1623,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "pantalla azul en la de inventario 45871",
+        "servicio": "soporte",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "inventario 45871"
+        },
+        "error": null,
+        "ms": 791
+      },
+      {
+        "texto": "edificio 3 tercer piso sin red desde la mañana",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "edificio 3 tercer piso"
+        },
+        "error": null,
+        "ms": 784,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "el cable de red del lab 2 no sirve",
+        "datos": {
+          "tipo_falla": "red",
+          "ubicacion": "lab 2"
+        },
+        "error": null,
+        "ms": 941,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "La PC-08 del laboratorio de sistemas no reconoce el teclado",
+        "datos": {
+          "tipo_falla": "equipo",
+          "ubicacion": "laboratorio de sistemas",
+          "equipo": "PC-08"
+        },
+        "error": null,
+        "ms": 1222,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "no me deja conectarme a la red ESCOM",
+        "datos": {
+          "tipo_falla": "red"
+        },
+        "error": null,
+        "ms": 1022,
+        "servicio": "soporte"
+      },
+      {
+        "texto": "me bloquearon el correo",
+        "servicio": "correo",
+        "datos": {
+          "tipo_tramite": "bloqueo"
+        },
+        "error": null,
+        "ms": 8795
+      },
+      {
+        "texto": "no me acuerdo de la contra del institucional",
+        "servicio": "correo",
+        "datos": {
+          "tipo_tramite": "contrasena"
+        },
+        "error": null,
+        "ms": 955
+      },
+      {
+        "texto": "soy de nuevo ingreso y no tengo correo",
+        "servicio": "correo",
+        "datos": {
+          "tipo_tramite": "cuenta_nueva"
+        },
+        "error": null,
+        "ms": 927
+      },
+      {
+        "texto": "dice cuenta suspendida",
+        "servicio": "correo",
+        "datos": {
+          "tipo_tramite": "bloqueo"
+        },
+        "error": null,
+        "ms": 1247
+      },
+      {
+        "texto": "perdi mi contraseña y el codigo de verificacion no me llega",
+        "datos": {
+          "tipo_tramite": "contrasena"
+        },
+        "error": null,
+        "ms": 2853,
+        "servicio": "correo"
+      },
+      {
+        "texto": "quiero que me den de alta mi cuenta @alumno",
+        "datos": {
+          "tipo_tramite": "cuenta_nueva"
+        },
+        "error": null,
+        "ms": 971,
+        "servicio": "correo"
+      },
+      {
+        "texto": "bloqueada",
+        "datos": {
+          "tipo_tramite": "bloqueo"
+        },
+        "error": null,
+        "ms": 1068,
+        "servicio": "correo"
+      },
+      {
+        "texto": "la nueva",
+        "datos": {
+          "tipo_tramite": "cuenta_nueva"
+        },
+        "error": null,
+        "ms": 1538,
+        "servicio": "correo"
+      },
+      {
+        "texto": "cuando abren inscripciones",
+        "datos": {},
+        "error": null,
+        "ms": 694,
+        "servicio": null
+      },
+      {
+        "texto": "necesito una constancia para el viernes",
+        "datos": {},
+        "error": null,
+        "ms": 763,
+        "servicio": "laptop"
+      },
+      {
+        "texto": "hola buenas tardes",
+        "datos": {},
+        "error": null,
+        "ms": 557,
+        "servicio": null
+      },
+      {
+        "texto": "si",
+        "datos": {},
+        "error": null,
+        "ms": 576,
+        "servicio": null
+      },
+      {
+        "texto": "gracias!!",
+        "datos": {},
+        "error": null,
+        "ms": 632,
+        "servicio": null
+      },
+      {
+        "texto": "a que hora cierran la udi",
+        "datos": {},
+        "error": null,
+        "ms": 607,
+        "servicio": null
+      },
+      {
+        "texto": "no puedo entrar al saes",
+        "datos": {},
+        "error": null,
+        "ms": 711,
+        "servicio": null
+      },
+      {
+        "texto": "el profe no ha subido calificaciones",
+        "datos": {},
+        "error": null,
+        "ms": 711,
+        "servicio": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,236 @@
+prueba 1: 'Hola oigan una duda, ¿será que me pueden prestar u' → {'asignatura': 'Redes', 'docente': 'Pérez', 'fecha': '2026-11-10', 'hora_inicio': '09:00', 'hora_fin': '11:00'}
+prueba 2: 'Oigan necesito una lap de urgencia para hoy a las ' → {'fecha': '2026-11-09', 'hora_inicio': '07:00'}
+prueba 3: 'Buenas tardes, ¿me prestan una computadora para In' → {'asignatura': 'Inteligencia Artificial', 'docente': 'maestra Gómez', 'fecha': '2026-11-10', 'hora_inicio': '14:00', 'hora_fin': '16:00'}
+prueba 4: 'Disculpen la molestia, ¿tendrán una laptop disponi' → {'asignatura': 'Bases de Datos', 'docente': 'Ramírez', 'fecha': '2026-11-04', 'hora_inicio': '11:00'}
+prueba 5: 'Hola, necesito que me presten una compu urgente pa' → {'asignatura': 'Compilación', 'docente': 'Soto', 'fecha': '2026-11-15', 'hora_inicio': '10:00', 'hora_fin': '12:00'}
+prueba 6: 'Oigan una duda, ¿me prestan una laptop para la mat' → {'asignatura': 'Estructuras de Datos', 'fecha': '2026-11-10', 'hora_inicio': '07:00', 'hora_fin': '09:00'}
+prueba 7: 'Hola buenos días, ¿será que me prestan una máquina' → {'asignatura': 'Sistemas Operativos', 'docente': 'López', 'fecha': '2026-11-12', 'hora_inicio': '15:00'}
+prueba 8: 'Ayuda por favor, necesito una laptop para Programa' → {'asignatura': 'Programaci&oacute;n', 'docente': 'Morales', 'fecha': '2026-11-13', 'hora_inicio': '11:00', 'hora_fin': '13:00'}
+prueba 9: 'Oigan una pregunta rápida, ¿me prestan una compu p' → {'asignatura': 'Arquitectura', 'docente': 'Torres', 'fecha': '2026-10-12'}
+prueba 10: 'Hola, ¿me pueden prestar una laptop para la prácti' → {'asignatura': 'Redes 2', 'docente': 'Hernández', 'fecha': '2026-11-16', 'hora_inicio': '08:00'}
+prueba 11: 'Buenas tardes, ¿tienen alguna laptop para la clase' → {'asignatura': 'Visión Artificial', 'docente': 'Castillo', 'fecha': '2026-11-09', 'hora_inicio': '16:00', 'hora_fin': '19:00'}
+prueba 12: 'Oigan tengo prisa, ¿me prestan una laptop para la ' → {'asignatura': 'Ciberseguridad', 'docente': 'Vázquez', 'fecha': '2026-11-11', 'hora_inicio': '10:00'}
+prueba 13: 'Hola, ¿será que me prestan una laptop para la mate' → {'asignatura': 'Minería de Datos', 'docente': 'Mendoza', 'fecha': '2026-11-20', 'hora_inicio': '12:00', 'hora_fin': '14:00'}
+prueba 14: 'Oigan una duda, ¿me prestan una compu para la clas' → {'asignatura': 'Robótica', 'docente': 'Ríos', 'fecha': '2026-11-10', 'hora_inicio': '13:00'}
+prueba 15: 'Buenas tardes, necesito que me presten un equipo p' → {'asignatura': 'Paradigmas', 'docente': 'Vargas', 'fecha': '2026-11-13', 'hora_inicio': '07:00', 'hora_fin': '09:00'}
+prueba 16: 'Hola, ¿me prestan una laptop para la clase de Web ' → {'asignatura': 'Web', 'docente': 'Jiménez', 'fecha': '2026-11-16', 'hora_inicio': '15:00', 'hora_fin': '18:00'}
+prueba 17: 'Oigan una pregunta, ¿tienen una laptop para la cla' → {'asignatura': 'Redes Neuronales', 'docente': 'Castro', 'fecha': '2026-11-10', 'hora_inicio': '09:00'}
+prueba 18: 'Hola, necesito una laptop para hoy a las 12 para l' → {'asignatura': 'Interacci&oacute;n Humano Computadora', 'docente': 'Rivas', 'fecha': '2026-11-09', 'hora_inicio': '12:00'}
+prueba 19: 'Disculpen, ¿será que me prestan una máquina para l' → {'asignatura': 'Seguridad', 'docente': 'Ortiz', 'fecha': '2026-12-18', 'hora_inicio': '10:00', 'hora_fin': '12:00'}
+prueba 20: 'Oigan tengo prisa, ¿me prestan una compu para la c' → {'asignatura': 'Modelado con Flores', 'docente': 'Flores', 'fecha': '2026-11-12', 'hora_inicio': '13:00', 'hora_fin': '15:00'}
+prueba 21: 'Hola, ¿me prestan una laptop para la clase de Sist' → {'asignatura': 'Sistemas Inteligentes', 'docente': 'Silva', 'fecha': '2026-11-10', 'hora_inicio': '09:00', 'hora_fin': '11:00'}
+prueba 22: 'Oigan una duda, ¿me pueden prestar una computadora' → {'asignatura': 'Cloud Computing', 'docente': 'Rojas', 'fecha': '2026-11-11', 'hora_inicio': '16:00'}
+prueba 23: 'Buenas tardes, ¿tienen alguna laptop para la clase' → {'asignatura': 'Big Data', 'docente': 'Medina', 'fecha': '2026-11-10', 'hora_inicio': '11:00', 'hora_fin': '13:00'}
+prueba 24: 'Hola, necesito que me presten una laptop para la m' → {'asignatura': 'Procesamiento', 'docente': 'Cruz', 'fecha': '2026-11-13', 'hora_inicio': '07:00'}
+prueba 25: 'Oigan una pregunta, ¿me prestan una compu para la ' → {'asignatura': 'Graficación', 'docente': 'Romero', 'fecha': '2026-11-16', 'hora_inicio': '14:00', 'hora_fin': '17:00'}
+prueba 26: 'Hola, ¿será que me prestan una laptop para la clas' → {'asignatura': 'Compilers', 'docente': 'Navarro', 'fecha': '2027-01-05', 'hora_inicio': '10:00', 'hora_fin': '12:00'}
+prueba 27: 'Buenas tardes, ¿me prestan un equipo para la clase' → {'asignatura': 'Simulación', 'docente': 'Aguilar', 'fecha': '2026-11-12', 'hora_inicio': '15:00'}
+prueba 28: 'Oigan tengo prisa, necesito una laptop para la cla' → {'asignatura': 'Linux', 'docente': 'Dom<++>inguez', 'fecha': '2026-11-09', 'hora_inicio': '08:00', 'hora_fin': '10:00'}
+prueba 29: 'Hola, ¿me prestan una laptop para la clase de Peri' → {'asignatura': 'Periféricos', 'docente': 'Vega', 'fecha': '2026-11-10', 'hora_inicio': '11:00'}
+prueba 30: 'Oigan una duda, ¿tienen una compu para la práctica' → {'asignatura': 'Redes Inalambricas', 'docente': 'Luna', 'fecha': '2026-11-10', 'hora_inicio': '13:00', 'hora_fin': '15:00'}
+prueba 31: 'Hola buenos días, ¿me prestan una laptop para la c' → {'asignatura': 'Multimedia', 'docente': 'Ramos', 'fecha': '2026-11-11', 'hora_inicio': '09:00', 'hora_fin': '11:00'}
+prueba 32: 'Disculpen, ¿será que me prestan una máquina para l' → {'asignatura': 'Tópicos', 'docente': 'Guerrero', 'fecha': '2026-11-22', 'hora_inicio': '17:00'}
+prueba 33: 'Oigan una pregunta rápida, ¿me prestan una laptop ' → {'asignatura': 'Arquitectura de Computadoras', 'docente': 'Mendez', 'fecha': '2026-11-16', 'hora_inicio': '07:00', 'hora_fin': '10:00'}
+prueba 34: 'Hola, necesito una computadora para la práctica de' → {'asignatura': 'Interfaces', 'docente': 'Salazar', 'fecha': '2026-11-10', 'hora_inicio': '11:00', 'hora_fin': '13:00'}
+prueba 35: 'Buenas tardes, ¿me prestan una laptop para la clas' → {'asignatura': 'Automatización', 'docente': 'Leon', 'fecha': '2026-11-12', 'hora_inicio': '14:00'}
+prueba 36: 'Oigan tengo prisa, ¿me prestan una compu para la c' → {'asignatura': 'Realidad Virtual', 'docente': 'Soto', 'fecha': '2026-11-13', 'hora_inicio': '16:00', 'hora_fin': '18:00'}
+prueba 37: 'Hola, ¿será que me prestan una laptop para la clas' → {'asignatura': 'Dispositivos con Fuentes', 'fecha': '2026-10-10', 'hora_inicio': '09:00'}
+prueba 38: 'Oigan una duda, ¿tienen una laptop para la clase d' → {'asignatura': 'Bioingenieria', 'docente': 'Pineda', 'fecha': '2026-11-09', 'hora_inicio': '08:00', 'hora_fin': '10:00'}
+prueba 39: 'Buenas tardes, ¿me prestan un equipo para la clase' → {'asignatura': 'Criptografia', 'docente': 'Alanis', 'fecha': '2026-11-09', 'hora_inicio': '15:00'}
+prueba 40: 'Hola, necesito una laptop para la clase de Vision ' → {'asignatura': 'Vision', 'docente': 'Estrada', 'fecha': '2026-11-10', 'hora_inicio': '10:00', 'hora_fin': '12:00'}
+prueba 41: 'Hola buenas tardes, disculpen la molestia pero el ' → {'tipo_falla': 'red', 'ubicacion': 'salón 2104'}
+prueba 42: 'Oigan una duda, ¿a quién le puedo reportar que la ' → {'tipo_falla': 'equipo', 'ubicacion': 'laboratorio 4', 'equipo': 'máquina 8'}
+prueba 43: 'Oigan qué onda con el internet, no hay internet en' → {'tipo_falla': 'red', 'ubicacion': 'edificio 1'}
+prueba 44: 'Disculpen, en la compu 12 del lab 2 no abre el pro' → {'tipo_falla': 'equipo', 'ubicacion': 'lab 2', 'equipo': 'compu 12'}
+prueba 45: 'Buenas noches, el 10 de octubre a las 15 h la PC 0' → {'tipo_falla': 'red', 'equipo': 'PC 05'}
+prueba 46: '¿Será que me pueden ayudar? En la máquina 192.168.' → {'tipo_falla': 'equipo', 'ubicacion': 'laboratorio 1', 'equipo': '192.168.1.45'}
+prueba 47: 'Buenas mañanas, tenemos examen mañana de 8 a 10 y ' → {'tipo_falla': 'red', 'ubicacion': 'salón 1205'}
+prueba 48: 'El profesor Ramírez nos pidió avisar que la PC 3 n' → {'tipo_falla': 'equipo', 'ubicacion': 'biblioteca', 'equipo': 'PC 3'}
+prueba 49: 'Ayuda por favor, estamos en Algoritmos de 13:00 a ' → {'tipo_falla': 'equipo', 'equipo': '22'}
+prueba 50: 'Hola, en el lab 6 la red inalámbrica está caídísim' → {} ERROR Gemini no respondió: ServerError
+prueba 51: 'Disculpe la molestia, el martes en la clase de Bas' → {'tipo_falla': 'equipo', 'equipo': '01'}
+prueba 52: '¿Dónde reporto que el 15/11 en el laboratorio 3 la' → {'tipo_falla': 'equipo', 'ubicacion': 'laboratorio 3', 'equipo': 'máquina 14'}
+prueba 53: 'Oigan, el internet está súper lento en el laborato' → {'tipo_falla': 'red', 'ubicacion': 'laboratorio 5'}
+prueba 54: 'Buenas tardes, en la materia de Visión por Computa' → {'tipo_falla': 'equipo', 'equipo': 'PC 9'}
+prueba 55: 'Hola, a las 12 h el equipo 192.168.1.102 se quedó ' → {'tipo_falla': 'red', 'ubicacion': 'lab 1', 'equipo': '192.168.1.102'}
+prueba 56: 'Oigan una pregunta rápida, ¿por qué no hay señal d' → {'tipo_falla': 'red', 'ubicacion': 'edificio 3'}
+prueba 57: 'Disculpen pero la compu 7 del salón 2101 marca err' → {'tipo_falla': 'equipo', 'ubicacion': 'salón 2101', 'equipo': 'computadora 7'}
+prueba 58: 'Profe Mendoza nos dijo que la máquina con inventar' → {'tipo_falla': 'equipo', 'equipo': '45321'}
+prueba 59: 'Buenas, el viernes a las 14 h en Compiladores fall' → {'tipo_falla': 'red', 'ubicacion': 'lab 4'}
+prueba 60: '¿Nos pueden tirar paro? En el laboratorio 2 la PC ' → {'tipo_falla': 'equipo', 'ubicacion': 'laboratorio 2', 'equipo': 'PC 17'}
+prueba 61: 'Ahorita a las 17:30 la red tira mucho paquete en e' → {'tipo_falla': 'red', 'ubicacion': 'salon 1108'}
+prueba 62: 'Hola, disculpen la molestia pero el 4 de noviembre' → {'tipo_falla': 'equipo', 'equipo': 'máquina 03'}
+prueba 63: 'Oigan reporto que la PC 10 del lab de redes no se ' → {'tipo_falla': 'equipo', 'ubicacion': 'lab de redes', 'equipo': 'PC 10'}
+prueba 64: 'Urge ayuda, de 11 a 13 el WiFi se desconecta cada ' → {'tipo_falla': 'red', 'ubicacion': 'salón 2002'}
+prueba 65: 'Buen día, en la compu 18 del lab 3 no sirve el pue' → {'tipo_falla': 'red', 'ubicacion': 'lab 3', 'equipo': 'compu 18'}
+prueba 66: 'Estimados soporte, en la clase de Procesamiento de' → {'tipo_falla': 'equipo', 'ubicacion': 'Procesamiento de Lenguaje Natural', 'equipo': 'PC 25'}
+prueba 67: 'Oigan una duda, ¿por qué la IP 192.168.1.15 no tie' → {'tipo_falla': 'red', 'equipo': '192.168.1.15'}
+prueba 68: 'Buenas noches, el laboratorio 6 se quedó totalment' → {'tipo_falla': 'red', 'ubicacion': 'laboratorio 6'}
+prueba 69: 'Disculpe, la compu 06 del salón 1004 no enciende e' → {'tipo_falla': 'equipo', 'ubicacion': 'salón 1004', 'equipo': 'compu 06'}
+prueba 70: 'El jueves a las 9 de la mañana en la máquina 11 la' → {'tipo_falla': 'red', 'ubicacion': 'Arquitectura de Computadoras', 'equipo': 'máquina 11'}
+prueba 71: 'Hola, ¿podrían enviar a un técnico al laboratorio ' → {'tipo_falla': 'equipo', 'ubicacion': 'laboratorio 1', 'equipo': 'PC 02'}
+prueba 72: 'Buenas tardes, el internet no funciona de 15 a 17 ' → {'tipo_falla': 'red', 'ubicacion': 'edificio 2'}
+prueba 73: 'Oigan, en la compu 30 no abre el software de Simul' → {'tipo_falla': 'equipo', 'equipo': 'computadora 30', 'ubicacion': 'Simulación'}
+prueba 74: 'Buenas mañanas, reportando que la red de laborator' → {'tipo_falla': 'red', 'ubicacion': 'lab 5'}
+prueba 75: 'Hola, el 20/10 en el salón 2102 la máquina 5 tenía' → {'tipo_falla': 'equipo', 'ubicacion': 'salón 2102', 'equipo': 'máquina 5'}
+prueba 76: 'Disculpen, estamos con el profesor Domínguez en Cr' → {'tipo_falla': 'red', 'ubicacion': 'Criptografía', 'equipo': 'PC 16'}
+prueba 77: '¿A qué hora van a reparar el internet del lab 4? L' → {'tipo_falla': 'red', 'ubicacion': 'lab 4'}
+prueba 78: 'Buenas tardes, en la compu 13 del laboratorio 3 no' → {} ERROR Gemini no respondió: ServerError
+prueba 79: 'Oigan, la IP 192.168.1.88 no responde a ping y se ' → {'tipo_falla': 'equipo', 'equipo': '192.168.1.88'}
+prueba 80: 'Hola, mañana a las 7 de la mañana la compu 08 del ' → {'tipo_falla': 'equipo', 'ubicacion': 'lab 2', 'equipo': 'compu 08'}
+prueba 81: 'Oigan una duda, me sale que mi cuenta está bloquea' → {'tipo_tramite': 'bloqueo'}
+prueba 82: 'Buenas tardes, no me acuerdo de la contraseña de m' → {'tipo_tramite': 'contrasena'}
+prueba 83: 'Hola, disculpen la molestia pero soy de primer sem' → {'tipo_tramite': 'cuenta_nueva'}
+prueba 84: 'Profesor me urge solucionar esto, olvidé mi contra' → {'tipo_tramite': 'contrasena'}
+prueba 85: 'Buenas, disculpen ¿dónde puedo ir si me bloquearon' → {'tipo_tramite': 'bloqueo'}
+prueba 86: 'Hola a todos, una pregunta rápida: no me abre la p' → {'tipo_tramite': 'contrasena'}
+prueba 87: 'Oigan me podrían ayudar a tramitar correo instituc' → {} ERROR Gemini no respondió: ServerError
+prueba 88: 'Buenas tardes, mi cuenta de correo fue bloqueada d' → {'tipo_tramite': 'bloqueo'}
+prueba 89: 'Oigan qué tal, se me olvidó la clave de mi correo ' → {'tipo_tramite': 'contrasena'}
+prueba 90: 'Hola, disculpen ¿con quién puedo ver la solicitud ' → {'tipo_tramite': 'cuenta_nueva'}
+prueba 91: 'Urge ayuda, me bloquearon el correo institucional ' → {'tipo_tramite': 'bloqueo'}
+prueba 92: 'Buenas, perdí mi contraseña de correo y no puedo a' → {'tipo_tramite': 'contrasena'}
+prueba 93: 'Disculpen la hora, ¿el trámite para dar de alta el' → {}
+prueba 94: 'Hola, oigan, intento entrar a mi correo pero me ma' → {'tipo_tramite': 'bloqueo'}
+prueba 95: 'Oigan una consulta, ¿cuánto tardan en restablecer ' → {}
+prueba 96: 'Buenas tardes, requiero crear cuenta institucional' → {'tipo_tramite': 'cuenta_nueva'}
+prueba 97: 'Ayuda por favor, mi cuenta sigue bloqueada desde e' → {'tipo_tramite': 'bloqueo'}
+prueba 98: 'Hola, me aparece error de autenticación porque no ' → {'tipo_tramite': 'contrasena'}
+prueba 99: 'Disculpen, ¿qué requisitos piden para la apertura ' → {}
+prueba 100: 'Buenas noches, me da mensaje de cuenta bloqueada t' → {'tipo_tramite': 'bloqueo'}
+prueba 101: 'Oigan, cambié de celular y no me acuerdo la contra' → {'tipo_tramite': 'contrasena'}
+prueba 102: 'Hola, quisiera saber cómo solicitar correo institu' → {}
+prueba 103: 'Profesor Martínez buenas tardes, disculpe pero me ' → {'tipo_tramite': 'bloqueo'}
+prueba 104: 'Hola, me marca contraseña incorrecta repetidamente' → {'tipo_tramite': 'contrasena'}
+prueba 105: 'Buenas tardes, ¿cuál es el formato para pedir la r' → {} ERROR Gemini no respondió: ServerError
+prueba 106: 'Oigan en la máquina 7 del lab 5 el WiFi no agarra ' → {'tipo_falla': 'red', 'ubicacion': 'lab 5', 'equipo': 'máquina 7'}
+prueba 107: 'Disculpen, no me acuerdo de la contra de mi correo' → {'tipo_tramite': 'contrasena'}
+prueba 108: 'Hola, necesito tramitar mi primer correo instituci' → {'tipo_tramite': 'cuenta_nueva'}
+prueba 109: 'Buenas noches, intenté ingresar en la PC 3 pero no' → {'tipo_falla': 'equipo', 'equipo': 'PC 3'}
+prueba 110: 'Oigan me urge ayuda, extravié mi contraseña de la ' → {'tipo_tramite': 'contrasena'}
+prueba 111: 'Hola, quisiera saber si puedo tramitar nueva cuent' → {}
+prueba 112: 'Buenas tardes, se me bloqueó el correo institucion' → {'tipo_tramite': 'bloqueo'}
+prueba 113: 'Disculpen una duda, no recuerdo mi contraseña del ' → {'tipo_tramite': 'contrasena'}
+prueba 114: 'Hola, ¿cuáles son los pasos para crear mi cuenta d' → {}
+prueba 115: 'Oigan desde la mañana me sale cuenta bloqueada al ' → {'tipo_tramite': 'bloqueo'}
+prueba 116: 'Buenas tardes, olvidé la clave de mi correo del po' → {'tipo_tramite': 'contrasena'}
+prueba 117: 'Hola, soy alumno de reingreso y no tengo correo in' → {}
+prueba 118: 'Disculpen la prisa, me bloquearon la cuenta y no p' → {'tipo_tramite': 'bloqueo'}
+prueba 119: 'Oigan una pregunta, ¿dónde restablezco si no me sé' → {}
+prueba 120: 'Hola buenas tardes, necesito registrarme para soli' → {'tipo_tramite': 'cuenta_nueva'}
+prueba 121: 'el jueves de 10 a 12' → {'fecha': '2026-11-12', 'hora_inicio': '10:00', 'hora_fin': '12:00'}
+prueba 122: 'Sistemas Operativos con la profa Herrera' → {'asignatura': 'Sistemas Operativos', 'docente': 'profa Herrera'}
+prueba 123: 'lab 4 pc 18' → {'ubicacion': 'lab 4', 'equipo': 'pc 18'}
+prueba 124: 'mañana a las 3' → {'fecha': '2026-11-10', 'hora_inicio': '15:00'}
+prueba 125: 'el WiFi no agarra' → {'tipo_falla': 'red'}
+prueba 126: 'olvidé la contraseña' → {'tipo_tramite': 'contrasena'}
+prueba 127: 'en el salón 1102' → {'ubicacion': 'salón 1102'}
+prueba 128: 'Redes de Computadoras en el laboratorio 3' → {'ubicacion': 'laboratorio 3'}
+prueba 129: 'con el profe García de 8 a 10 am' → {'docente': 'García', 'hora_inicio': '08:00', 'hora_fin': '10:00'}
+prueba 130: 'mañana compu 14 no prende' → {'tipo_falla': 'equipo', 'equipo': 'compu 14'}
+prueba 131: 'me bloquearon la cuenta desde el lunes' → {'tipo_tramite': 'bloqueo'}
+prueba 132: 'Inteligencia Artificial' → {'asignatura': 'Inteligencia Artificial'}
+prueba 133: 'el 15 de noviembre de 14:00 a 16:00' → {} ERROR Gemini no respondió: ServerError
+prueba 134: 'no tengo correo institucional' → {'tipo_tramite': 'cuenta_nueva'}
+prueba 135: 'máquina 7 en salón 2204' → {} ERROR Gemini no respondió: ServerError
+prueba 136: 'se congela la pantalla en lab 5' → {'tipo_falla': 'equipo', 'ubicacion': 'lab 5'}
+prueba 137: 'el WiFi no agarra en el edificio 2' → {'tipo_falla': 'red', 'ubicacion': 'edificio 2'}
+prueba 138: 'es para la clase de Compiladores con Ana Ruiz' → {'asignatura': 'Compiladores', 'docente': 'Ana Ruiz'}
+prueba 139: 'el viernes a las 11' → {'fecha': '2026-11-13', 'hora_inicio': '11:00'}
+prueba 140: 'perdí mi contraseña de mi cuenta' → {'tipo_tramite': 'contrasena'}
+prueba 141: 'PC 05 no abre el programa' → {'tipo_falla': 'equipo', 'equipo': 'PC 05'}
+prueba 142: 'Bases de Datos con López el martes' → {'asignatura': 'Bases de Datos', 'docente': 'López', 'fecha': '2026-11-10'}
+prueba 143: 'de 7 a 9 de la mañana' → {'hora_inicio': '07:00', 'hora_fin': '09:00'}
+prueba 144: 'en laboratorio 6 máquina 12' → {'ubicacion': 'laboratorio 6', 'equipo': 'máquina 12'}
+prueba 145: 'crear mi cuenta por favor' → {'tipo_tramite': 'cuenta_nueva'}
+prueba 146: 'está bloqueado mi correo' → {'tipo_tramite': 'bloqueo'}
+prueba 147: 'Cálculo Multivariable en el salón 1005' → {'ubicacion': 'salón 1005'}
+prueba 148: 'Visión por Computadora con Hernández hasta las 18:' → {'asignatura': 'Visión por Computadora', 'docente': 'Hernández', 'hora_fin': '18:00'}
+prueba 149: '24/11 de 15:00 a 17:00' → {'fecha': '2026-11-24', 'hora_inicio': '15:00', 'hora_fin': '17:00'}
+prueba 150: 'no se conecta a la red la PC 3' → {'tipo_falla': 'red', 'equipo': 'PC 3'}
+prueba 151: 'Procesamiento del Lenguaje Natural con Morales' → {'asignatura': 'Procesamiento del Lenguaje Natural', 'docente': 'Morales'}
+prueba 152: 'hoy a las 13:30 en lab 2' → {'ubicacion': 'lab 2'}
+prueba 153: 'se apaga sola la compu 22' → {'tipo_falla': 'equipo', 'equipo': '22'}
+prueba 154: 'Álgebra Lineal con Carlos Pérez' → {'asignatura': 'Álgebra Lineal', 'docente': 'Carlos Pérez'}
+prueba 155: 'mi cuenta figura bloqueada' → {} ERROR Gemini no respondió: ServerError
+prueba 156: 'Estructuras de Datos el miércoles de 9 a 11' → {'asignatura': 'Estructuras de Datos', 'fecha': '2026-11-11', 'hora_inicio': '09:00', 'hora_fin': '11:00'}
+prueba 157: 'tramitar mi correo por primera vez' → {'tipo_tramite': 'cuenta_nueva'}
+prueba 158: 'no me acuerdo de mi clave' → {'tipo_tramite': 'contrasena'}
+prueba 159: 'Criptografía en el edificio 1' → {'asignatura': 'Criptografía', 'ubicacion': 'edificio 1'}
+prueba 160: 'el 4 de noviembre a las 10 de la mañana' → {'fecha': '2026-11-04', 'hora_inicio': '10:00'}
+prueba 161: '¿Cuándo es la entrega de documentos para la beca e' → {}
+prueba 162: 'Hola, necesito una constancia de estudios para el ' → {}
+prueba 163: 'Disculpe, ¿a qué hora atienden para sellar la bole' → {}
+prueba 164: 'Buenas tardes, quisiera saber los requisitos para ' → {}
+prueba 165: '¿El trámite de inscripción para Visión por Computa' → {}
+prueba 166: '¿Dónde entrego mi reporte de servicio social el ma' → {}
+prueba 167: 'Requiero información sobre la baja extemporánea de' → {}
+prueba 168: '¿El registro de becas de desempeño estará abierto ' → {}
+prueba 169: 'Tengo una duda con mi dictamen para la materia de ' → {}
+prueba 170: '¿Hasta cuándo puedo entregar la liberación de serv' → {}
+prueba 171: 'Quiero pedir un justificante para la clase de Inte' → {}
+prueba 172: '¿Cuál es el proceso para tramitar el certificado p' → {}
+prueba 173: 'Buenas noches, ¿la revalidación de materias se hac' → {}
+prueba 174: 'Oigan, ¿cuándo es el último día para la solicitud ' → {}
+prueba 175: '¿Puedo solicitar una constancia con crédito promed' → {}
+prueba 176: '¿A qué hora entregan credenciales reprogramadas en' → {}
+prueba 177: 'Disculpe, para el trámite del título profesional, ' → {}
+prueba 178: '¿Necesito cita previa para el alta de electivas de' → {}
+prueba 179: '¿El sello de la constancia de inscripción con Lópe' → {}
+prueba 180: 'Buenas tardes, ¿cuándo abren la recepción de docum' → {}
+dificil 1: 'No puedo entrar a mi correo' → {'tipo_tramite': 'bloqueo'}
+dificil 2: 'Se me olvidó mi contraseña' → {'tipo_tramite': 'contrasena'}
+dificil 3: 'Necesito una compu para mi clase de las 3' → {'hora_inicio': '15:00'}
+dificil 4: 'No me conecta la red del laboratorio' → {'tipo_falla': 'red'}
+dificil 5: 'El WiFi no agarra' → {'tipo_falla': 'red'}
+dificil 6: 'La lap no prende' → {'tipo_falla': 'equipo'}
+dificil 7: 'No abre el software de la materia' → {'tipo_falla': 'equipo'}
+dificil 8: 'ocupo maquina pa la practica de las 7' → {'hora_inicio': '07:00'}
+dificil 9: 'lap pal jueves 10 a 12 redes con chavez' → {'asignatura': 'redes', 'docente': 'chavez', 'fecha': '2026-11-12', 'hora_inicio': '10:00', 'hora_fin': '12:00'}
+dificil 10: 'me prestan compu mañana? tengo PLN a las 4 con la ' → {'asignatura': 'PLN', 'docente': 'Dra. Salinas', 'fecha': '2026-11-10', 'hora_inicio': '16:00'}
+dificil 11: 'necesito laptop el 20 de nov de 13:00 a 15:00' → {'fecha': '2026-11-20', 'hora_inicio': '13:00', 'hora_fin': '15:00'}
+dificil 12: 'para bases de datos, profe Ortega, el lunes' → {'asignatura': 'bases de datos', 'docente': 'Ortega', 'fecha': '2026-11-09'}
+dificil 13: 'de 8:30 a 10' → {'hora_inicio': '08:30', 'hora_fin': '10:00'}
+dificil 14: 'hasta las 6 la regreso' → {'hora_fin': '18:00'}
+dificil 15: 'el viernes' → {'fecha': '2026-11-13'}
+dificil 16: 'Calculo aplicado' → {'asignatura': 'Calculo aplicado'}
+dificil 17: 'con la maestra Itzel Ramos' → {'docente': 'Itzel Ramos'}
+dificil 18: 'pasado mañana a las once' → {} ERROR Gemini no respondió: ServerError
+dificil 19: 'Buen día, solicito un equipo portátil para la sesi' → {'asignatura': 'Aprendizaje de Máquina', 'fecha': '2026-12-03', 'hora_inicio': '09:00', 'hora_fin': '11:00'}
+dificil 20: 'hoy en la tarde como a las 5' → {'fecha': '2026-11-09', 'hora_inicio': '17:00'}
+dificil 21: 'una compu pa sistemas distribuidos hoy de 1 a 3' → {'asignatura': 'sistemas distribuidos', 'fecha': '2026-11-09', 'hora_inicio': '13:00', 'hora_fin': '15:00'}
+dificil 22: 'mi clase es con el profe y es mañana' → {'fecha': '2026-11-10'}
+dificil 23: 'la de compiladores' → {'asignatura': 'compiladores'}
+dificil 24: 'el martes de 7 a 8:30' → {'fecha': '2026-11-10', 'hora_inicio': '07:00', 'hora_fin': '08:30'}
+dificil 25: 'la pc 12 del lab 3 no prende' → {'tipo_falla': 'equipo', 'ubicacion': 'lab 3', 'equipo': 'pc 12'}
+dificil 26: 'no hay internet en el 2104' → {} ERROR Gemini no respondió: ServerError
+dificil 27: 'se congela la compu 7 del laboratorio de redes' → {'tipo_falla': 'equipo', 'ubicacion': 'laboratorio de redes', 'equipo': 'compu 7'}
+dificil 28: 'lab 5 maquina 22' → {'ubicacion': 'lab 5', 'equipo': 'maquina 22'}
+dificil 29: 'la ip es 10.100.4.25' → {} ERROR Gemini no respondió: ServerError
+dificil 30: 'en la biblioteca el wifi esta lentisimo' → {} ERROR Gemini no respondió: ServerError
+dificil 31: 'no jala el matlab en la 14' → {'tipo_falla': 'equipo', 'ubicacion': '14', 'equipo': 'matlab'}
+dificil 32: 'es de red' → {'tipo_falla': 'red'}
+dificil 33: 'es la computadora' → {'tipo_falla': 'equipo'}
+dificil 34: 'La lap que me prestaron no prende' → {} ERROR Gemini no respondió: ServerError
+dificil 35: 'salon 1105, el proyector no da imagen' → {'tipo_falla': 'equipo', 'ubicacion': 'salon 1105', 'equipo': 'proyector'}
+dificil 36: 'pantalla azul en la de inventario 45871' → {} ERROR Gemini no respondió: ServerError
+dificil 37: 'edificio 3 tercer piso sin red desde la mañana' → {'tipo_falla': 'red', 'ubicacion': 'edificio 3 tercer piso'}
+dificil 38: 'el cable de red del lab 2 no sirve' → {'tipo_falla': 'red', 'ubicacion': 'lab 2'}
+dificil 39: 'La PC-08 del laboratorio de sistemas no reconoce e' → {'tipo_falla': 'equipo', 'ubicacion': 'laboratorio de sistemas', 'equipo': 'PC-08'}
+dificil 40: 'no me deja conectarme a la red ESCOM' → {'tipo_falla': 'red'}
+dificil 41: 'me bloquearon el correo' → {} ERROR Gemini no respondió: ServerError
+dificil 42: 'no me acuerdo de la contra del institucional' → {} ERROR Gemini no respondió: ServerError
+dificil 43: 'soy de nuevo ingreso y no tengo correo' → {} ERROR Gemini no respondió: ServerError
+dificil 44: 'dice cuenta suspendida' → {} ERROR Gemini no respondió: ServerError
+dificil 45: 'perdi mi contraseña y el codigo de verificacion no' → {'tipo_tramite': 'contrasena'}
+dificil 46: 'quiero que me den de alta mi cuenta @alumno' → {'tipo_tramite': 'cuenta_nueva'}
+dificil 47: 'bloqueada' → {'tipo_tramite': 'bloqueo'}
+dificil 48: 'la nueva' → {'tipo_tramite': 'cuenta_nueva'}
+dificil 49: 'cuando abren inscripciones' → {}
+dificil 50: 'necesito una constancia para el viernes' → {}
+dificil 51: 'hola buenas tardes' → {}
+dificil 52: 'si' → {}
+dificil 53: 'gracias!!' → {}
+dificil 54: 'a que hora cierran la udi' → {}
+dificil 55: 'no puedo entrar al saes' → {}
+dificil 56: 'el profe no ha subido calificaciones' → {}

@@ -1,0 +1,67 @@
+{
+  "modelo": "BETO (dccuchile/bert-base-spanish-wwm-cased) con ajuste fino para reconocimiento de entidades",
+  "dispositivo": "cuda",
+  "mejor_epoca": 8,
+  "historial": [
+    {
+      "epoca": 1,
+      "perdida": 85.5071,
+      "f1_validacion": 0.8157
+    },
+    {
+      "epoca": 2,
+      "perdida": 10.0738,
+      "f1_validacion": 0.905
+    },
+    {
+      "epoca": 3,
+      "perdida": 3.8683,
+      "f1_validacion": 0.9208
+    },
+    {
+      "epoca": 4,
+      "perdida": 1.822,
+      "f1_validacion": 0.9273
+    },
+    {
+      "epoca": 5,
+      "perdida": 1.1072,
+      "f1_validacion": 0.9253
+    },
+    {
+      "epoca": 6,
+      "perdida": 0.6335,
+      "f1_validacion": 0.9335
+    },
+    {
+      "epoca": 7,
+      "perdida": 0.3047,
+      "f1_validacion": 0.9318
+    },
+    {
+      "epoca": 8,
+      "perdida": 0.2412,
+      "f1_validacion": 0.9351
+    }
+  ],
+  "segundos_entrenamiento": 76.5,
+  "frases_entrenamiento": 826,
+  "frases_validacion": 91,
+  "hiperparametros": {
+    "longitud": 96,
+    "lote": 16,
+    "epocas": 8,
+    "tasa": 5e-05,
+    "semilla": 42
+  },
+  "extractor_prueba.jsonl": {
+    "precision": 0.9005,
+    "exhaustividad": 0.9223,
+    "f1": 0.9113
+  },
+  "extractor_prueba_dificil.jsonl": {
+    "precision": 0.68,
+    "exhaustividad": 0.8095,
+    "f1": 0.7391
+  }
+}

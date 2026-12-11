@@ -1,0 +1,960 @@
+texto,etiqueta,origen
+"Solicito la apertura de una cuenta institucional de docente para el laboratorio de Sistemas Embebidos, inicio a impartir clases este próximo lunes a las 7 de la mañana.",correo,sintetico
+"Buenas tardes, ¿es posible solicitar una laptop para el taller de Robótica Móvil en el laboratorio de mecatrónica este viernes a las 14:00?",laptop,sintetico
+k papeles piden para liberar las electivas,fuera_alcance,sintetico
+"Oye disculpa, perdí mi credencial de la escuela, ¿con quién voy para tramitar la reposición?",fuera_alcance,sintetico
+Ocupo computadora para la práctica,laptop,sintetico
+¿Podrían verificar el estado de mi buzón de correo? Desde ayer a las 6 pm no me permite iniciar sesión y hoy a mediodía vence el plazo para enviar la documentación de servicio social.,correo,sintetico
+"Hola, intentamos abrir NetBeans en el laboratorio 5 para la clase de programación y manda un error de Java en todas las PCs.",soporte,sintetico
+Reciban un cordial saludo; me pongo en contacto porque el acceso a internet se encuentra completamente inhabilitado en las áreas comunes de ESCOM.,soporte,sintetico
+prestan laps para usar en los salones de escom,laptop,sintetico
+¿Tienen laptops disponibles para prestar?,laptop,sintetico
+"Buen día, me gustaría consultar si el módulo de fotocopiado escolar ofrece servicio de encuadernado y engargolado de documentos recepcionales.",fuera_alcance,sintetico
+Necesito una computadora portátil hoy,laptop,sintetico
+"Hola buenas tardes, ¿puedo pedir una lap para la práctica de hoy?",laptop,sintetico
+"Por medio de este mensaje, solicito su apoyo técnico dado que la red Ethernet del Laboratorio de Sistemas Digitales no está respondiendo.",soporte,sintetico
+"Estimado responsable de laboratorios, me dirijo a usted con la intención de reservar la sala de cómputo tres para impartir una capacitación extracurricular.",fuera_alcance,sintetico
+que tal intento entrar al correo de la escuela desde la compu de la sala de computo y no entra dice credenciales invalidas,correo,sintetico
+la compu 22 se apago de la nada y ya no quiere jalar de nuevo,soporte,sintetico
+"Estimado personal técnico de la Unidad de Informática, me gustaría solicitar la asignación en préstamo de una laptop para llevar a cabo la entrega de una práctica de desarrollo de software.",laptop,sintetico
+disculpen en el lab 5 no jala la terminal de linux no deja meter comandos,soporte,sintetico
+"Oye amigo, ¿aquí sacan copias a color o tengo que ir a la papelería de afuera de la escuela?",fuera_alcance,sintetico
+¿Cuánto tarda aproximadamente la expedición de la cédula y título profesional después de firmar el acta protocolaria?,fuera_alcance,sintetico
+"Hola, la red total del laboratorio de Electrónica cayó a las 12:00 pm y no podemos enviar el reporte.",soporte,sintetico
+"Vengo del edificio de gobierno, me comentaron que aquí en la Unidad de Informática me pueden regenerar la contraseña del correo para poder descargar las licencias de software de Base de Datos.",correo,sintetico
+¿Cómo pido una lap prestada?,laptop,sintetico
+"Buen día, escribo el presente mensaje para solicitar el blanqueo de clave de mi correo institucional, puesto que la he olvidado.",correo,sintetico
+"Hola, el enlace inalámbrico institucional nos desconecta a cada rato en el auditorio.",soporte,sintetico
+"Buenas tardes, requiero reservar el laboratorio de cómputo 4 para aplicar un examen departamental el próximo jueves de 2 a 4 pm.",fuera_alcance,sintetico
+"buenas tardes, se cayó el wifi de escom? no me deja conectar desde hace rato",soporte,sintetico
+"Hola, necesito pedir una computadora portátil para una prueba práctica en el laboratorio de cómputo básico.",laptop,sintetico
+"q show, matlab me pide una licencia rara y no nos deja entrar a la clase",soporte,sintetico
+"Disculpe la molestia, el sistema no me envía el correo alternativo para cambiar mi contraseña de la universidad.",correo,sintetico
+"Buenas tardes, ¿qué necesito para que me presten una laptop por dos horas para la sesión de Cómputo Paralelo en el laboratorio 2 a las 15:30?",laptop,sintetico
+"Buen día, les escribo para informar que he experimentado fallas constantes al intentar ingresar a mi cuenta de correo institucional desde el portal.",correo,sintetico
+se puede pedir una compu prestada para llevar al taller,laptop,sintetico
+"Buenas tardes, ¿dónde checo las fechas oficiales de la convocatoria de titulación curricular?",fuera_alcance,sintetico
+Resetear clave de correo ipn,correo,sintetico
+¿Cómo libero servicio social?,fuera_alcance,sintetico
+"Por medio de este correo, pido de la manera más atenta su apoyo para generar una clave temporal de acceso a mi cuenta institucional de alumno.",correo,sintetico
+olvide que correo me dieron cuando me inscribi como se cual es,correo,sintetico
+no sirve el internet en el laboratorio pesado 1 ayuda xfa,soporte,sintetico
+no quiere abrir el visual studio en esta maquina me marca error de dll,soporte,sintetico
+Por medio de esta comunicación solicito amablemente el préstamo de una computadora tipo laptop para utilizarla en una sesión académica presencial.,laptop,sintetico
+No sirve el wifi aquí,soporte,sintetico
+No conecta la red inalámbrica,soporte,sintetico
+no conecta la red cableada de la compu 12 del lds,soporte,sintetico
+¿Puedo pedir prestada una laptop para una práctica de Inteligencia Artificial en el aula 1205?,laptop,sintetico
+¿En qué oficina de la escuela entrego el acuse de registro de la Beca Benito Juárez si ya subí mis documentos a SUBES?,fuera_alcance,sintetico
+"A quien corresponda, solicito la revisión de la PC número 22 del Laboratorio L4, ya que la pantalla se pasma por completo tras unos minutos de uso.",soporte,sintetico
+"Oigan, ¿siguen prestando compus portátiles en la coordinación de informática?",laptop,sintetico
+Revisión de calificaciones finales SAES,fuera_alcance,sintetico
+"Oigan, ¿puedo pedir prestada una lap para la clase del profe de redes? Es que la mía no jala.",laptop,sintetico
+"Disculpa la pregunta, ¿aquí tienen servicio para encuadernar o engargolar un proyecto final?",fuera_alcance,sintetico
+hola oye me sale q mi usuario esta bloqueado por politicas de seguridad q hago para desbloquearlo?,correo,sintetico
+buen dia me aparece que la organizacion deshabilito mi cuenta del correo ipn me pueden checar que paso?,correo,sintetico
+la lap del profe no da señal en el proyector y la compu del podio no prende,soporte,sintetico
+Buen día. Me comunico con la Unidad de Informática para solicitar formalmente el préstamo de una computadora portátil destinada a una práctica de laboratorio en el turno matutino.,laptop,sintetico
+"Estimados de Informática, soy profesor de nuevo ingreso y necesito que me gestionen el alta de mi correo institucional.",correo,sintetico
+disculpen el wifi del edificio de salones no agarra me urge enviar una tarea,soporte,sintetico
+La máquina no da IP,soporte,sintetico
+disculpe la molestia pero el monitor de la compu 3 nomás parpadea y se traba,soporte,sintetico
+¿Saben si la Dirección ya autorizó la apertura del grupo espejo para la asignatura vespertina de Compiladores?,fuera_alcance,sintetico
+¿Me podrían apoyar con el préstamo de una lap para la práctica 4 de Criptografía el próximo lunes a las 9 de la mañana?,laptop,sintetico
+"Estimados, requiero apoyo urgente porque el sistema de autenticación en dos pasos no me está enviando el mensaje.",correo,sintetico
+no me aparece mi calificacion del departamental con quien voy,fuera_alcance,sintetico
+"Se venció la vigencia de mi contraseña del correo de alumno y ahora el sistema no me deja poner una nueva, me regresa a la pantalla de inicio una y otra vez.",correo,sintetico
+No detecta el cable red,soporte,sintetico
+puedo imprimir aqui mis hojas o donde hay copias,fuera_alcance,sintetico
+"Ayuda, la compu 15 del laboratorio 2 se trabó por completo a mitad de la práctica de Sistemas Operativos.",soporte,sintetico
+¿Qué procedimiento debo seguir para solicitar el alta de mi buzón @alumno.ipn.mx? Soy de cambio de carrera desde UPIITA y me dijeron que en la UDII de ESCOM me apoyaban.,correo,sintetico
+hola kiero pedir una lap top para usarla dentro del plantel,laptop,sintetico
+Buen día. Deseo solicitar el préstamo provisional de una laptop del plantel con la finalidad de sustentar una práctica académica intraescolar.,laptop,sintetico
+"Saludos, necesito la habilitación de una cuenta de correo corporativo para el área de laboratorios de cómputo.",correo,sintetico
+no llega senal de wifi a las bancas cerca de la cafeteria,soporte,sintetico
+"Buenas tardes, me dirijo a ustedes con el propósito de conocer los requisitos administrativos iniciales para registrar la opción de titulación curricular.",fuera_alcance,sintetico
+Cambié mi número de teléfono hace unas semanas y el doble factor de autenticación del correo de ESCOM me sigue mandando el PIN a la línea vieja que ya no existe.,correo,sintetico
+¿Podrían resetear la clave de mi cuenta @ipn.mx? El formulario de autogestión me marca error de servidor y tengo que calificar tareas de Fundamentos de Programación a las 4 de la tarde.,correo,sintetico
+"Qué tranza oye, ¿para reponer la credencial del poli piden acta del mp por extravío o solo pago en caja?",fuera_alcance,sintetico
+¿A qué hora comienzan a dar servicio por la mañana en la cafetería que está junto a la plaza roja?,fuera_alcance,sintetico
+Registrar tema de trabajo terminal,fuera_alcance,sintetico
+A través del presente mensaje solicito el préstamo de una laptop para uso académico en el laboratorio de cómputo durante las próximas horas.,laptop,sintetico
+kiero solicitar una lap para usarla adentro d la escuela,laptop,sintetico
+¿Con qué departamento se tramita la reserva del Laboratorio 4 para impartir un curso estudiantil de Linux este sábado de 9:00 a 13:00?,fuera_alcance,sintetico
+"Buen día, quisiera saber qué formato de pago bancario debo presentar en ventanilla para gestionar un duplicado de la credencial oficial de ESCOM.",fuera_alcance,sintetico
+"Por medio de la presente, solicito información acerca de la entrega de la constancia de no adeudo requerida para continuar con el expediente de titulación.",fuera_alcance,sintetico
+"Buen día, soy profesor de academia y necesito una laptop para la clase de las 4 pm, ¿tienen libres?",laptop,sintetico
+a quien contacto para el registro del servicio social comunitario,fuera_alcance,sintetico
+buenas tardes disculpe las molestias pero llevo dias queriendo entrar al correo y no jala me dice error desconocido,correo,sintetico
+¿A partir de qué porcentaje de créditos aprobados puedo iniciar el trámite de Servicio Social en la oficina de Vinculación?,fuera_alcance,sintetico
+"Por medio de la presente consulta, quisiera corroborar si la cafetería institucional brinda servicio de alimentos a partir de las siete de la mañana.",fuera_alcance,sintetico
+Préstamo interno de equipo portátil,laptop,sintetico
+"Buenas tardes disculpe, ¿dónde puedo pedir una constancia de estudios con promedio para una beca?",fuera_alcance,sintetico
+cuando se publica la convocatoria de beca institucional,fuera_alcance,sintetico
+Saludos. Como profesor interino requiero que me asignen una portátil en préstamo para las sesiones del día de hoy.,laptop,sintetico
+"Hola, el WiFi institucional no pide autenticación y marca sin acceso a internet en el pasillo de laboratorios.",soporte,sintetico
+no me deja loguearme a la sesion de la compu dice que no hay conexion con el servidor,soporte,sintetico
+hola nesesito ayuda para tramitar mi cuenta de correo institucional,correo,sintetico
+"Hola, solicito amablemente la creación de la cuenta institucional para un docente que se acaba de incorporar este ciclo.",correo,sintetico
+"Buen día, me dirijo a ustedes para informar que el software de base de datos MySQL Workbench arroja una excepción no controlada al abrirse en el Laboratorio L1.",soporte,sintetico
+"Hola, vengo a solicitar una lap prestada para el examen departamental de Fundamentos de Programación a las 8 am en el laboratorio central.",laptop,sintetico
+"Estimados encargados, escribo este mensaje para informar que el monitor y el gabinete del equipo 08 en el Laboratorio L5 no emiten señal ni encienden.",soporte,sintetico
+Préstame equipo portátil un rato,laptop,sintetico
+"Estimados encargados de soporte, reporto que el cableado de red en las mesas del Laboratorio L5 no está transmitiendo datos.",soporte,sintetico
+Préstame una laptop para clase,laptop,sintetico
+buenos dias disculpen tengo problemas para abrir el correo en mi cel me pide aprobacion en la app pero ya no tengo ese cel,correo,sintetico
+"Estimado personal de soporte informático, solicito de forma atenta la facilitación en préstamo de una computadora portátil para el aula escolar.",laptop,sintetico
+buenas tardes oigan se me bloqueó mi cuenta institucional y ocupo mandar una tarea al profe xfa ayuda,correo,sintetico
+"Buenas, ¿me prestan una laptop para la revisión de avance de proyecto en Gestión Empresarial en el aula 2002 a las 11 am?",laptop,sintetico
+Solicitar equipo para laboratorio 3,laptop,sintetico
+a que hora deja de dar servicio la biblio,fuera_alcance,sintetico
+Saludos; me pongo en contacto con su departamento para solicitar el registro de una dirección de correo institucional asignada a mi persona.,correo,sintetico
+ya salio la convocatoria de beca de transporte ipn,fuera_alcance,sintetico
+Buenas tardes. Acudo a su coordinación para solicitar formalmente el acceso a un equipo portátil en calidad de préstamo para una actividad escolar programada.,laptop,sintetico
+hola disculpa tengo mi correo bloqueado desde ayer y ocupo checar una info que mando el depto de gestion escolar,correo,sintetico
+Requiero una laptop prestada para proyectar las diapositivas y compilar el código de ejemplo de Algoritmia.,laptop,sintetico
+Reciban un atento saludo. Escribo para averiguar los requisitos inmediatos y solicitar el préstamo de una laptop para una demostración académica.,laptop,sintetico
+¿Me pueden auxiliar para desbloquear mi correo? Estoy en la máquina 7 del Laboratorio 1 y no me deja ingresar para enviar el código fuente de mi examen práctico de Grafos.,correo,sintetico
+¿El centro de fotocopiado del plantel cuenta con capacidad para reproducir los paquetes de exámenes departamentales hoy mismo?,fuera_alcance,sintetico
+Solicitud de equipo informático portátil,laptop,sintetico
+"Oigan, me marca 'Acceso denegado' al tratar de ingresar a mi correo desde la PC 18 del Laboratorio de Redes; mis compañeros sí pudieron entrar con las suyas.",correo,sintetico
+Cambio de grupo este semestre,fuera_alcance,sintetico
+¿Aún tienen equipos portátiles para préstamo de emergencia? Mi lap se apagó y tengo clase de Compiladores a las 13:30 en el 2104.,laptop,sintetico
+no me llegan los codigos de seguridad a mi cel para validar mi correo,correo,sintetico
+"no jala el internet por cable en la compu 5 del lds, ayuda pliss",soporte,sintetico
+Horario de la cafetería central,fuera_alcance,sintetico
+Código de verificación no recibido,correo,sintetico
+disculpen kiero solicitar el prestamo d una compu para mi practica,laptop,sintetico
+"Buen día, ¿dónde solicito apoyo del personal de servicios para el aseo profundo y acomodo del auditorio previo a un congreso?",fuera_alcance,sintetico
+"Buenas tardes, al querer entrar al correo institucional me dice que el usuario no existe o está inactivo.",correo,sintetico
+no esta instalado el netbeans en esta pc y lo ocupamos para la clase,soporte,sintetico
+"Buenas tardes, solicito atentamente verificar la disponibilidad de un laboratorio de cómputo para aplicar un examen departamental a un grupo de cuarenta alumnos.",fuera_alcance,sintetico
+Laptop prestada para el taller,laptop,sintetico
+Quisiera solicitar una computadora portátil para la práctica calificada de Tecnologías para la Web mañana de 7:00 a 8:30 am.,laptop,sintetico
+"Buenas tardes, me dirijo a ustedes para gestionar el préstamo inmediato de una computadora portátil con el propósito de resolver una práctica de curso en el plantel.",laptop,sintetico
+oigan no me conecta el wifi del politecnico en mi lap alguien sabe q onda,soporte,sintetico
+¿Tienen laptops prestadas para laboratorio?,laptop,sintetico
+"Hola, buenas tardes, paso a solicitar una portátil de 12:00 a 14:00 horas para el aula 2203.",laptop,sintetico
+donde checo si ya me autorizaron la carta de pasante,fuera_alcance,sintetico
+No tenemos señal inalámbrica en la sala de profesores desde el cambio de turno.,soporte,sintetico
+"Disculpe, ¿en biblioteca prestan libros de cálculo para llevar a casa el fin de semana o solo para sala?",fuera_alcance,sintetico
+¿Dónde puedo solicitar la corrección de un acta extraordinaria debido a que omití capturar la nota de un estudiante?,fuera_alcance,sintetico
+"Colegas de informática, se me dañó mi equipo personal y requiero una laptop prestada para impartir mi clase en el aula 1104.",laptop,sintetico
+"Estimados ingenieros, me dirijo a ustedes para hacer de su conocimiento que la subred del Laboratorio L2 se encuentra fuera de servicio.",soporte,sintetico
+En la máquina 07 del laboratorio 6 el programa Android Studio manda fallo de memoria y se congela el sistema.,soporte,sintetico
+"Saludos, intento ingresar a mi correo de la escuela pero me dice que la contraseña es incorrecta y no me llega el código al celular.",correo,sintetico
+¿Dónde publican las listas oficiales de asignación de tutores académicos para los grupos de primer semestre del turno vespertino?,fuera_alcance,sintetico
+Recuperar acceso a correo ipn,correo,sintetico
+Imposible acceder a mi cuenta,correo,sintetico
+puedo pedir libros prestados en biblioteca si no llevo credencial,fuera_alcance,sintetico
+"no agarra la red red-ipn, me dice que contraseña incorrecta y es la de siempre",soporte,sintetico
+la maquina virtual de ubuntu no arranca marca falla de memoria,soporte,sintetico
+"Estimados de soporte, ninguna terminal de la fila B en el Lab de Redes tiene acceso a internet por cable.",soporte,sintetico
+"Disculpen una duda, ¿puedo tramitar mi constancia de créditos acumulados por internet o es a fuerza presencial?",fuera_alcance,sintetico
+hola no me abre el outlook con mi cuenta del ipn dice cuenta bloqueada,correo,sintetico
+"Hola, ¿saben si en la fotocopiadora aceptan pago con transferencia o es a fuerza puro cambio en efectivo?",fuera_alcance,sintetico
+Apartar sala de cómputo completa,fuera_alcance,sintetico
+no conecta a internet ninguna compu de esta fila en el lab de embebidos,soporte,sintetico
+"Hola, disculpe, ¿hay laptops con Linux disponibles para la clase de Administración de Servicios de Red a las 16:00 hrs en el lab 6?",laptop,sintetico
+Bloquearon mi cuenta institucional,correo,sintetico
+"Hola, olvidé la contraseña de mi correo @ipn.mx, ¿me podrían apoyar para restablecerla?",correo,sintetico
+"Necesito justificar formalmente la ausencia de una brigada de alumnos que asistió a un concurso, ¿a qué jefatura dirijo el oficio?",fuera_alcance,sintetico
+¿Cuándo vence el plazo institucional para validar y firmar los reportes trimestrales de los prestadores de servicio social?,fuera_alcance,sintetico
+"oigan el packet tracer no abre, sale que falta un archivo dll",soporte,sintetico
+"Hola, ¿cuánto tardan en entregar el certificado de estudios totales una vez que pagas el voucher?",fuera_alcance,sintetico
+oigan mi cuenta de outlook institucional dice bloqueada por demasiados intentos fallidos como la desbloqueo?,correo,sintetico
+Mi equipo se pasmó,soporte,sintetico
+"Buenas, ¿es posible que el equipo 5 solicite una laptop para la entrega de proyecto de Sistemas Operativos mañana miércoles a las 4 pm?",laptop,sintetico
+"Por medio de la presente, solicito atentamente el préstamo temporal de un ordenador portátil para poder atender una sesión práctica escolar.",laptop,sintetico
+Docente solicita préstamo de una computadora portátil para impartir clase en aula durante el segundo bloque del día.,laptop,sintetico
+Reciban un cordial saludo; me comunico para dar aviso de que extravié mi contraseña del correo del IPN y requiero una actualización de la misma.,correo,sintetico
+Ocupo una laptop para correr una simulación en el laboratorio de cómputo con mi grupo de la tarde.,laptop,sintetico
+El equipo 14 del laboratorio de Cómputo Móvil no enciende ningún LED al presionar el botón de encendido.,soporte,sintetico
+disculpa a donde mando mensaje para que me reseteen la clave del correo,correo,sintetico
+"Oigan, disculpen, ¿qué formato lleno para que me faciliten una computadora portátil para la materia de Seguridad Web hoy a las 10:30 am en el 2205?",laptop,sintetico
+"Disculpe la molestia, ¿qué procede si no alcancé cupo en una materia obligatoria en el saes?",fuera_alcance,sintetico
+me sale que la cuenta esta deshabilitada x el administrador ayuda,correo,sintetico
+"Quisiera donar varios ejemplares de mi autoría a la biblioteca de la escuela, ¿con qué jefatura realizo la entrega y recepción formal?",fuera_alcance,sintetico
+"Estimada Unidad de Informática, solicito amablemente que me generen una cuenta de correo institucional para poder acceder a las plataformas del instituto.",correo,sintetico
+Renovar registro de becas,fuera_alcance,sintetico
+"Buenas tardes, me transferí a la Licenciatura en Ciencia de Datos y aún no me generan mi cuenta @alumno.ipn.mx para consultar avisos académicos de este ciclo.",correo,sintetico
+Fechas de reinscripción por favor,fuera_alcance,sintetico
+la compu empezo a oler a quemado y se apago sola en lab 4,soporte,sintetico
+Me dirijo a su departamento para verificar si las constancias de estudios en formato digital cuentan con código QR de validación oficial para trámites externos.,fuera_alcance,sintetico
+Se cayó el internet,soporte,sintetico
+Por este conducto pregunto si resulta indispensable levantar un acta por robo o extravío ante el Ministerio Público para renovar mi credencial estudiantil.,fuera_alcance,sintetico
+El programa Cisco Packet Tracer se cierra solo al intentar ejecutarlo en la PC 11 del laboratorio de Redes.,soporte,sintetico
+"Buenas tardes, ¿dónde entrego mi reporte bimestral de servicio social?",fuera_alcance,sintetico
+Dónde imprimir mis documentos,fuera_alcance,sintetico
+Reciban un cordial saludo; me pongo en contacto con el objetivo de pedir una laptop en calidad de préstamo para una evaluación de laboratorio.,laptop,sintetico
+ayudaa no puedo entrar a mi correo de alumno y hoy cierran entrega en classroom con cuenta ipn,correo,sintetico
+Ocupo laptop para la materia,laptop,sintetico
+"se trabó la máquina y no agarra el teclado, ocupo guardar mi práctica",soporte,sintetico
+"A quien corresponda, me pongo en contacto para notificar que los equipos de la sala de cómputo 2 muestran un error de cable de red desconectado.",soporte,sintetico
+"Estimado equipo de atención, requiero su orientación ya que el portal de correo institucional no me reconoce como usuario registrado.",correo,sintetico
+Requiero una laptop de la Unidad de Informática para la práctica de hoy a las 18:00 de Interconectividad de Redes en el aula 1206.,laptop,sintetico
+Reciban un cordial saludo; les escribo para informar que no hay acceso a la red interna ni a los servidores de la escuela desde el Laboratorio L1.,soporte,sintetico
+oye una pregunta con quien veo lo de mi correo ipn? se me olvido la clave y ya intente de todo,correo,sintetico
+le pico al boton de encender a la compu 7 y no hace nada esta muerta,soporte,sintetico
+"Buenas, disculpen qué papeles necesito meter para iniciar el trámite de titulación por tesis?",fuera_alcance,sintetico
+"Buen día, ¿hay problemas con el Wi-Fi en la planta baja? Los alumnos y yo no logramos autenticarnos en la red.",soporte,sintetico
+"Me urge que me reactiven el correo @ipn.mx, me encuentro en el Cubículo 5 de profesores y tengo junta virtual con la Comisión Técnica Consultiva a las 12:00 horas.",correo,sintetico
+como inicio mi tramite de titulacion por curricular,fuera_alcance,sintetico
+Hola! ¿Puedo pedir prestada una laptop solo por 2 horas para una clase?,laptop,sintetico
+se cerró el codeblocks de la nada y ahora dice que el ejecutable está corrupto,soporte,sintetico
+buenas donde puedo tramitar mi correo institucional de escom? es q no me llego ningun correo de bienvenida,correo,sintetico
+como le hago para dar de baja una materia en saes,fuera_alcance,sintetico
+Usar impresoras de la escuela,fuera_alcance,sintetico
+kiero pedir prestada una lap top para usar en clase d algoritmos,laptop,sintetico
+hola disculpen a que correo mando mensaje para q me activen mi cuenta de alumno ipn?,correo,sintetico
+disculpe me sale que mi usuario no existe cuando intento entrar al correo,correo,sintetico
+"Al ingresar mis datos en login.microsoftonline.com con el dominio de alumno IPN, la página se queda en blanco con un error 500 y me urge entrar a la sesión de Criptografía de las 15:00.",correo,sintetico
+"buenas, no me jala la contraseña del correo institucional y le doy en recuperar pero nunca me llega nada",correo,sintetico
+Espero se encuentren bien. Quisiera solicitar su valioso apoyo con el préstamo de una laptop para el desarrollo de una práctica académica en el turno vespertino.,laptop,sintetico
+holaaa oigan se me olvido el correo de recuperacion de mi cuenta institucional y no puedo cambiar el password,correo,sintetico
+"Estimada Unidad de Informática, escribo para dar aviso de que no me llega el código de verificación al número registrado para acceder a mi correo.",correo,sintetico
+puedo pedir una compu portatil para mi clase d bd,laptop,sintetico
+"Hola, ¿qué requisitos piden para facilitarme una laptop durante el bloque de 13:30 a 15:00 para la materia de Visión por Computadora en el 2201?",laptop,sintetico
+"Por favor su apoyo, el profesor de Paradigmas de Programación nos mandó aviso por correo institucional y no he podido entrar en toda la semana porque dice que la cuenta no tiene licencia asignada.",correo,sintetico
+¿Cuándo inician las altas y bajas de asignaturas para el grupo 3CM1 de Inteligencia Artificial?,fuera_alcance,sintetico
+que requisitos piden para que me presten una lap para la clase,laptop,sintetico
+"Buen día, me permito consultar cuáles son los métodos de pago aceptados y los horarios de servicio en la cafetería del plantel.",fuera_alcance,sintetico
+La PC 13 del laboratorio de Redes Avanzadas no reconoce el puerto ethernet ni asigna IP desde el lunes.,soporte,sintetico
+Convocatoria de beca Elisa Acuña,fuera_alcance,sintetico
+ninguna compu de la fila d tiene conexion a internet se cayo el switch o q paso,soporte,sintetico
+"Buen día, hago de su conocimiento que los equipos del Laboratorio de Cómputo Pesado perdieron la conectividad con el switch central.",soporte,sintetico
+oigan no jala el modelsim en ninguna compu del lab de digitales,soporte,sintetico
+"Hola, ¿podrían prestarme un equipo portátil para presentar diapositivas y demo en Sistemas Distribuidos en el auditorio a las 12:30?",laptop,sintetico
+"Buen día, me comunico para reportar que no estoy recibiendo los códigos de seguridad necesarios para validar mi inicio de sesión en el correo del IPN.",correo,sintetico
+kiero una compu prestada para mi examen en el edificio 2,laptop,sintetico
+¿Dónde puedo tramitar el sobrecupo para la materia de Compiladores en el turno matutino del edificio 2?,fuera_alcance,sintetico
+No abre NetBeans,soporte,sintetico
+"Buenos días, ¿pueden ayudarme a desbloquear el correo de la jefatura de departamento?",correo,sintetico
+hola no me acuerdo de la contraseña de mi correo ipn.mx me la podrian reiniciar xfa?,correo,sintetico
+Reciban un cordial saludo; me dirijo a ustedes para gestionar el préstamo de una computadora portátil para cubrir una sesión de programación en el aula asignada.,laptop,sintetico
+hola ay laptops disponibles para prestamo a alumnos en clase,laptop,sintetico
+¿Dónde y en qué fechas van a colocar el holograma de vigencia escolar a las credenciales este semestre?,fuera_alcance,sintetico
+"Holaaa, ¿tienen laps disponibles para préstamo en la tarde? Se me olvidó la mía u.u",laptop,sintetico
+Fechas para examen a título,fuera_alcance,sintetico
+komo le ago para q me desbloqueen el correo de la escuela,correo,sintetico
+prestan laps para trabajar en los edis de escom,laptop,sintetico
+¿Hay disponibilidad de computadoras portátiles para trabajar en el proyecto final de Minería de Datos este martes de 14:00 a 16:00 en el salón 2004?,laptop,sintetico
+"Por favor, ayuda para desbloquear mi correo institucional, metí la clave equivocada varias veces por error.",correo,sintetico
+"Estimados, ¿con quién gestiono el apartado del aula de cómputo para las prácticas de mi grupo de Inteligencia Artificial este semestre?",fuera_alcance,sintetico
+"la máquina 8 se quedó trabada con pantalla azul, qué procede?",soporte,sintetico
+"Buenas tardes, desde la mañana no tenemos conexión a internet en la oficina de control escolar.",soporte,sintetico
+¿Qué área coordina la autorización y el sellado de carteles de eventos académicos antes de colocarlos en las mamparas?,fuera_alcance,sintetico
+"Hola, vengo a solicitar una portátil para impartir clase frente a grupo en el aula 2004.",laptop,sintetico
+oye no puedo entrar a mi correo institucional me dice que la contra esta mal,correo,sintetico
+"Buenas, ¿dónde puedo solicitar el préstamo de una laptop para una práctica escolar?",laptop,sintetico
+Sacar copias cerca del edificio,fuera_alcance,sintetico
+Mi cuenta fue comprometida aparentemente y la bloquearon por seguridad; requiero recuperarla para revisar los correos de la jefatura de carrera de IA.,correo,sintetico
+que laboratorio esta libre para meter a 30 alumnos el martes,fuera_alcance,sintetico
+donde entrego los papeles de la beca benito juarez,fuera_alcance,sintetico
+"Llevo más de dos horas esperando el token numérico en mi teléfono para desbloquear el correo institucional y no entra ningún mensaje, estoy en el aula 1104.",correo,sintetico
+nesesito una compu prestada x favor para mi siguiente clase,laptop,sintetico
+disculpa ocupo una compu portatil para mi practica d redes k me la presten,laptop,sintetico
+"Qué tal, ¿se puede solicitar una laptop si tengo clase en el edificio de las pesadas?",laptop,sintetico
+"Buen día, me gustaría saber si la asignación de cita para reinscripción toma en cuenta únicamente el promedio semestral o también el avance crediticio.",fuera_alcance,sintetico
+A quien corresponda en la Unidad de Informática: solicito atentamente la asignación temporal de una computadora portátil para uso exclusivo durante mi siguiente clase.,laptop,sintetico
+¿Tienen servicio de préstamo de laptops para usar en el salón 1109 durante la clase de Paradigmas de Programación a las 14:00 horas?,laptop,sintetico
+el compilador de c marca error de permisos en todas las maquinas de atras,soporte,sintetico
+"Oigan, ¿con quién me dirijo para que me presten una laptop para la clase de la profa?",laptop,sintetico
+"Oigan, ¿puedo solicitar una compu portátil para mi examen del lab de webservice?",laptop,sintetico
+Pedir computadora para mi clase,laptop,sintetico
+cuanto cuesta sacar otra vez la credencial de escom,fuera_alcance,sintetico
+"Saludos cordiales, se pasmó la máquina donde estoy aplicando la evaluación departamental.",soporte,sintetico
+"Por este medio, me dirijo a la Unidad de Informática para reportar la falta total de señal de internet en el área del auditorio.",soporte,sintetico
+Necesito ayuda técnica urgente: no puedo acceder a mi correo politécnico y a las 10:00 am cierran el formulario de Teams para registrar equipo de Proyecto Integrador.,correo,sintetico
+"Buen día, solicito atentamente la revisión de los puntos de red del Laboratorio L6, ya que no detectan la conexión cableada.",soporte,sintetico
+Se bloqueó la sesión,soporte,sintetico
+oye kiero sacar una lap para mi clase de hoy,laptop,sintetico
+chale no agarra mi correo institucional me marca error de inicio de sesion ya reinicie la compu y nada,correo,sintetico
+"Buen día, se me bloqueó mi cuenta docente de correo institucional y no puedo entrar a Microsoft Teams.",correo,sintetico
+Quiero saber los requisitos para solicitar la Beca Institucional del IPN del periodo 2024-2025 y qué promedio mínimo exigen.,fuera_alcance,sintetico
+se trabo bien feo la pc 8 del laboratorio de software no responde ni con alt f4,soporte,sintetico
+que tal buena tarde a quien le mando mis datos para que me asignen mi correo de estudiante de escom?,correo,sintetico
+"Estimada Unidad de Informática, me pongo en contacto con ustedes para pedir el préstamo de un equipo portátil durante el horario de mi práctica escolar.",laptop,sintetico
+¿Tienen equipos disponibles en préstamo para llevar al Lab de Sistemas Embebidos el viernes de 7:00 a 8:30?,laptop,sintetico
+"Oigan, ¿me pueden prestar una compu para la clase del profe de ias? La mía se traba mucho.",laptop,sintetico
+"Ocupo pedir prestada una laptop durante dos horas para la materia de Inteligencia Artificial en el laboratorio central, ¿aún alcanzo?",laptop,sintetico
+"Buen día, les notifico que la estación número 12 del Laboratorio de Cómputo Pesado se paraliza sistemáticamente al ingresar la contraseña.",soporte,sintetico
+"Buen día, la máquina principal del cubículo 12 no pasa de la pantalla de la BIOS al encender.",soporte,sintetico
+"Se fue la conexión a internet en todo el edificio de posgrado, requerimos apoyo urgente para una videoconferencia.",soporte,sintetico
+oigan ay prestamo d laps para llevar al salon,laptop,sintetico
+"A través de este escrito, pido formalmente el procesamiento de la creación de mi correo electrónico con terminación institucional.",correo,sintetico
+Prestar lap para examen práctico,laptop,sintetico
+"A quien corresponda, hago de su conocimiento que la herramienta Android Studio se cierra inesperadamente al momento de abrir un proyecto en el Laboratorio L5.",soporte,sintetico
+"Estimados miembros de soporte, les notifico que la red pública del plantel no está funcionando adecuadamente el día de hoy.",soporte,sintetico
+La máquina no tiene red,soporte,sintetico
+"Por medio del presente conducto, solicito respetuosamente el desbloqueo de mi correo electrónico institucional, el cual quedó inhabilitado tras varios intentos de acceso.",correo,sintetico
+hasta cuando tengo para meter el dictamen en gestion escolar,fuera_alcance,sintetico
+Reciba un cordial saludo; quisiera consultar si es posible renovar la Beca de Excelencia en caso de haber cursado una materia en modalidad de recurso.,fuera_alcance,sintetico
+Préstamo de laptop por clase,laptop,sintetico
+kiero cambiar la contraseña de mi correo institucional xq se me olvido,correo,sintetico
+"Estimadas autoridades, me gustaría consultar el horario de atención en sala de la biblioteca y si actualmente cuentan con préstamo interbibliotecario activo.",fuera_alcance,sintetico
+oye prestan laptops para usar en el laboratorio d escom,laptop,sintetico
+oigan me ayudan a vincular mi nuevo telefono al correo institucional? no puedo saltarme el paso de verificacion de dos pasos,correo,sintetico
+cuando salen los horarios para la reinscripcion,fuera_alcance,sintetico
+me bloquearon mi cuenta segun por actividad sospechosa,correo,sintetico
+oigan no hay internet en el lab 3 no me carga nada,soporte,sintetico
+"Buenas tardes, la máquina número 14 del laboratorio 2 se queda completamente congelada en el inicio de Windows.",soporte,sintetico
+"Disculpen la molestia, ¿tienen laps para préstamo interno de 15:00 a 17:00? Es para la materia de Graficación por Computadora en el laboratorio 5.",laptop,sintetico
+Reposición de credencial escolar perdida,fuera_alcance,sintetico
+buenas tardes ocupo que me restablezcan la clave del correo ya intente y nada,correo,sintetico
+como creo mi correo institucional de escom esque no tengo,correo,sintetico
+"En el laboratorio de redes y seguridad, varias máquinas perdieron conectividad de enlace local de repente.",soporte,sintetico
+el wifi de la escuela me bota a cada rato y no puedo subir la práctica,soporte,sintetico
+"Buen día, en el laboratorio de cómputo pesado 3 no arranca el software Quartus Prime en varias máquinas.",soporte,sintetico
+¿Tienen información sobre las fechas de dispersión del pago de vales de fin de año para el personal docente y de apoyo?,fuera_alcance,sintetico
+"Buen día, les escribo respetuosamente para reportar que el WiFi del edificio de laboratorios pierde la conexión de manera continua.",soporte,sintetico
+No jala la red aquí,soporte,sintetico
+"Que onda, ¿necesito dejar credencial para que me presten una lap para la clase?",laptop,sintetico
+"Hola disculpa, ¿para apartar un lab de compu completo para un taller estudiantil con quién se mete oficio?",fuera_alcance,sintetico
+Soy alumno de nuevo ingreso de este semestre 2024-2 y todavía no me han asignado mi cuenta institucional @alumno.ipn.mx para darme de alta en la plataforma del CENELEX.,correo,sintetico
+"Estimados compañeros de la Unidad de Informática, recurro a su área para solicitar en préstamo una laptop que me permita desarrollar las actividades de una sesión de laboratorio.",laptop,sintetico
+Saludos cordiales. Me permito solicitar el préstamo de una computadora portátil para dar seguimiento a los ejercicios prácticos de mi asignatura en el aula correspondiente.,laptop,sintetico
+Desconectado de la red local,soporte,sintetico
+La computadora se quedó trabada,soporte,sintetico
+"Estimado personal de soporte, me dirijo a ustedes porque el sistema no me envía el token de verificación para ingresar a mi correo de alumno.",correo,sintetico
+oigan me prestand una laptop para una materia ahorita en la tarde,laptop,sintetico
+se pasmo la compu del lab 6 y perdi mis cambios de la practica,soporte,sintetico
+"Hola buenas, ¿dónde se paga el sello de la credencial o ya no se usa ese sticker en ventanilla?",fuera_alcance,sintetico
+Desde las 10:00 am la red inalámbrica institucional no nos deja conectar las laptops cerca del lab de Inteligencia Artificial.,soporte,sintetico
+Solicito apartar la sala de juntas de la Dirección general del plantel para sostener una sesión extraordinaria de colegio de profesores.,fuera_alcance,sintetico
+"Buenas tardes, me urge cambiar la contraseña del correo de la academia porque perdí la clave anterior.",correo,sintetico
+"Disculpen, ¿puedo pedir una compu prestada para hacer un examen en el lab?",laptop,sintetico
+"hola, el eclipse truena apenas carga el workspace en estas máquinas",soporte,sintetico
+Trámite de constancia de estudios,fuera_alcance,sintetico
+¿Tienen servicio de engargolado térmico e impresión a color de planos en la papelería escolar del edificio de gobierno?,fuera_alcance,sintetico
+"A quien corresponda en la Unidad de Informática, solicito atentamente el reinicio de las credenciales de mi correo electrónico institucional.",correo,sintetico
+ocupo el android studio pero se congela la pc en cuanto le doy compilar,soporte,sintetico
+disculpa prestan compus para llevarlas a la aula,laptop,sintetico
+ayuda no me deja entrar a mi cuenta de alumnoipn dice acceso denegado,correo,sintetico
+"Buenas tardes, ¿qué formato debo llenar como administrativo para que me presten una laptop durante una presentación interna?",laptop,sintetico
+"Buen día, la máquina número 2 del laboratorio 4 no prende el monitor ni hace el pitido de arranque.",soporte,sintetico
+"Reporto que la PC 02 del lab 1 no tiene corriente, la intentamos prender para la clase de las 8:30 am y no responde.",soporte,sintetico
+"Qué onda, ¿saben si hay chance de meter dictamen si reprobé dos materias en extraordinario?",fuera_alcance,sintetico
+Mediante este escrito me dirijo a ustedes para pedir la autorización y entrega de un equipo portátil para cubrir una práctica curricular dentro de la escuela.,laptop,sintetico
+Dónde sellan mi boleta global,fuera_alcance,sintetico
+"Buen día, solicito la apertura de una nueva cuenta de correo institucional para un profesor adjunto.",correo,sintetico
+oigan para la opcion de titulacion por promedio que promedio minimo piden,fuera_alcance,sintetico
+hola disculpen mande solicitud para mi correo institucional la semana pasada y no me ha llegado nada,correo,sintetico
+Por este medio les contacto para tramitar la petición de un equipo de cómputo portátil en préstamo para la clase de sistemas que se llevará a cabo en breve.,laptop,sintetico
+"Disculpe la molestia, pero la PC 08 del laboratorio de inteligencia artificial huele a quemado y no prende.",soporte,sintetico
+perdi el acceso a mi correo institucional y necesito checar una info,correo,sintetico
+hola disculpe no se si me puedan echar la mano es que meto mi usuario y contraseña y se queda cargando y me bota,correo,sintetico
+"Estimados compañeros, solicito el préstamo temporal de una laptop para impartir la asignatura de Criptografía hoy a las 15:00.",laptop,sintetico
+No enciende el equipo,soporte,sintetico
+Problemas para entrar al mail,correo,sintetico
+No puedo autenticar mi correo,correo,sintetico
+oye ay disponibilidad d laps para prestamo a clase,laptop,sintetico
+¿A qué cubículo debo presentarme para las asesorías de Ecuaciones Diferenciales los miércoles entre 12:00 y 14:00 horas?,fuera_alcance,sintetico
+se me bloqueo el correo del poli como le ago para desbloquearlo,correo,sintetico
+"Por este medio, me contacto con la Unidad de Informática para solicitar la liberación de mi cuenta institucional que figura como bloqueada.",correo,sintetico
+"No he recibido el correo de bienvenida con mis accesos institucionales, me inscribí el viernes pasado en ventanillas de Gestión Escolar para la carrera de ISC.",correo,sintetico
+"Estimada Unidad de Informática, solicito su amable intervención para contar con un equipo portátil en préstamo durante mi próxima sesión académica.",laptop,sintetico
+Apartar laptop para laboratorio,laptop,sintetico
+holaa se congeló la pantalla de mi lap en el lab pesado y no reacciona,soporte,sintetico
+"Holaaa, ¿saben hasta qué hora prestan las compus para usarlas dentro de escom?",laptop,sintetico
+mande solicitud para mi correo de alumno y todavia no me lo dan,correo,sintetico
+"Estimado personal técnico de ESCOM, requiero su ayuda para restablecer el acceso a mi correo de alumno, pues me aparece un mensaje indicando que la cuenta fue suspendida.",correo,sintetico
+"Disculpe, el software de virtualización VirtualBox arroja error de hypervisor en todas las terminales del lab.",soporte,sintetico
+Requiero alta de correo alumno,correo,sintetico
+"Estimados compañeros, me gustaría saber si la escuela ofrece servicio de impresión en gran formato o planos dentro de las instalaciones escolares.",fuera_alcance,sintetico
+Error abriendo Packet Tracer,soporte,sintetico
+"Hola, estamos en el lab 1 en la clase de Compiladores de las 3 pm y la red local no detecta los servidores.",soporte,sintetico
+Solicitud urgente de laptop escolar,laptop,sintetico
+¿Cuál es el oficio que debo llenar para solicitar formalmente el Auditorio para una conferencia de tres horas el próximo mes?,fuera_alcance,sintetico
+"Buen día, se me olvidó la clave de mi correo del instituto, ¿dónde puedo enviar mi identificación para el reinicio?",correo,sintetico
+disculpa donde puedo ir a imprimir mi rfc aqui adentro,fuera_alcance,sintetico
+"Intenté restablecer mi contraseña desde el portal pero nunca me llegó la liga de recuperación, tengo examen de Inteligencia Artificial el próximo lunes 15 y el profesor manda el formulario por ahí.",correo,sintetico
+¿Hay portátiles para uso escolar?,laptop,sintetico
+"Buenos días, ¿tienen laptops disponibles para uso dentro del plantel hoy entre 9:00 y 11:00 am para Análisis Vectorial en el aula 1001?",laptop,sintetico
+ocupo meter sobrecupo con que profesor hablo,fuera_alcance,sintetico
+"la máquina 19 se reinicia a cada rato sola, no deja trabajar",soporte,sintetico
+No recibo el código SMS,correo,sintetico
+Solicitud de dictamen de situación,fuera_alcance,sintetico
+me podrian reactivar mi cuenta de correo xfa no puedo entrar,correo,sintetico
+Se congeló la pantalla,soporte,sintetico
+"Estimado equipo de la Unidad de Informática, desearía saber el procedimiento y la disponibilidad para que se me preste una laptop durante dos horas para una clase teórica.",laptop,sintetico
+"No puedo iniciar sesión en Outlook con mi correo @ipn.mx, me marca error de autenticación desde la mañana.",correo,sintetico
+el autenticador me pide un codigo pero no me llega nada para abrir el correo,correo,sintetico
+¿Cuáles son las fechas límite para inscribirme al examen extraordinario ETS de Algoritmia y Programación Estructurada?,fuera_alcance,sintetico
+la maquina no tiene internet me sale el triangulo amarillo de red no identificada,soporte,sintetico
+"Un alumno me indica que no figura en mi lista de asistencia por trabas en su reinscripción, ¿lo canalizo a Gestión Escolar?",fuera_alcance,sintetico
+hola me prestarias una laptop para la materia de iad,laptop,sintetico
+"Buenas tardes, no podemos conectar el cable ethernet de la sala de juntas a la red de la escuela.",soporte,sintetico
+"Buenas, disculpen las fechas para el registro al ets especial ya salieron pegadas en las vitrinas?",fuera_alcance,sintetico
+"Hola, ¿me prestan una laptop para la clase de ingeniería de software? Se descargó mi equipo y olvidé el cargador.",laptop,sintetico
+oigan se frizeó la compu 2 del lds y no responde ni con alt f4,soporte,sintetico
+"Hola, ¿el préstamo de laptops a docentes requiere dejar alguna identificación o solo la firma del vale?",laptop,sintetico
+El equipo de captura en recursos financieros se congela cada que se abre un documento de Excel.,soporte,sintetico
+"Estimado equipo de soporte, me comunico para reportar que la computadora número 15 del Laboratorio L1 no enciende al presionar el botón de encendido.",soporte,sintetico
+"A quien corresponda, me comunico con ustedes para informar que la infraestructura de red inalámbrica está fallando intermitentemente en el edificio de gobierno.",soporte,sintetico
+Lap para usar en laboratorio,laptop,sintetico
+"Hola, acabo de integrarme al departamento de gestión escolar y requiero la creación de mi cuenta de correo institucional.",correo,sintetico
+donde pago para reponer mi credencial de estudiante,fuera_alcance,sintetico
+Falla al abrir Quartus,soporte,sintetico
+"Por este conducto, les informo que las estaciones de trabajo del Laboratorio de Redes no pueden hacer ping al servidor del departamento.",soporte,sintetico
+Formato para baja de asignaturas,fuera_alcance,sintetico
+"Amigos, ¿saben si hay laptops disponibles para préstamo en este momento?",laptop,sintetico
+se me cerro la sesion del correo institucional y ya no me acuerdo de la contra,correo,sintetico
+no hay red en todo el laboratorio 4 o solo soy yo?,soporte,sintetico
+"Buen día; les solicito amablemente revisar el estado de mi correo institucional, pues el servidor no me permite el acceso.",correo,sintetico
+Préstamo de lap en Informática,laptop,sintetico
+kiero saber como registrar mi servicio social,fuera_alcance,sintetico
+"Oigan una duda, ¿a partir de qué hora publican los horarios del saes para la reinscripción?",fuera_alcance,sintetico
+Requiero una laptop durante dos módulos para una demostración práctica con el grupo de Estructuras de Datos.,laptop,sintetico
+Máquina portátil para clase urgente,laptop,sintetico
+"Buen día, disculpen la premura, ¿habrá una laptop de repuesto que me puedan prestar para mi clase en el laboratorio?",laptop,sintetico
+¿Qué justificantes médicos acepta la Subdirección de Servicios Estudiantiles para tramitar una baja temporal del semestre?,fuera_alcance,sintetico
+"Meto mi contraseña correcta en el portal de Office pero me sale un mensaje rojo diciendo que mi cuenta está inactiva, hoy es 3 de marzo y debo entregar práctica de Telemática.",correo,sintetico
+Reporto que el WiFi de la biblioteca no agarra señal desde ayer por la tarde en ningún dispositivo.,soporte,sintetico
+Laptop disponible para hoy,laptop,sintetico
+"Hola, en el laboratorio 3 la máquina 14 no quiere encender, tenemos clase de Bases de Datos ahorita a las 11:00 am.",soporte,sintetico
+disculpe puedo reservar un lab de computo para hacer examen a un grupo,fuera_alcance,sintetico
+como puedo tramitar el prestamo de una laptop para una practica,laptop,sintetico
+"Estimados miembros de la Unidad de Informática, requiero de su apoyo dado que la PC número 04 del Laboratorio L3 no responde al teclado ni al ratón.",soporte,sintetico
+"Qué tal, ¿puedo ir por una laptop prestada para mi práctica de redes?",laptop,sintetico
+"Buenas tardes, la computadora 25 del lab 3 se reinicia a cada rato sola mientras usamos Proteus.",soporte,sintetico
+"Hola, ¿me podrían prestar una lap para la materia de arquitectura de computadoras?",laptop,sintetico
+"Oigan compas, ¿saben si la biblioteca abre los sábados en periodo de exámenes departamentales?",fuera_alcance,sintetico
+"En el laboratorio 4, la máquina 19 no pasa de la pantalla de BIOS al presionar el botón de inicio.",soporte,sintetico
+la compu 9 tira chispazo o algo raro y no quiso prender el monitor,soporte,sintetico
+"me ayudan a recuperar mi cuenta @alumno.ipn.mx porfa, me urge para un trámite de la beca",correo,sintetico
+"Estimados encargados, hago de su conocimiento que la red IPN-WiFi no autentica las credenciales al intentar conectar en los pasillos principales.",soporte,sintetico
+Falta código para verificación,correo,sintetico
+Buen día. Solicito de la manera más atenta si es posible que me faciliten en préstamo una computadora portátil para una exposición escolar en mi salón de clases.,laptop,sintetico
+Estoy intentando autenticarme en la red eduroam y en el correo institucional en el Laboratorio 4 pero ambas plataformas rechazan mi contraseña actual.,correo,sintetico
+"Disculpen, ¿cuál es el procedimiento docente para solicitar una computadora portátil para una práctica de redes?",laptop,sintetico
+"Buenas, ¿puedo pedir una compu para llevarla a mi salón un par de horas?",laptop,sintetico
+Saludos cordiales. Me comunico con el propósito de requerir en calidad de préstamo una computadora portátil para el módulo práctico de hoy.,laptop,sintetico
+¿Cuál es el formato oficial vigente para liberar el reporte final de los alumnos inscritos en Trabajo Terminal II?,fuera_alcance,sintetico
+"Hola, olvidé la contraseña del correo institucional y no puedo consultar las invitaciones de Teams para la clase de Compiladores de las 7:00 am de mañana.",correo,sintetico
+"Buen día, se me descompuso mi máquina y ocupo una lap prestada para la sesión de Bases de Datos Avanzadas en el aula 1102 a las 12.",laptop,sintetico
+¿Con quién gestiono el permiso de acceso al plantel en fin de semana para supervisar las pruebas de un prototipo con mis tesistas?,fuera_alcance,sintetico
+"El portal de Microsoft 365 me dice que el usuario no existe cuando ingreso mi cuenta institucional, aunque la utilicé todo el semestre pasado para la materia de Algoritmos.",correo,sintetico
+"Hola, ¿cuál es el costo por imprimir unas hojas aquí en blanco y negro? Me urge sacar unas copias de una tarea.",fuera_alcance,sintetico
+"Buenas tardes, quisiera saber cuál es el procedimiento correspondiente para solicitar una constancia de estudios con desglose de promedio acumulado.",fuera_alcance,sintetico
+"profe una duda, el quartus no quiere abrir en las máquinas del lab 3, marca error",soporte,sintetico
+"En el lab de Microcontroladores, el programa MPLAB X IDE no arranca en el equipo 06.",soporte,sintetico
+profe como aparto el lab 3 para una clase de redes el viernes,fuera_alcance,sintetico
+"Por medio del presente correo, requiero gestionar el préstamo de una laptop para realizar ejercicios de simulación en mi grupo correspondiente.",laptop,sintetico
+no abre el codeblocks me dice q no encuentra el ejecutable ayuda,soporte,sintetico
+Requisitos para titularme por tesis,fuera_alcance,sintetico
+no me jala el quartus en la compu 3 se cierra solo al abrirlo,soporte,sintetico
+oigan un paro no me llega el sms de verificación para recuperar mi cuenta institucional ya cheque y si es mi cel,correo,sintetico
+"Una pregunta, el profe no me ha subido mi cali del tercer departamental al saes, ¿hasta cuándo tienen fecha límite?",fuera_alcance,sintetico
+Devolver libro a biblioteca ESCOM,fuera_alcance,sintetico
+"Disculpe, ¿puedo tramitar el préstamo de una portátil para la clase de Métodos Cuantitativos a la 1:30 pm en el salón 1208?",laptop,sintetico
+necesito una constancia de inscripcion para el imss donde se pide,fuera_alcance,sintetico
+Buenas tardes. Requiero una laptop con entorno Linux para una práctica de Sistemas Operativos en el salón 2108.,laptop,sintetico
+"Hola, se me apagó la lap y no agarra el cargador, ¿me pueden prestar una para la práctica?",laptop,sintetico
+Necesito lap durante dos horas,laptop,sintetico
+"Buenas tardes, ¿me podrían prestar una laptop por favor? La ocupo de 13:30 a 15:00 en el edificio 1.",laptop,sintetico
+¿Con qué anticipación debo solicitar un equipo portátil para una actividad docente en el audiovisual?,laptop,sintetico
+nesesito una lap para mi clase de compiladores me la prestan,laptop,sintetico
+buenas noches una pregunta la udi me puede ayudar a desbloquear mi correo institucional o es en zacatenco?,correo,sintetico
+"oye la pc donde estoy sentado no da video, el foco del cpu sí prende pero la pantalla no",soporte,sintetico
+¿Cuándo suben calificaciones al SAES?,fuera_alcance,sintetico
+la pc 14 no detecta el teclado ni el raton y se quedo en la pantalla de bloqueo,soporte,sintetico
+"Ayuda por favor, metí mal mi contraseña varias veces y ahora mi cuenta institucional aparece como suspendida.",correo,sintetico
+Perdí la contraseña del correo,correo,sintetico
+Lap prestada por un momento,laptop,sintetico
+Reservar laboratorio para una clase,fuera_alcance,sintetico
+En la oficina de gestión escolar no abre el sistema de trámites y marca error de tiempo de espera en el servidor.,soporte,sintetico
+Abrir cuenta de correo institucional,correo,sintetico
+"Buen día, me comunico para pedir orientación sobre cómo registrar correctamente los comprobantes de ingresos familiares dentro de la plataforma SIBEC.",fuera_alcance,sintetico
+"Buenas tardes, ¿me prestarían una portátil para el taller de Ciberseguridad de este viernes a partir de las 15:00 en el lab 2?",laptop,sintetico
+Sin conexión a internet en todas las máquinas del laboratorio 4 desde el inicio de la clase de las 1:30 pm.,soporte,sintetico
+"Buenas tardes, ¿con qué departamento se gestiona el préstamo del lab de cómputo móvil para una conferencia?",fuera_alcance,sintetico
+Se me bloqueó la cuenta institucional porque metí la clave mal tres veces consecutivas desde mi laptop durante la asesoría de Análisis y Diseño de Algoritmos a las 13:30.,correo,sintetico
+Urge soporte técnico: la computadora del docente en el lab 6 tiene la pantalla azul con error crítico.,soporte,sintetico
+¿De cuánto es la multa por cada día hábil de retraso en la entrega de material bibliográfico prestado a domicilio?,fuera_alcance,sintetico
+¿Se puede apartar una portátil para el jueves 14 a las 10:00 am? La requerimos para la clase de Ingeniería de Software en el aula 1003.,laptop,sintetico
+Mi máquina no arranca,soporte,sintetico
+Desbloqueo de cuenta por favor,correo,sintetico
+Reporto que MATLAB no abre en las computadoras del laboratorio de procesamiento digital de señales.,soporte,sintetico
+"Buen día, necesito solicitar en préstamo una laptop para la clase de Sistemas Distribuidos en el edificio 2.",laptop,sintetico
+todavia dan fichas para la beca telmex o ya no,fuera_alcance,sintetico
+¿Me podrían facilitar una portátil para impartir el taller de titulación en el aula magna?,laptop,sintetico
+"Buen día, soy egresado en proceso de titulación por seminario de Ciberseguridad y mi cuenta institucional dejó de funcionar a finales del mes anterior, ¿es posible reactivarla?",correo,sintetico
+"Hola, la máquina 21 del lab 1 no responde el teclado ni el mouse y se quedó congelada a las 4:00 pm.",soporte,sintetico
+oye kiero pedir una lap prestada para mi clase d ahorita,laptop,sintetico
+¿Cuál es el trámite para pedir una laptop de la Unidad de Informática para la práctica 3 de Algoritmos hoy a las 13:30 horas?,laptop,sintetico
+ya estan entregando las credenciales a los de nuevo ingreso,fuera_alcance,sintetico
+oye una duda como solicito el correo electronico de estudiante,correo,sintetico
+¿Dónde descargo los formatos oficiales para entregar el segundo reporte bimestral de Servicio Social este viernes?,fuera_alcance,sintetico
+"no me da ip la roseta del fondo del lab 5, ya cambié de cable y nada",soporte,sintetico
+me urje una laptop prestada para una practica ahorita,laptop,sintetico
+"buenas tardes, la compu no pasa del logo de windows, se queda cargando infinito",soporte,sintetico
+¿Puedo pedir laptop para laboratorio?,laptop,sintetico
+el clion no arranca se queda cargando componentes infinitamente,soporte,sintetico
+"Hola, soy docente de la ESCOM y no recuerdo mi clave del correo institucional, ¿con quién debo dirigirme?",correo,sintetico
+"hola oye no agarra el cable ethernet en la 16, está como flojo el puerto",soporte,sintetico
+"Disculpen, necesito solicitar una computadora portátil para la práctica de Redes de Computadoras este jueves a las 10:30 am en el laboratorio 4.",laptop,sintetico
+"Buenos días, reporto que en el lab de Redes el equipo 08 se queda congelado al abrir Wireshark.",soporte,sintetico
+el virtualbox tira error al levantar la máquina virtual en el laboratorio,soporte,sintetico
+k se nesesita para el prestamo d una lap para uso interno,laptop,sintetico
+No me llega el token,correo,sintetico
+buenas tardes me podrian resetear la contraseña del correo institucional xfa no me acuerdo cual puse,correo,sintetico
+"Estimados, tengo problemas para ingresar a mi plataforma institucional, parece que la cuenta está bloqueada.",correo,sintetico
+"Por favor, ¿podrían prestarme una laptop con Windows para una evaluación práctica de base de datos a las 11 am?",laptop,sintetico
+Necesito mi correo institucional nuevo,correo,sintetico
+"Buenas tardes, vengo a ver si me pueden prestar un equipo portátil para la materia de Redes Neuronales en el salón 2108 hoy a las 5 pm.",laptop,sintetico
+"Disculpe, ¿tienen laptops libres para el módulo de 8:00 a 10:00 am mañana? La necesito para Arquitectura de Computadoras en el edificio 1.",laptop,sintetico
+alguien sabe por qué no abre el android studio en el lab de cómputo móvil?,soporte,sintetico
+El software se crashea,soporte,sintetico
+"Buenas tardes, ¿tienen laptops disponibles para préstamo a profesores durante el bloque de 10:30 a 12:00?",laptop,sintetico
+disculpen donde pido que me creen mi cuenta de alumno ipn soy de nuevo ingreso,correo,sintetico
+"Buenos días, compañeros de informática. ¿Es posible solicitar una portátil para una práctica de microprocesadores hoy?",laptop,sintetico
+"Disculpe, el entorno NetBeans no quiere abrir en el equipo 05 del laboratorio 1 durante la clase de POO.",soporte,sintetico
+abro el packet tracer y se cierra al segundo en la compu 11,soporte,sintetico
+Por medio del presente solicito informes sobre la documentación requerida para postularme a la Beca Institucional del IPN en la convocatoria vigente.,fuera_alcance,sintetico
+El paquete de MySQL Workbench marca error de conexión en la PC 17 del laboratorio 3 a las 11:30 am.,soporte,sintetico
+Contraseña incorrecta en correo ipn,correo,sintetico
+"La computadora 27 del lab 3 no enciende la pantalla, solo suena el ventilador desde la clase de 7:00 am.",soporte,sintetico
+Validación de créditos de electivas,fuera_alcance,sintetico
+nesesito pedir una laptop para mi clase de programacion como le hago,laptop,sintetico
+No puedo abrir VS Code,soporte,sintetico
+Necesitamos apartar el Laboratorio de Redes y Telecomunicaciones el 24 de mayo para aplicar el examen departamental al grupo 2CV3.,fuera_alcance,sintetico
+"Por medio del presente, solicito formalmente se me proporcione en préstamo una computadora portátil para dar cumplimiento a mis actividades docentes en aula.",laptop,sintetico
+"Buen día, me dirijo al departamento de informática debido a que el sistema me indica que mi correo institucional se encuentra bloqueado por motivos de seguridad.",correo,sintetico
+me sale error al querer entrar al correo de la escuela y tengo examen al rato,correo,sintetico
+"Hola, ¿con quién me dirijo para pedir una computadora portátil para una sesión de laboratorio hoy a las 3?",laptop,sintetico
+ayuda no puedo entregar tarea xq no puedo entrar al teams ni al correo,correo,sintetico
+"Buenas tardes, les escribo para consultar el calendario oficial para la solicitud de bajas y altas extraordinarias de unidades de aprendizaje.",fuera_alcance,sintetico
+que show oye tengo un pedo con el correo de la escuela se me trabo y ahora me dice acceso denegado,correo,sintetico
+donde tramito mi cuenta de correo institucional de la escuela,correo,sintetico
+que dia me toca inscribirme si soy irregular,fuera_alcance,sintetico
+"Buenas, ¿se puede reservar el auditorio o un laboratorio grande para dar un curso intersemestral?",fuera_alcance,sintetico
+El CPU no enciende,soporte,sintetico
+¿Me podrían prestar una portátil para el equipo 3 de Aplicaciones Distribuidas hoy en el horario de 17:00 a 18:30 en el aula 1105?,laptop,sintetico
+"Estimada Unidad de Informática, solicito su apoyo con el préstamo de una computadora portátil para el examen presencial.",laptop,sintetico
+"Qué tal, disculpe, ¿dónde puedo reportar que un profe no se presentó a aplicar el examen extraordinario?",fuera_alcance,sintetico
+"Buenas tardes, ¿puedo pedir una laptop prestada sólo para el tiempo que dura mi lab?",laptop,sintetico
+meti mal la contra varias veces y se me bloqueo el correo que puedo hacer,correo,sintetico
+Pedir laptop prestada en ESCOM,laptop,sintetico
+"Profesor, me comunico a la Unidad de Informática para solicitar la reserva de un laboratorio completo de cómputo para realizar una práctica grupal este viernes.",fuera_alcance,sintetico
+"Saludos cordiales; solicito la reactivación de mi dirección electrónica institucional, la cual presenta un bloqueo automático al intentar iniciar sesión.",correo,sintetico
+Buenas tardes. Les escribo con la finalidad de requerir un equipo de cómputo portátil para realizar una actividad escolar dentro de las instalaciones de ESCOM.,laptop,sintetico
+no abre el docker aqui dice que el servicio no esta corriendo,soporte,sintetico
+¿Dónde se efectúa el pago de derechos para el examen de grado de la maestría y cuál es la referencia bancaria?,fuera_alcance,sintetico
+Saludos; me pongo en contacto con ustedes con la finalidad de solicitar un cambio de contraseña para mi correo de alumno del IPN.,correo,sintetico
+disculpa a que hora abre la cafeteria hoy,fuera_alcance,sintetico
+¿Cómo tramito la constancia de no adeudo de libros de la biblioteca para comenzar mi proceso de titulación?,fuera_alcance,sintetico
+"Fui asignado como director de Trabajo Terminal, ¿en qué ventanilla registro formalmente el protocolo ante la Comisión Dictaminadora?",fuera_alcance,sintetico
+Soy profesor adjunto y requiero apartar el Laboratorio Pesado 2 el próximo jueves de 15:00 a 17:00 horas para una práctica de microcontroladores.,fuera_alcance,sintetico
+"Buenas tardes, requerimos el reset de contraseña para una cuenta de correo del área administrativa.",correo,sintetico
+Lap prestada para el salón,laptop,sintetico
+"Saludos cordiales, necesito recuperar el acceso a mi correo institucional para subir calificaciones al SAES.",correo,sintetico
+"Buen día, estimados encargados. Les escribo para solicitar una computadora portátil en calidad de préstamo debido a que la requiero para una práctica grupal presencial.",laptop,sintetico
+"Buenas tardes, ¿puedo pedir prestada una lap para utilizarla adentro del plantel durante mi clase?",laptop,sintetico
+¿Hasta qué fecha del calendario escolar se puede solicitar la carta de pasante habiendo acreditado el 100% de materias?,fuera_alcance,sintetico
+Olvidé la clave del mail,correo,sintetico
+Recuperación de contraseña para correo,correo,sintetico
+¿Cuánto cobran por hoja al imprimir un reporte de prácticas de cuarenta páginas en blanco y negro en el centro de copiado?,fuera_alcance,sintetico
+ya revise en no deseados y no me cae el codigo de verificacion,correo,sintetico
+Mi usuario está bloqueado,correo,sintetico
+"Mediante la presente solicitud, pido respetuosamente el préstamo temporal de una laptop para cumplir con el trabajo de clase en las aulas escolares.",laptop,sintetico
+que transa oye como solicito mi cuenta institucional apenas entre este semestre a escom,correo,sintetico
+"Estimado personal administrativo, solicito atentamente el listado actualizado de seminarios de titulación aprobados para los egresados de Ciencia de Datos.",fuera_alcance,sintetico
+A través de este medio me dirijo a ustedes para solicitar respetuosamente el préstamo de una laptop requerida para una clase frente a grupo.,laptop,sintetico
+"Por este conducto, reporto que el entorno VirtualBox genera un error crítico de hipervisor al intentar inicializarse en los equipos del Laboratorio L2.",soporte,sintetico
+"Requiero una constancia de periodo vacacional firmada por el director para comprobar estancia en el extranjero, ¿dónde la pido?",fuera_alcance,sintetico
+la compu de la esquina en lab 2 no prende nada nomas pita,soporte,sintetico
+Me dirijo a su departamento para consultar la viabilidad de obtener prestada una computadora portátil para una clase que se impartirá el día de hoy.,laptop,sintetico
+hola disculpa ay prestamo d compus portatiles para las clases,laptop,sintetico
+ocupamos apartar una sala de computo completa para un taller de git,fuera_alcance,sintetico
+¿A partir de qué día comenzará Control Escolar a recibir solicitudes de estudiantes con dictamen de situación escolar irregular?,fuera_alcance,sintetico
+Préstamo de laptop para estudiante,laptop,sintetico
+Reporto que el equipo del escritorio de la jefatura de departamento no enciende tras una descarga eléctrica.,soporte,sintetico
+La máquina está totalmente congelada,soporte,sintetico
+oye una compu acá en el lab 6 se quedó con pantalla negra después de iniciar sesión,soporte,sintetico
+oigan el switch del lab 4 esta apagado no hay internet en ninguna pc,soporte,sintetico
+"Buen día, solicito amablemente su ayuda ya que la licencia del software MATLAB expiró y no permite abrir el programa en las computadoras del Laboratorio L4.",soporte,sintetico
+"Estimado personal administrativo, soy alumno de nuevo ingreso y requiero la apertura de mi cuenta de correo institucional para mis actividades.",correo,sintetico
+Requiero restablecer mi contraseña,correo,sintetico
+Monitor sin señal,soporte,sintetico
+Registro para opción curricular,fuera_alcance,sintetico
+buen dia me cambié de cel y ahora el authenticator no me da el token para el correo no puedo acceder,correo,sintetico
+Reciban un saludo cordial; solicito apoyo para la gestión e inicio de trámite de mi nueva cuenta de correo con dominio del IPN.,correo,sintetico
+"Ayer extravié mi credencial de estudiante en las canchas de basquetbol, ¿cuáles son los requisitos y el costo de la reposición?",fuera_alcance,sintetico
+"Disculpe, ¿el personal administrativo puede tramitar el préstamo de una portátil para el seguimiento de actas en reunión?",laptop,sintetico
+Buenas tardes. Por medio de este mensaje solicito una computadora portátil en préstamo para ejecutar un entorno de desarrollo durante mi clase de programación.,laptop,sintetico
+oigan para renovar la contraseña del correo que piden me urge,correo,sintetico
+Menú del día en cafetería,fuera_alcance,sintetico
+la compu 9 del lds no pasa del logo de windows se quedo en bucle,soporte,sintetico
+"Buenas, ¿se puede pedir una lap para usarla en el salón de clases?",laptop,sintetico
+¿Existe alguna opción para consultar si la biblioteca tiene en existencia los libros de texto que incluí en el nuevo programa de estudios?,fuera_alcance,sintetico
+¿Me pueden ayudar? No me llega el SMS con el código para validar mi acceso al correo de la academia.,correo,sintetico
+"Oigan, ¿todavía tienen laps para préstamo o ya se acabaron todas?",laptop,sintetico
+Disponibilidad de laboratorio para grupo,fuera_alcance,sintetico
+"Estimado personal de la Unidad de Informática, les escribo para reportar una falla en la puerta de enlace de la red del Laboratorio L4.",soporte,sintetico
+Se apagó sola la compu,soporte,sintetico
+"Necesito tramitar una permuta de horario con otro docente, ¿el formato se entrega en Subdirección Académica o en Jefatura de Carrera?",fuera_alcance,sintetico
+Solicito creación de correo institucional,correo,sintetico
+"Estimados miembros de la Unidad de Informática, les escribo para solicitar su apoyo ya que mi cuenta de correo institucional ha sido bloqueada de manera imprevista.",correo,sintetico
+Se cierra el compilador solo,soporte,sintetico
+Horarios de atención en ventanillas,fuera_alcance,sintetico
+Me salió pantalla azul,soporte,sintetico
+no me llega el codigo al cel para iniciar sesion en el correo,correo,sintetico
+"Hola, quisiera saber si me prestan una computadora para llevarla al Laboratorio de Electrónica Digital de 16:30 a 18:00 horas hoy mismo.",laptop,sintetico
+"Disculpen, ¿qué necesito para que me presten una compu ahorita para el laboratorio?",laptop,sintetico
+La computadora 21 del laboratorio de cómputo móvil no reconoce el cable de red ethernet.,soporte,sintetico
+"Buen día, necesito agendar un laboratorio completo para una evaluación grupal este viernes, ¿tienen disponibilidad en el turno matutino?",fuera_alcance,sintetico
+"No recuerdo la respuesta secreta ni el correo alterno que puse cuando me dieron de alta mi cuenta institucional en primer semestre, ¿cómo puedo reestablecerla presencialmente?",correo,sintetico
+No me llega el código,correo,sintetico
+"Buen día, me dirijo a ustedes para solicitar su apoyo, ya que la señal de WiFi institucional no permite la navegación desde esta mañana.",soporte,sintetico
+oigan la pantalla se quedo congelada con pantalla azul en la compu 20,soporte,sintetico
+"A través de este conducto, quisiera preguntar si la expedición de una constancia de créditos cursados tiene algún costo ante la ventanilla de Gestión Escolar.",fuera_alcance,sintetico
+"Buenas, ¿quién me puede firmar el formato de liberación de servicio social si mi profe asesor no viene?",fuera_alcance,sintetico
+"disculpa no agarra el wifi institucional en mi cel ni en mi lap, se cayó el server?",soporte,sintetico
+"ayudaa, el proteus se cierra solito cuando intento simular",soporte,sintetico
+Préstamo de libros en biblioteca,fuera_alcance,sintetico
+"Estimadas autoridades escolares, deseo consultar el mecanismo formal para solicitar una rectificación de calificación final ante un error de captura del docente.",fuera_alcance,sintetico
+"Estimados encargados de la Unidad de Informática, me dirijo a ustedes pues no logro iniciar sesión en mi correo institucional pese a ingresar los datos correctos.",correo,sintetico
+Solicitud de lap para clase,laptop,sintetico
+El entorno Android Studio no arranca en los equipos asignados a la materia de cómputo móvil.,soporte,sintetico
+"Estimado personal técnico, me comunico con el fin de solicitar la reinstalación del software AutoCAD, el cual no abre en la máquina 10 del Laboratorio L6.",soporte,sintetico
+No inicia la máquina virtual,soporte,sintetico
+"Oigan, ¿alguien sabe si hay comida corrida hoy en la cafetería o puro sándwich?",fuera_alcance,sintetico
+"Oigan, olvidé por completo el password del correo de la escuela y me urge enviar el temario de mi materia.",correo,sintetico
+Buen día. Quisiera solicitar el préstamo de una computadora portátil institucional para realizar las pruebas de mi sistema durante la clase de esta tarde.,laptop,sintetico
+"Buenos días, el software Quartus Prime marca error al abrir en la computadora 12 del laboratorio de Sistemas Digitales.",soporte,sintetico
+oigan no puedo entrar al correo me sale que esta suspendida mi cuenta,correo,sintetico
+"buenas, se fue la luz un segundo y ya no quiso encender la computadora 7",soporte,sintetico
+No conecta el cable ethernet,soporte,sintetico
+¿A partir de qué fecha del mes entrante entregan los títulos profesionales tramitados a inicios del año pasado?,fuera_alcance,sintetico
+Saludos cordiales a la Unidad de Informática. Les escribo respetuosamente con el fin de tramitar el préstamo provisional de un equipo portátil para actividades docentes en el aula.,laptop,sintetico
+"Buenos días, ¿podrían apoyarme facilitándome una computadora portátil para el seminario en el salón 1002?",laptop,sintetico
+"Hola oigan, ¿saben cuándo liberan las cartas de término de servicio social en gestión escolar?",fuera_alcance,sintetico
+"Hola, buenas tardes, ¿me podrían prestar una laptop para la clase de Compiladores hoy de 3 a 5 pm en el salón 2105?",laptop,sintetico
+"Que onda, fijense que no me llega el código de verificación para entrar al correo desde mi lap, que procede?",correo,sintetico
+a k hora cierran la biblioteca de escom,fuera_alcance,sintetico
+"Me urge apoyo, mi cuenta aparece como deshabilitada desde ayer jueves y necesito enviar mi reporte de Trabajo Terminal I a los sinodales antes de medianoche.",correo,sintetico
+"Estimado equipo de informática, SolidWorks no ejecuta en las computadoras del taller de proyectos.",soporte,sintetico
+Pagar constancia con historial académico,fuera_alcance,sintetico
+¿Qué tal? Requiero el trámite de asignación de correo institucional @ipn.mx por primera vez para actividades de investigación.,correo,sintetico
+"hola buenas, la máquina 21 hace un pitido raro y se apaga sola",soporte,sintetico
+"Buenas tardes, la red local del laboratorio de matemáticas discretas se cayó en medio de la práctica.",soporte,sintetico
+"No funciona el programa Eclipse en la máquina 23 del laboratorio 4, sale un cuadro de diálogo con error de Java.",soporte,sintetico
+"Al querer ingresar a mi correo institucional me aparece 'Su cuenta ha sido bloqueada temporalmente', ocurrió hoy a las 8:30 am mientras presentaba previo en el Laboratorio 2.",correo,sintetico
+"Que onda, ¿todavía alcanzo compu prestada para entrar a la práctica del lab de bd?",laptop,sintetico
+"Tengo cupos para prestadores de servicio social en mi proyecto de investigación, ¿dónde doy de alta el programa este ciclo?",fuera_alcance,sintetico
+hola buenas noches no me deja iniciar sesion en teams dice q mi cuenta institucional no existe o fue suspendida,correo,sintetico
+Reciban un cordial saludo; les escribo para reportar que el compilador de C++ instalado en el Laboratorio L1 arroja un fallo de ejecución al iniciar.,soporte,sintetico
+"Estimada Unidad de Informática, acudo a su apoyo para recuperar la contraseña de mi dirección institucional, ya que no puedo acceder a mis clases.",correo,sintetico
+Reporto fallo general de la red local del laboratorio 5 durante la evaluación del turno matutino a las 9 am.,soporte,sintetico
+Falla la conexión a internet,soporte,sintetico
+¿Tienen disponibles laptops para impartir la sesión de Compiladores? Mi máquina institucional no enciende.,laptop,sintetico
+"Buen día, acudo a ustedes para requerir la expedición de mis credenciales iniciales de correo institucional como estudiante de la ESCOM.",correo,sintetico
+"Buenas tardes, ¿tienen alguna compu libre que me presten para la clase del profe de sistemas?",laptop,sintetico
+¿Qué día cierra el registro para la beca de transporte y dónde cotejan mi comprobante de domicilio?,fuera_alcance,sintetico
+La computadora asignada para la coordinación se pasma al intentar abrir el SAES o cualquier navegador.,soporte,sintetico
+"El código de seguridad de 6 dígitos para entrar a mi correo institucional tarda más de 20 minutos en caer y cuando lo pongo ya caducó, estoy atorado desde las 9 am en la biblioteca.",correo,sintetico
+como saco mi constancia de estudios con calificaciones,fuera_alcance,sintetico
+no tengo acceso al numero que registre para el codigo del correo institucional,correo,sintetico
+"Disculpen, ¿Gestión Escolar sigue recibiendo las listas oficiales de asistencia en papel o el trámite ya es completamente digital?",fuera_alcance,sintetico
+Agradeceré me brinden información sobre el trámite de restitución de ejemplares en biblioteca en caso de haber extraviado un libro de consulta general.,fuera_alcance,sintetico
+¿A qué hora publican las citas de reinscripción para el semestre 2024-2 en la plataforma de SAES?,fuera_alcance,sintetico
+¿En qué ventanilla puedo solicitar una constancia de estudios con desglose de materias y créditos para tramitar la visa?,fuera_alcance,sintetico
+"Hola, ¿cuál es el proceso para que me presten una laptop para una práctica dentro de la escuela?",laptop,sintetico
+Requiero soporte para correo alumno,correo,sintetico
+¿Prestan computadoras para prácticas?,laptop,sintetico
+"Buenas mañanas, ocupo una laptop para correr una simulación en la clase de Teoría Computacional a las 11:00 am en el aula 1107.",laptop,sintetico
+A través de este medio comunico que tengo dificultades para iniciar sesión en mi cuenta de correo institucional desde el inicio de semestre.,correo,sintetico
+Tramitar correo de alumno ipn,correo,sintetico
+La señal del WiFi de la escuela se desconecta a cada rato en el segundo piso del edificio A.,soporte,sintetico
+"Estimados ingenieros, requiero una clave provisional para ingresar a mi correo institucional por motivo de olvido de mi contraseña habitual.",correo,sintetico
+¿Podrán facilitarme un equipo portátil para trabajar con mi grupo en el aula asignada durante la siguiente hora?,laptop,sintetico
+"Buen día, necesito una máquina portátil prestada para el equipo 4 en la práctica de Microprocesadores hoy a las 8:30 en el laboratorio 3.",laptop,sintetico
+¿Alguien sabe si la cafetería ya está abierta o a qué hora empiezan a vender comida caliente?,fuera_alcance,sintetico
+q nesesito para k me prestes una laptop para el laboratorio,laptop,sintetico
+"Estimados, requiero un equipo portátil para proyectar y hacer una práctica de programación con los alumnos.",laptop,sintetico
+"La computadora 20 del laboratorio 6 no detecta la tarjeta de red, salimos perjudicados en la clase de Criptografía.",soporte,sintetico
+¿Cuáles son los requisitos actuales para registrar el tema de tesis bajo la modalidad de Proyecto Terminal II en Sistemas Computacionales?,fuera_alcance,sintetico
+Cuenta suspendida no puedo ingresar,correo,sintetico
+"La verificación en dos pasos me pide aprobar la solicitud en la app Authenticator, pero formateé mi dispositivo el fin de semana y quedé totalmente fuera de mi correo escolar.",correo,sintetico
+"Oigan, ¿puedo pedir una laptop ahorita para mi examen de Estructuras de Datos en el laboratorio 1? Empieza a las 12:00.",laptop,sintetico
+"Disculpen, se cayó la señal del Wi-Fi en el área de cubículos docentes del segundo piso.",soporte,sintetico
+"Qué tal, ¿hay servicio de préstamo de laps para usar en las bancas de escom o sólo en salón?",laptop,sintetico
+oigan el eduroam no me agarra en ningún lado de los salones de arriba,soporte,sintetico
+Matlab marca error al iniciar,soporte,sintetico
+No responde el mouse,soporte,sintetico
+no me acuerdo de mi contra del correo de alumno,correo,sintetico
+"Profe buenas tardes, ¿cómo le hago para apartar el lab de redes para una práctica de mi grupo el viernes?",fuera_alcance,sintetico
+"Hola, llevo todo el día intentando entrar a mi correo institucional y sigue diciendo que las credenciales no coinciden.",correo,sintetico
+Por este medio solicito información sobre los costos por impresión y la ubicación exacta del centro de copiado disponible para los estudiantes dentro de la escuela.,fuera_alcance,sintetico
+"Hola, el proyector y la máquina del profesor en el aula 1105 no dan video ni conecta a la red interna.",soporte,sintetico
+Por este conducto me pongo en contacto con ustedes para consultar si cuentan con laptops disponibles en préstamo para utilizar durante una evaluación curricular en clase.,laptop,sintetico
+"Oigan me hacen un paro? Necesito una laptop para mi siguiente clase, ¿dónde la pido?",laptop,sintetico
+"Estimado personal técnico, quisiera solicitar su intervención debido a que la red inalámbrica institucional no asigna dirección IP a los dispositivos.",soporte,sintetico
+que onda a quien le pido permiso para usar un laboratorio con mis alumnos,fuera_alcance,sintetico
+¿Tienen computadoras portátiles libres?,laptop,sintetico
+Apoyo para beca de transporte,fuera_alcance,sintetico
+"Les escribo para solicitar una alternativa de acceso, puesto que el código de comprobación a dos factores no me está llegando al teléfono registrado.",correo,sintetico
+Carta de término de servicio,fuera_alcance,sintetico
+"Me pongo en contacto con el departamento de cómputo para solicitar apoyo, dado que me resulta imposible acceder a mi correo institucional de alumno.",correo,sintetico
+La PC número 01 del laboratorio de Cómputo Móvil se apaga sola a los pocos minutos de encenderla.,soporte,sintetico
+"Estimados miembros de la Unidad de Informática, me dirijo a ustedes para solicitar la creación y asignación de mi cuenta de correo institucional.",correo,sintetico
+ayuda porfa no puedo checar mis correos de la escuela me urge porque ahi mandan los links de teams,correo,sintetico
+¿Cuándo publican la asignación definitiva de horarios y salones para la plantilla de la Academia de Sistemas Digitales?,fuera_alcance,sintetico
+Al intentar abrir el compilador de C en los equipos del laboratorio 1 se cierra la aplicación inmediatamente.,soporte,sintetico
+"Estimado personal de la Unidad de Informática, no logro acceder a mi cuenta institucional desde fuera de la red de la escuela.",correo,sintetico
+No agarra el wifi,soporte,sintetico
+la red escom no jala en ningun lado se cayo el wifi,soporte,sintetico
+buenas tardes una duda por que no me estara llegando el codigo de microsoft para entrar al correo del ipn?,correo,sintetico
+Préstamo temporal de máquina portátil,laptop,sintetico
+"Buenas tardes, les escribo para consultar el costo de la sanción administrativa por la entrega tardía de material bibliográfico prestado a domicilio.",fuera_alcance,sintetico
+¿Cómo puedo solicitar el cambio de contraseña de mi correo institucional si ya no tengo acceso al número telefónico asociado?,correo,sintetico
+"Disculpen la molestia, ¿puedo pasar por una lap para la materia de algoritmos?",laptop,sintetico
+olvide mi contraseña del correo de la escuela me ayudan a recuperarla,correo,sintetico
+"Me urge una laptop para sustituir una máquina que falló a mitad de clase, ¿puedo pasar por ella a la unidad?",laptop,sintetico
+"Estimado equipo técnico, me dirijo a ustedes para reportar que las computadoras del Laboratorio L3 no logran conectarse a la red local.",soporte,sintetico
+"Hola, ¿aún cuentan con equipos portátiles en préstamo para impartir cátedra hoy?",laptop,sintetico
+¿En qué ventanilla de Recursos Humanos debo entregar las licencias médicas expedidas por la clínica del ISSSTE?,fuera_alcance,sintetico
+"Se me extravió mi credencial de profesor del instituto, ¿qué documentos piden en Capital Humano para la reposición?",fuera_alcance,sintetico
+Tenemos examen ahorita en el laboratorio 1 y el simulador Packet Tracer simplemente no abre en las estaciones.,soporte,sintetico
+Solicito carta de pasante,fuera_alcance,sintetico
+Préstamo de laptop para laboratorio,laptop,sintetico
+"Buenas tardes, no estoy recibiendo el token de verificación en dos pasos para acceder a mi cuenta corporativa del IPN.",correo,sintetico
+La PC 5 del área de titulación se queda ciclada en la pantalla de carga del sistema operativo.,soporte,sintetico
+"Hola disculpe, ¿cómo solicito el cambio de turno en la reinscripción si ya tengo comprobante de trabajo?",fuera_alcance,sintetico
+Prórroga de cuota de inscripción,fuera_alcance,sintetico
+¿Tienen una máquina portátil libre para el bloque de 12:00 a 13:30? La necesito para trabajar en Simulación en el aula 2103.,laptop,sintetico
+intento abrir el vivado para la practica y no responde el programa,soporte,sintetico
+"Buen día, me dirijo a ustedes para solicitar asistencia debido a que varios equipos de la fila central del Laboratorio L3 se congelan al iniciar sesión.",soporte,sintetico
+Reglamento para usar biblioteca,fuera_alcance,sintetico
+Olvidé por completo mis credenciales del correo institucional tras las vacaciones y hoy inicio curso intersemestral de Ecuaciones Diferenciales a las 11:00 am.,correo,sintetico
+Sin señal de wifi,soporte,sintetico
+disculpen con quién veo si no abre el visual studio en el lab de básicas?,soporte,sintetico
+Reporto que la PC 03 del lab 5 se traba completamente al abrir la máquina virtual de Linux para la práctica.,soporte,sintetico
+cambie de cel y ahora no puedo recibir el codigo para entrar a mi correo,correo,sintetico
+kien me ayuda a activar mi correo del poli apenas entre a escom,correo,sintetico
+"Estimado personal técnico, me pongo en contacto para señalar que tres computadoras del Laboratorio L6 presentan fallas físicas de encendido.",soporte,sintetico
+"A quien corresponda, me pongo en contacto ya que me encuentro imposibilitado de acceder a mi correo institucional por la falta del mensaje de verificación.",correo,sintetico
+la compu se quedó pasmada a media compilación y no jala ni el ratón,soporte,sintetico
+Mi contraseña de correo no funciona,correo,sintetico
+¿Cuál es el procedimiento y costo para presentar examen de saberes previamente adquiridos para Cálculo Aplicado?,fuera_alcance,sintetico
+Centro de copiado más cercano,fuera_alcance,sintetico
+"Disculpe, ¿tienen laptops para prestar a alumnos ahorita? La mía murió :c",laptop,sintetico
+"Saludos cordiales; reporto un problema para ingresar a mi bandeja de entrada institucional, ya que la página web me despliega un error desconocido.",correo,sintetico
+"Hola, ¿qué requisitos piden para sacar una compu para la clase de las 3?",laptop,sintetico
+"Estimados responsables de cómputo, me dirijo a su unidad para requerir el préstamo de un dispositivo portátil que ocuparé en el laboratorio de la escuela.",laptop,sintetico
+ocupo prestada una lap para mi materia d sistemas distribuidos,laptop,sintetico
+Me permito solicitar su orientación para validar si el servicio social puede liberarse mediante la colaboración en un proyecto de investigación dentro de la escuela.,fuera_alcance,sintetico
+disculpe profe a quien me dirijo para que me manden una nueva contraseña temporal para el correo del poli?,correo,sintetico
+"oye no jala el switch del lab 2, no tenemos red local ni internet",soporte,sintetico
+Computadora para práctica de red,laptop,sintetico
+la maquina 15 del lds se congelo y no guarda mi proyecto me ayudan,soporte,sintetico
+Hola disculpe no puedo entrar a mi correo de alumno ipn me dice q la contraseña es incorrecta,correo,sintetico
+Reciban un saludo cordial; les reporto que la computadora principal del Laboratorio de Software se reinicia constantemente de forma inesperada.,soporte,sintetico
+"Estimados encargados, me pongo en contacto para notificar que la aplicación Quartus Prime no arranca en los sistemas del Laboratorio de Sistemas Digitales.",soporte,sintetico
+"Buenas tardes, cambié de celular y perdí el autenticador de Microsoft; ahora no puedo pasar la verificación en dos pasos de mi correo de alumno para checar mi SAES.",correo,sintetico
+dond puedo pedir una laptop prestada para la practica,laptop,sintetico
+"Por medio de la presente, requiero consultar el procedimiento administrativo y los formatos para formalizar una baja temporal en el semestre actual.",fuera_alcance,sintetico
+"Buenos días, ¿con qué departamento solicito resurtido de hojas membretadas y tóner para la impresora asignada a mi academia?",fuera_alcance,sintetico
+oigan cobran las impresiones en la biblioteca,fuera_alcance,sintetico
+Agradecería me orientaran sobre el proceso a seguir en caso de presentar un traslape de materias durante la selección de horario escolar.,fuera_alcance,sintetico
+"Disculpen, ¿a qué coordinación de la ESCOM debemos remitir las carpetas con el informe final de actividades del periodo escolar?",fuera_alcance,sintetico
+Les envío un cordial saludo y solicito su orientación para solicitar prestado un equipo portátil para la realización de una prueba técnica en mi asignatura.,laptop,sintetico
+La red WiFi de ESCOM-Alumnos no tiene acceso a internet desde las 8 de la mañana en el edificio de gobierno.,soporte,sintetico
+Solicitar correo institucional de nuevo,correo,sintetico
+"Estimado equipo de la Unidad de Informática, les escribo para reportar que la red inalámbrica de la escuela no presenta conexión a internet en el segundo piso del edificio de aulas.",soporte,sintetico
+"Buenas mañanas, desde el martes pasado no puedo sincronizar mi cuenta @alumno.ipn.mx en Outlook móvil, me indica que el administrador restringió el inicio de sesión.",correo,sintetico
+"una pregunta, por qué no abre vivado? le doy clic y nomás no hace nada",soporte,sintetico
+Costo de reposición de credencial,fuera_alcance,sintetico
+"Buenas, ¿saben si la beca de transporte ya cayó en la tarjeta o todavía no depositan?",fuera_alcance,sintetico
+"Hola, ¿saben si cobran por imprimir posters en gran formato en los cubículos de sistemas?",fuera_alcance,sintetico
+holaa soy de nuevo ingreso y todavía no me dan de alta mi correo @alumno.ipn.mx me pueden apoyar?,correo,sintetico
+donde sellan la constancia de estudios,fuera_alcance,sintetico
+"No me llega el código de verificación por SMS ni al correo alternativo para acceder a mi correo politécnico, estoy en el Lab 5 intentando entrar desde la PC 12.",correo,sintetico
+"Requiero apartar una laptop para mañana a primera hora, la ocuparé en una sesión de capacitación con personal de apoyo.",laptop,sintetico
+¿Cuál es el procedimiento para solicitar el uso exclusivo del laboratorio de redes para impartir un taller intersemestral?,fuera_alcance,sintetico
+¿Cuál es el protocolo para iniciar la baja por obsolescencia de un lote de sillas y escritorios asignados a nuestra oficina?,fuera_alcance,sintetico
+¿Qué costo tiene el examen de acreditación del idioma inglés para liberar el requisito de titulación en el CELEX?,fuera_alcance,sintetico
+No podemos hacer la práctica de Paradigmas de Programación porque la PC 04 no abre el Dev-C++ en el lab 2.,soporte,sintetico
+saben si abren la cafeteria los sabados,fuera_alcance,sintetico
+"Estimado personal administrativo, requiero orientación sobre los pasos a seguir para tramitar la reposición de mi credencial escolar por causa de extravío.",fuera_alcance,sintetico
+¿Hasta qué hora abre la biblioteca central los viernes para devolver el libro de Fundamentos de Redes?,fuera_alcance,sintetico
+Desde secretaría académica no podemos enlazar con la impresora compartida ni cargar la intranet.,soporte,sintetico
+Falla la verificación de correo,correo,sintetico
+"Qué onda, ¿a qué hora cierra la biblioteca hoy? Me urge terminar un reporte ahí dentro.",fuera_alcance,sintetico
+Agradecería su pronta orientación para conocer la lista de documentos que debo presentar en la Subdirección Académica para fijar fecha de toma de protesta.,fuera_alcance,sintetico
+hola tengo broncas con mi correo @ipn.mx se me bloqueo por meter mal la contraseña varias veces,correo,sintetico
+La red institucional no funciona,soporte,sintetico
+"Hola, disculpen, ¿puedo solicitar una lap para el laboratorio de compiladores?",laptop,sintetico
+"Por medio de la presente, notifico que la estación de trabajo asignada en el Laboratorio L2 se queda bloqueada en la pantalla de carga del sistema operativo.",soporte,sintetico
+"oye disculpa la compu 12 del lab de redes nomás no prende, le pico y no hace nada",soporte,sintetico
+Me permito solicitar formalmente el uso de un laboratorio con capacidad para treinta equipos con el fin de realizar una sesión extraordinaria de trabajo terminal.,fuera_alcance,sintetico
+hola ocupo pedir una laptop x unas horas para mi clase,laptop,sintetico
+como pido una compu portatil prestada para mi examen practico,laptop,sintetico
+Por este medio solicito apoyo técnico debido a que el mensaje de autenticación de dos pasos para ingresar a mi correo institucional no es recibido.,correo,sintetico
+oigan la maquina 5 no da video prendio el foco pero pantalla negra,soporte,sintetico
+¿Cuál es el periodo de recepción de solicitudes para cambio de carrera o de plantel dentro del IPN este año?,fuera_alcance,sintetico
+Quise iniciar sesión con la cuenta de profesor en el laboratorio de desarrollo web y el sistema se congela al meter la contraseña.,soporte,sintetico
+¿Se puede solicitar permiso para vender artículos de proyectos escolares dentro de la explanada de la escuela?,fuera_alcance,sintetico
+"Disculpen, el software Matlab no abre en la PC 22 del lab 5, nos sale un error de licencia durante la clase de Señales.",soporte,sintetico
+me dice contraseña incorrecta pero estoy seguro que si es esa,correo,sintetico
+Nunca me llegó la clave,correo,sintetico
+"Estimado equipo de soporte, me dirijo a ustedes para solicitar el restablecimiento de la contraseña de mi correo institucional por haberla olvidado.",correo,sintetico
+"Estimada Unidad, quisiera consultar en qué fecha se publicarán los resultados oficiales de la Beca de Transporte Institucional.",fuera_alcance,sintetico
+Cambiar clave de mi correo,correo,sintetico
+"disculpen, a dónde reporto que el wi-fi no llega hasta el edificio 2?",soporte,sintetico
+"Por medio del presente conducto, deseo notificar una interrupción total del servicio de internet en la biblioteca de la unidad académica.",soporte,sintetico
+buenas me pueden generar mi correo institucional soy de primer semestre,correo,sintetico
+se me perdio mi credencial donde pido la reposicion,fuera_alcance,sintetico
+¿Cuánto tiempo tarda Gestión Escolar en entregar un kardex certificado oficial si entregué el comprobante de pago hoy lunes?,fuera_alcance,sintetico
+"Quisiera solicitar una lap para mi clase de Desarrollo Web en el aula 2203 de 11:30 a 13:00 hrs, ¿qué documento debo dejar?",laptop,sintetico
+Marca error de licencia Proteus,soporte,sintetico
+"Buen día, ¿puedo pedir una laptop de la escuela para la práctica de Laboratorio de Redes Avanzadas mañana martes de 11:30 a 13:00 horas?",laptop,sintetico
+Se traba al abrir Eclipse,soporte,sintetico
+Reciban un cordial saludo; solicito su apoyo para conocer el catálogo de dependencias externas registradas para iniciar el servicio social este periodo.,fuera_alcance,sintetico
+"Que onda, ¿qué se necesita para pedir una compu para trabajar en mi clase?",laptop,sintetico
+"Por medio de este escrito, les informo que el software Cisco Packet Tracer marca un error de DLL faltante al intentar abrirlo en el Laboratorio L3.",soporte,sintetico
+¿A qué hora cierra la cafetería los viernes? Requerimos coordinar un refrigerio para los sinodales de una defensa de tesis.,fuera_alcance,sintetico
+"Buen día, les escribo con la finalidad de consultar el plazo límite que tienen los docentes para asentar las calificaciones correspondientes al tercer parcial en el SAES.",fuera_alcance,sintetico
+Oigan me prestan una compu para ahorita? Mi lap no quiere prender y tengo lab,laptop,sintetico
+"Requiero una constancia de ingresos y retenciones de nómina del último ejercicio fiscal, ¿se solicita en la oficina de Pagaduría?",fuera_alcance,sintetico
+"Oigan, ¿me echan la mano con una lap prestada? La mía no agarra el wi-fi de la escuela.",laptop,sintetico
+intento entrar a mi correo de escom y me regresa a la pantalla de inicio,correo,sintetico
+"Buen día, ¿tienen alguna laptop disponible para que me la presten durante mi clase de las 9:00 en ciencias básicas?",laptop,sintetico
+La compu 18 del lab 4 se congeló por completo en la clase de Análisis y Diseño de Algoritmos.,soporte,sintetico
+"Hola, requiero una computadora portátil para presentar un examen práctico de Programación Orientada a Objetos en el salón 1008 a las 9 am.",laptop,sintetico
+"no hay internet en los labs de planta baja, nos urge para un examen",soporte,sintetico
+"Buenas mañanas, la compu 29 del lab 2 pita tres veces al intentar encenderla para la clase de Estructuras de Datos.",soporte,sintetico
+"Buenas tardes, soy del personal administrativo y se me bloqueó el acceso al correo por intentos fallidos.",correo,sintetico
+¿Prestan laps para la práctica?,laptop,sintetico
+"Oigan, me sale que mi cita de reinscripción es a las 4 pero no me deja seleccionar materias optativas, ¿a quién le digo?",fuera_alcance,sintetico
+Pantalla negra en mi máquina,soporte,sintetico
+"Por favor su apoyo, se me venció la contraseña del correo institucional y al intentar actualizarla me da error.",correo,sintetico
+"Saludos cordiales; requiero su ayuda para actualizar el método de verificación de mi cuenta, ya que el código por SMS nunca me llega.",correo,sintetico
+"Disculpen, ¿puedo pedir una compu portátil por una hora para la clase de software?",laptop,sintetico
+"Hola, ¿cómo puedo pedir una portátil para el equipo 2 de Sistemas Distribuidos hoy a las 6 pm en el aula 1201?",laptop,sintetico
+Requiero equipo portátil en ESCOM,laptop,sintetico
+Apartar laboratorio para impartir clase,fuera_alcance,sintetico
+"Varios pasantes me solicitaron cartas de recomendación para la convocatoria de becas de posgrado, ¿hay algún machote institucional?",fuera_alcance,sintetico
+"Buen día, soy administrativo de ESCOM y necesito recuperar la contraseña de mi cuenta institucional.",correo,sintetico
+"Por medio de la presente, solicito su asistencia técnica debido a que el sistema rechaza mis credenciales de acceso al correo del IPN.",correo,sintetico
+"Buen día, acudo a ustedes para preguntar sobre el periodo de inscripción a las evaluaciones a título de suficiencia para el presente periodo lectivo.",fuera_alcance,sintetico
+Agradecería que me aclararan si las cuatrocientas ochenta horas reglamentarias de servicio social se pueden cubrir de forma intensiva en el periodo intersemestral.,fuera_alcance,sintetico
+Requisitos para préstamo de laptop,laptop,sintetico
+La estación de trabajo asignada a servicios estudiantiles se reinicia sola de manera constante.,soporte,sintetico
+"Saludos, la plataforma me pide un código de verificación que nunca llega a mi teléfono registrado.",correo,sintetico
+Sin conexión en el laboratorio,soporte,sintetico
+"Hola, no hay internet en los cubículos de la academia de ciencias básicas.",soporte,sintetico
+"Buenas noches, reporto que la maquina 30 del lab 5 se queda con la pantalla en negro al iniciar sesión.",soporte,sintetico
+"Hola, ¿cuáles son los horarios para solicitar préstamo de compus en informática?",laptop,sintetico
+ay prestamo de laptop para alumnos para una clase,laptop,sintetico
+¿Qué necesito para que la Unidad de Informática me preste un equipo móvil para una asesoría grupal de trabajo terminal?,laptop,sintetico
+"Hola, ¿con quién me dirijo para tramitar la creación de mi correo como profesor de asignatura interino para el módulo de Arquitectura de Computadoras?",correo,sintetico
+¿A qué instancia administrativa se debe acudir para reportar que los cajones de estacionamiento del personal están invadidos?,fuera_alcance,sintetico
+"Oye disculpa, ¿sabes en qué ventanilla de gestión escolar atienden para recoger mi tira de materias sellada?",fuera_alcance,sintetico
+"Por este medio, hago de su conocimiento que el equipo de cómputo ubicado en la esquina posterior del Laboratorio L1 no da video al encender.",soporte,sintetico
+"Buenas tardes, requiero que me habiliten mi cuenta institucional, realicé mi dictamen de reingreso para este periodo escolar y no aparezco en las listas de Teams de Estructuras de Datos.",correo,sintetico
+requisitos para titularme por tesis en escom,fuera_alcance,sintetico
+oigan el matlab tira error de licencia en el lab 2 y no inicia,soporte,sintetico
+"Por medio del presente mensaje, pido de la manera más atenta el alta de mi correo electrónico institucional de alumno para el presente periodo escolar.",correo,sintetico
+"Hola, no hay servicio de internet por ethernet en la máquina 16 del lab de Cómputo Distribuido.",soporte,sintetico
+"Saludos, tres computadoras del fondo en el Lab 3 no dan señales de vida, ni siquiera prenden los ventiladores.",soporte,sintetico
+¿En qué oficina me pueden sellar y firmar una constancia de antigüedad docente para el expediente de estímulos al desempeño?,fuera_alcance,sintetico
+"Holaaa, ¿se puede sacar una laptop para usarla en el laboratorio de microprocesadores?",laptop,sintetico
+¿Podrían revisar el switch del laboratorio de sistemas embebidos? No asigna direcciones IP por DHCP.,soporte,sintetico
+"Hola, meto mi usuario docente pero la página se queda congelada y no me da acceso al mail institucional.",correo,sintetico
+hola me pueden prestar una lap top x 2 horas para una materia,laptop,sintetico
+oigan me podran prestar una laptop para presentar una exposicion en el salon,laptop,sintetico
+Estoy en la máquina 4 del Laboratorio de Cómputo Móvil y al intentar abrir mi bandeja de entrada de @alumno.ipn.mx me sale un error de inquilino o tenant no disponible.,correo,sintetico
+hola kiero saber si me prestan una laptop para trabajar en el salon,laptop,sintetico
+hay servicio de fotocopias en la escuela ahorita,fuera_alcance,sintetico
+"Hola buenas tardes, no hay internet ethernet en todo el laboratorio 6 para la clase de Algoritmos de las 2:00 pm.",soporte,sintetico
+¿Tienen servicio de préstamo de portátiles para profesores de asignatura durante el turno vespertino?,laptop,sintetico
+¿Quién me orienta sobre la expedición del certificado parcial para un estudiante que tramita su cambio de carrera a otra unidad?,fuera_alcance,sintetico
+¿En qué oficina entrego los tres ejemplares engargolados de mi memoria de experiencia profesional para revisión de jurado?,fuera_alcance,sintetico
+No me envía código confirmación,correo,sintetico
+"Me llegó notificación para fungir como secretario en una toma de protesta, ¿con quién confirmo el aula asignada para el examen de grado?",fuera_alcance,sintetico
+Mi cuenta institucional está bloqueada,correo,sintetico
+"Estimados miembros de informática, les envío un cordial saludo y aprovecho para pedir el préstamo de un equipo de cómputo móvil para la sesión de taller del día de hoy.",laptop,sintetico
+"Estimado equipo, quisiera saber con qué jefatura debo acudir para gestionar una solicitud formal de cambio de turno por motivos de fuerza mayor.",fuera_alcance,sintetico
+"Hola, el código de seguridad para ingresar a mi mail institucional caduca antes de que me llegue la notificación.",correo,sintetico
+"Buenas tardes, en el lab 1 la PC 08 se quedó pasmada en el logo de Windows durante la clase de las 5:00 pm.",soporte,sintetico
+"Les escribo para manifestar que el acceso a mi correo institucional ha sido bloqueado, impidiéndome realizar mis trámites académicos.",correo,sintetico
+"Buen día; solicito ayuda para desbloquear la autenticación en dos pasos de mi correo de la ESCOM, ya que no recibo los códigos de confirmación.",correo,sintetico
+"Holaaa oye una pregunta, ¿todavía alcanzo ficha para la beca elisa acuña o ya cerró la convocatoria?",fuera_alcance,sintetico
+El sistema no me reconoce la contraseña provisional que me enviaron para mi nuevo correo @alumno.ipn.mx y tengo que presentar ordinario de Sistemas Operativos el viernes a las 8 am.,correo,sintetico
+El simulador no corre,soporte,sintetico
+disculpen se puede pedir una compu para llevarla al aula,laptop,sintetico
+"Me rechazaron el dictamen de situación escolar en Gestión Escolar, ¿cuándo vence el plazo para ingresar el recurso de reconsideración?",fuera_alcance,sintetico
+se fue la red en todo el laboratorio pesado no podemos hacer el examen,soporte,sintetico
+No hay conexión a internet por cable en la computadora 03 del laboratorio de Microprocesadores.,soporte,sintetico
+oigan las calificaciones de los extras ya las subieron al saes,fuera_alcance,sintetico
+"Estimado equipo de soporte, me dirijo a ustedes para solicitar un equipo portátil prestado a fin de participar en una práctica en las salas de clase de ESCOM.",laptop,sintetico
+No hay acceso a internet,soporte,sintetico
+Olvidé mi contraseña del correo,correo,sintetico
+me podrian prestar una compu portatil para mi laboratorio d microprocesadores,laptop,sintetico
+el mensaje con el codigo de autentificacion de dos pasos nunca me llega,correo,sintetico
+"Estimado equipo de la Unidad de Informática, me dirijo a ustedes para reportar que el entorno de desarrollo NetBeans no ejecuta en los equipos del Laboratorio L2.",soporte,sintetico
+Solicito el préstamo de una laptop institucional para poder realizar una dinámica académica en el auditorio.,laptop,sintetico
+"Hola, ¿alguien sabe hasta qué día tenemos para meter renuncia de materia sin que afecte el historial?",fuera_alcance,sintetico
+A través de este mensaje reporto que mi correo institucional quedó bloqueado y no me permite ingresar a las plataformas de la escuela.,correo,sintetico
+Servicio social en dependencias externas,fuera_alcance,sintetico
+"Hola, disculpen, ¿hay compus portátiles disponibles para préstamo de alumnos ahorita?",laptop,sintetico
+disculpe la compu de aqui enfrente no enciende para nada,soporte,sintetico
+Requiero laptop para mi clase,laptop,sintetico
+ayudenme donde estan sacando copias ahorita cerca de gobierno,fuera_alcance,sintetico
+me prestan una lap para usarla en la escuela orita,laptop,sintetico
+Desbloquear mi correo institucional,correo,sintetico
+q debo llevar para k me presten una lap para el salon,laptop,sintetico
+Error al iniciar sesión correo,correo,sintetico
+¿Cuál es el trámite interno para tramitar viáticos de asistencia a la reunión nacional de academias de ingeniería en computación?,fuera_alcance,sintetico
+Equipo portátil prestado para clase,laptop,sintetico
+Reciba un cordial saludo; solicito asesoría respecto a las fechas y requisitos para ingresar una petición de dictamen ante la Comisión de Situación Escolar.,fuera_alcance,sintetico
+"Estimado equipo de sistemas, no recibo el código de Authenticator para validar mi sesión en el correo.",correo,sintetico
+"Buen día, se me bloqueó mi cuenta de @alumno.ipn.mx y necesito entrar a Classroom antes de las 3:00 pm para subir mi práctica de Redes de Computadoras en el Laboratorio 3.",correo,sintetico
+"Profesores, ¿hasta qué fecha límite tenemos los docentes para asentar las calificaciones del primer ordinario en el SAES?",fuera_alcance,sintetico
+Necesito compu portátil para taller,laptop,sintetico
+¿En qué oficina atienden a los alumnos para la entrega física de sus órdenes de pago de la beca de manutención?,fuera_alcance,sintetico
+"Hay un corto aparente en la regleta de la fila 3 del laboratorio 2, las cuatro computadoras están apagadas y no responden.",soporte,sintetico
+"Disculpe, el sistema me dice que mi cuenta institucional @ipn.mx está suspendida por intentos fallidos, y requiero mandar las actas de Sistemas Distribuidos hoy antes de las 18:00 horas.",correo,sintetico
+Citas para trámite de titulación,fuera_alcance,sintetico
+"Estimados encargados, me gustaría conocer la fecha exacta en que se publicarán los horarios definitivos de las materias optativas para el turno vespertino.",fuera_alcance,sintetico
+hola disculpen la molestia me sale cuenta bloqueada temporalmente al querer abrir el outlook institucional,correo,sintetico
+El profesor de Sistemas Distribuidos no ha subido la calificación del tercer parcial al SAES y las actas cierran hoy a las ocho de la noche.,fuera_alcance,sintetico
+Alta de materias en línea,fuera_alcance,sintetico
+"Estimadas autoridades de informática, solicito su amable apoyo para obtener en préstamo una laptop que emplearé en la práctica de redes programada para el día de hoy.",laptop,sintetico
+disculpa no agarra el internet aqui en redes ya reinicie y nada,soporte,sintetico
+"Necesito una portátil para realizar las evaluaciones departamentales en mi salón asignado, ¿me la pueden facilitar?",laptop,sintetico
+"Disculpen, me aparece un mensaje que dice que mi usuario @ipn.mx ha sido deshabilitado temporalmente.",correo,sintetico
+"Hola, quisiera pedir prestada una laptop para el equipo 1 de Diseño de Sistemas Digitales este miércoles de 10:00 a 12:00 en el lab de hardware.",laptop,sintetico
+¿Cuáles son las fechas límite fijadas por el calendario escolar para solicitar bajas temporales de unidades de aprendizaje?,fuera_alcance,sintetico
+"En ventanilla de atención no hay salida a internet, ninguna página carga desde hace media hora.",soporte,sintetico
+"Disculpen, el entorno de VS Code no abre en la PC 09 del laboratorio 2 en la clase de Ingeniería de Software.",soporte,sintetico
+"Buenas tardes, ¿con quién se checa lo de la renta de los casilleros de los pasillos?",fuera_alcance,sintetico
+"Disculpen, ¿cuál es el procedimiento para que un administrativo recupere su clave del correo institucional?",correo,sintetico
+La computadora no prende,soporte,sintetico
+hola que tal se me formateo la lap y perdi mis accesos del correo institucional como lo restablezco?,correo,sintetico
+la maquina hace un ruidazo y se reinicia sola a cada rato en lab 1,soporte,sintetico
+"qué onda, no jala el internet del laboratorio 1, ninguna máquina carga páginas",soporte,sintetico
+"Disculpen, intento validar mi identidad para entrar al correo institucional pero el servidor de verificación marca error.",correo,sintetico
+"Hola, necesito tramitar mi cuenta de correo institucional como nuevo personal docente asignado a la ESCOM.",correo,sintetico
+Generar correo por primera vez,correo,sintetico
+hola me pide cambiar la contraseña obligatoria del correo de la escuela pero pongo una nueva y me da error,correo,sintetico
+buenas oye no me llega el correo con el codigo para restablecer la contraseña a mi mail personal,correo,sintetico
+"Hola, ¿me prestan una lap para realizar la práctica 2 de Fundamentos de Inteligencia Artificial en el laboratorio 4 de 4 a 6 pm?",laptop,sintetico
+saben si se cayo la red del lab de sistemas embebidos no tengo conexion,soporte,sintetico
+Ayuda con acceso al correo,correo,sintetico
+"Estimados ingenieros de soporte, les notifico que la paquetería de análisis estadístico no ejecuta correctamente en ninguno de los equipos del Laboratorio L4.",soporte,sintetico
+¿Dónde consulto la programación oficial de los salones asignados para las clases teóricas en el Edificio 1?,fuera_alcance,sintetico
+"Oye una duda rápida, ¿cuál es el horario de atención en cajas para pagar el trámite del título profesional?",fuera_alcance,sintetico
+Docentes reportamos que en el Lab 4 el software de diseño de circuitos marca licencia vencida y se cierra de golpe.,soporte,sintetico
+Crear cuenta de correo nuevo,correo,sintetico
+"Oigan, ¿para la beca telmex qué formato de promedio están aceptando en las oficinas?",fuera_alcance,sintetico
+no puedo iniciar sesion me manda error de contraseña temporal expirada,correo,sintetico
+"Hola, soy profesora de asignatura y requiero la activación de mi correo institucional para el inicio de semestre.",correo,sintetico
+"Que onda, ¿saben si hay laps disponibles en la unidad de informática?",laptop,sintetico
+Por medio de este correo solicito de la manera más atenta el préstamo temporal de un equipo portátil para presentar un proyecto académico en las aulas del plantel.,laptop,sintetico
+"Estimado equipo de atención, me dirijo a ustedes para consultar las fechas del próximo periodo de reinscripción ordinaria para la carrera de Ingeniería en Sistemas Computacionales.",fuera_alcance,sintetico
+hola buenas me podrian ayudar a crear mi correo institucional? estoy en primer semestre y no tengo todavia,correo,sintetico
+Restablecimiento de contraseña institucional,correo,sintetico
+En la PC 10 del laboratorio de Tecnologías Web el navegador no carga ninguna página ni reconoce el cable de red.,soporte,sintetico

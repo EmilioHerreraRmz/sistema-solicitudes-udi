@@ -1,0 +1,77 @@
+prueba · laptop
+   gemini-3.5-flash no respondió (ReadTimeout), probando el siguiente
+   gemini-3.8-flash no disponible (503), probando el siguiente
+prueba · soporte
+prueba · correo
+prueba · respuestas
+prueba · fuera
+entrenamiento · laptop · estilo 1
+   gemini-3.5-flash no disponible (503), probando el siguiente
+   gemini-3.8-flash no disponible (503), probando el siguiente
+entrenamiento · laptop · estilo 2
+entrenamiento · laptop · estilo 3
+entrenamiento · laptop · estilo 4
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+   gemini-3.8-flash no disponible (503), probando el siguiente
+entrenamiento · laptop · estilo 5
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+   gemini-3.8-flash no disponible (504), probando el siguiente
+entrenamiento · laptop · estilo 6
+entrenamiento · soporte · estilo 1
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+   gemini-3.8-flash no disponible (503), probando el siguiente
+entrenamiento · soporte · estilo 2
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+   gemini-3.8-flash no disponible (504), probando el siguiente
+entrenamiento · soporte · estilo 3
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+   gemini-3.8-flash no disponible (504), probando el siguiente
+entrenamiento · soporte · estilo 4
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+   gemini-3.8-flash no disponible (504), probando el siguiente
+entrenamiento · soporte · estilo 5
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+   gemini-3.8-flash no disponible (504), probando el siguiente
+entrenamiento · soporte · estilo 6
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+   gemini-3.8-flash no disponible (503), probando el siguiente
+entrenamiento · correo · estilo 1
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+entrenamiento · correo · estilo 2
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+   gemini-3.8-flash no disponible (503), probando el siguiente
+entrenamiento · correo · estilo 3
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+   gemini-3.8-flash no disponible (503), probando el siguiente
+entrenamiento · correo · estilo 4
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+   gemini-3.8-flash no disponible (503), probando el siguiente
+   gemini-3.5-flash-lite no disponible (503), probando el siguiente
+   ningún modelo respondió; reintento en 30 s
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+   gemini-3.8-flash no disponible (503), probando el siguiente
+entrenamiento · correo · estilo 5
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+   gemini-3.8-flash no disponible (503), probando el siguiente
+entrenamiento · correo · estilo 6
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+   gemini-3.8-flash no disponible (503), probando el siguiente
+entrenamiento · respuestas cortas 1
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+   cuota agotada en gemini-3.8-flash, probando el siguiente
+entrenamiento · respuestas cortas 2
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+   cuota agotada en gemini-3.8-flash, probando el siguiente
+entrenamiento · respuestas cortas 3
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+   gemini-3.8-flash no disponible (504), probando el siguiente
+entrenamiento · fuera de alcance 1
+entrenamiento · fuera de alcance 2
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+   cuota agotada en gemini-3.8-flash, probando el siguiente
+entrenamiento · fuera de alcance 3
+   cuota agotada en gemini-3.5-flash, probando el siguiente
+   cuota agotada en gemini-3.8-flash, probando el siguiente
+
+entrenamiento: 917 mensajes, 2868 entidades · prueba: 180 mensajes
+descartados por anotación que no aparece en el texto: 1

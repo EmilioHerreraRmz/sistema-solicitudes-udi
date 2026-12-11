@@ -1,0 +1,2481 @@
+{
+  "prueba": {
+    "frases": 127,
+    "exactitud": 0.9921,
+    "confianza_media": 0.9954,
+    "ece": 0.0095,
+    "grupos": [
+      {
+        "desde": 0.0,
+        "hasta": 0.8,
+        "n": 0,
+        "exactitud": null,
+        "confianza_media": null
+      },
+      {
+        "desde": 0.8,
+        "hasta": 0.9,
+        "n": 1,
+        "exactitud": 0.0,
+        "confianza_media": 0.811
+      },
+      {
+        "desde": 0.9,
+        "hasta": 0.99,
+        "n": 6,
+        "exactitud": 1.0,
+        "confianza_media": 0.9717
+      },
+      {
+        "desde": 0.99,
+        "hasta": 1.0,
+        "n": 120,
+        "exactitud": 1.0,
+        "confianza_media": 0.9981
+      }
+    ],
+    "frases_detalle": [
+      {
+        "texto": "No puedo entrar a mi correo",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9985,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Se me olvidó mi contraseña",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9984,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Necesito una compu para mi clase de las 3",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9985,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "No me conecta la red del laboratorio",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.998,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "El WiFi no agarra",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9978,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "La lap no prende",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9974,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "No abre el software de la materia",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9985,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Oigan una duda es que intenté entrar a mi correo de alumno.ipn.mx desde la compu de la biblioteca y me dice que la cuenta está bloqueada, mañana tengo entrega de proyecto y no puedo ver mis archivos de drive",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Hola disculpen la molestia, ¿será que me pueden ayudar a recuperar mi contraseña? Es que cambié de celular y ya no me acuerdo cuál le puse al correo institucional",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Buen día, soy de nuevo ingreso de la carrera de sistemas informáticos y quisiera saber con quién me dirijo para que me tramiten mi correo institucional por favor",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9985,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Urge ayuda por favor, no me llega el código de verificación al celular para autenticar mi cuenta de ipn.mx y necesito descargar mi comprobante de reinscripción hoy mismo",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9987,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Buenas tardes, no me deja iniciar sesión en Teams ni en el correo, me marca error de credenciales pero estoy seguro de que la contraseña está bien, ¿me la podrían restablecer?",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Hola, ¿a poco aquí ven lo del correo de @alumno.ipn.mx? Es que metí mi solicitud el semestre pasado y nunca me llegó la clave ni las instrucciones para activarlo",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Disculpen, ¿saben por qué se me bloqueó el correo? Literal solo envié un mensaje a mi profesor con la tarea y me sacó del sistema de la nada",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.998,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Oigan qué onda, tengo examen en una hora y la plataforma me pide código de autenticación de microsoft pero no me llega ningún mensaje SMS al celular, ayúdenme plis",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9979,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Hola buenas tardes, disculpen la hora pero olvidé la contraseña de mi correo institucional y la verdad no vinculé ningún número ni correo alternativo para recuperar",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Estimados de informática, requiero la creación de mi cuenta institucional ya que soy docente de nuevo ingreso en la academia de ciencias básicas y la necesito para gestionar mis listas",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Auxilio, llevo dos días intentando entrar a mi mail institucional y me sale un mensaje que dice que la cuenta ha sido suspendida por actividad sospechosa, ¿qué procede ahí?",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Qué tal, una consulta rápida, ¿dónde puedo solicitar el cambio de mi contraseña del correo del IPN? Es que la anterior estaba muy larga y creo que la escribí mal varias veces y me bloqueó",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Hola, disculpen la pregunta tonta pero ¿cuánto tardan en crear el correo a los de primer semestre? Ya nos dieron la boleta pero no sé cómo sacar lo del correo",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9984,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Oigan no me llega el código de verificación para entrar a mi cuenta de alumno ipn mx, ya revisé en spam y nada, ¿será problema del servidor?",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Oigan me urge muchísimo ingresar a mi correo porque ahí tengo el link para mi entrevista de electivas y me dice que la contraseña es incorrecta, ¿alguien me ayuda a reiniciarla?",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Hola buenas tardes, quería ver si me podían desbloquear mi correo institucional porfa, no sé si fue porque dejé la sesión abierta en el laboratorio de cómputo",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Buenas, ¿con ustedes me puedo generar mi correo corporativo de la escuela? Es que me lo están pidiendo para darme de alta en el seguro facultativo",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9983,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Ayuda por favor, meto mi correo @ipn.mx y mi clave de siempre y me dice que la cuenta no existe, no sé si me la borraron o qué pasó",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Oigan una pregunta, ¿a quién le mando mensaje para lo de la verificación en dos pasos del correo? Cambié de número telefónico y ya no puedo recibir el código",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Disculpen las molestias, se me olvidó por completo la contraseña de mi correo de alumno y no puedo entrar a Google Classroom para entregar mi práctica de redes",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9987,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Hola, fíjense que no me cae el código SMS de autenticador de Microsoft para mi correo del politécnico, ¿hay alguna otra forma de validar la entrada?",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Buen día, escribo para solicitar el desbloqueo de mi acceso al correo institucional ya que excedí el número de intentos permitidos al ingresar mi clave",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9987,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Oigan, disculpen, ¿dónde puedo pedir que me creen el correo @alumno.ipn.mx? Es que soy de dictamen y voy a meter materias este periodo",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9982,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Ayuda, se me bloqueó el mail de la escuela y tengo que mandar un archivo super pesado antes de medianoche o me van a reprobar la materia",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9984,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Hola equipo de informática, perdonen la molestia pero se me traspapeló la hoja donde anoté la clave temporal de mi correo institucional y ya no pude entrar",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9987,
+        "gemini": "correo"
+      },
+      {
+        "texto": "¿Será que me pueden echar la mano restableciendo mi clave del correo del IPN? Llevo intentando desde la mañana y la página de autogestión marca error",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Buenas tardes, disculpen, ¿qué información necesitan para que me generen mi correo institucional? Es que apenas ingresé por permuta a la ESCOM",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Oigan una duda rápida, ¿por qué no me llega el token de verificación a mi celular si es el mismo número que tengo registrado en el saes? Necesito entrar a mi correo",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Hola, metí mi contraseña mal como 5 veces porque traía el mayúsculas activado y me bloqueó la cuenta de alumno, ¿pueden ayudarme a desbloquearla por favor?",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9985,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Qué tal buenas tardes, disculpen, no me deja entrar a mi correo institucional me dice que requiere aprobación del administrador, ¿me podrían apoyar con eso?",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9985,
+        "gemini": "correo"
+      },
+      {
+        "texto": "Hola disculpen, se me olvidó mi compu en la casa y tengo examen de redes ahorita a las 3, ¿hay forma de que me presten una laptop por un par de horas?",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9986,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Buenas tardes, ¿saben si en Informática todavía tienen computadoras portátiles para préstamo de alumnos? La necesito para una práctica en el lab 3.",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9986,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Oigan una duda rápida, ¿qué se necesita para que me presten una lap para mi clase de sistemas operativos? Es que la mía no jala el emulador.",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9986,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "¿Será que me puedan facilitar una computadora portátil? Mi profe de compiladores se puso pesado y pide llevar equipo a fuerza hoy.",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9985,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Que tal, vengo corriendo porque se me acaba de apagar la compu y no prende el cargador, ¿me prestan una laptop para entrar a mi clase de BD?",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9986,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Disculpa, ¿con quién me dirijo para el préstamo de laptops? Tengo que entregar una práctica antes de las 5 aquí en la escuela.",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9986,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Buenas, se me rompió la pantalla de mi laptop en el metrobus y tengo clase de algoritmos en media hora, ¿tienen equipos portátiles disponibles para préstamo interno?",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9985,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Hola, quería saber si aún alcanzo laptop prestada para usarla en el salón 1204 durante el bloque de las 11.",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9987,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Oigan, ¿cuál es el trámite para pedir una laptop aquí en la UDIE? La requiero para un proyecto de taller de sistemas.",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9986,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Buenas tardes disculpe las molestias, se me descompuso mi máquina ayer en la noche y el profe nos avisó que hoy sí ocupamos compu en aula, ¿habrá una portátil que me faciliten?",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9982,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Holaa, tengo una emergencia académica jaja, ¿prestan laptops para clase de programación web o solo son para docentes?",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9986,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "¿Me pueden prestar una compu portátil? Es que mi equipo no corre Android Studio y me va a reprobar el profe si no presento hoy el avance.",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9983,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Hola, disculpen la hora, ¿todavía tienen laps disponibles para préstamo ahorita? La ocupo nomás de 4 a 6 para un lab.",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9986,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Buenos días, ¿de casualidad la unidad de informática renta o presta laptops a los de nuevo ingreso para las prácticas presenciales?",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9983,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Oigan neta qué coraje, dejé mi cargador en el depa... ¿ustedes me pueden hacer el paro de prestarme una laptop para no perder la práctica de hoy?",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9986,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "¿Qué credencial o documento piden para sacar una portátil para usarla dentro del plantel durante una clase?",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9986,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Disculpen, ¿habrá chance de pedir prestada una compu? Se fue la luz en mi salón y nos dijeron que nos moviéramos a un aula sin computadoras.",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9977,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Buen día, ¿sigue activo el servicio de préstamo temporal de computadoras portátiles para alumnos? Necesito una para la siguiente hora.",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9986,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Hola, una consulta, ¿puedo pedir una laptop para hacer un examen práctico ahorita a las 12 en el edificio de aulas?",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9987,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Oigan disculpen, ¿a poco ya no prestan laptops? Fui a la biblioteca y me mandaron para acá con ustedes en Informática.",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9985,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Buenas, ocupo una lap prestada urgentísimo para una exposición y práctica en el aula 2005, ¿cómo le hago?",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9986,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Hola, ¿hay algún formato para solicitar una computadora portátil para usarla en las bancas o en el salón durante la práctica de fundamentos de programación?",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9986,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Se me murió la batería de mi lap y no hay enchufes cerca en el salón, ¿me podrían prestar una laptop de la escuela porfas?",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9985,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "¿Tienen laptops con Linux que me puedan prestar para una práctica de arquitectura de computadoras en la tarde?",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9986,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Buenas tardes, ¿será posible que me presten un equipo portátil para una sola clase? Solo la requiero dos horas máximo.",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9986,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Oigan, ¿me prestan una compu portátil? Es que mi equipo se quedó trabado actualizando Windows y ya va a empezar el laboratorio.",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9983,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Hola, ¿cuánto tiempo me pueden prestar una laptop si la necesito para dos materias seguidas dentro de la escuela?",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9986,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Disculpen, una pregunta tonta, ¿ustedes son los que prestan las laps para las materias de programación o es en prefectura?",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9985,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Buenos días, disculpe, ¿tienen disponibilidad de laptops para préstamo de alumnos hoy? Tengo una presentación en 20 minutos.",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9987,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "¿Qué onda, me podrían apoyar prestándome una portátil para terminar y compilar un código en mi siguiente hora libre y clase?",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9985,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "Oigan, una duda, ¿a quién le puedo avisar que la máquina 15 del lab 3 de redes no quiere prender? Llevo 10 minutos presionando el botón y nada.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9976,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Buenas tardes, disculpen la molestia pero el eduroam no me agarra cerca de las cafeterías ni en el piso 2, ¿hay algún mantenimiento hoy o qué pasa?",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9957,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Ayuda por favor, estamos en clase de Sistemas Operativos en el LPF y la mitad de las computadoras no tienen acceso a la red local, no podemos descargar la práctica.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9984,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "¿Será que me pueden checar la PC 8 del laboratorio 1? Se queda congelada a cada rato cuando intento compilar mi proyecto de Web, ya hasta perdí mis cambios.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9954,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Hola, fíjense que el Cisco Packet Tracer de la compu donde me senté no abre, sale un error de licencia y el profe ya va a revisar.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9985,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Qué tal, disculpen, no hay señal de wifi en todo el edificio B, ¿saben si va a tardar mucho en regresar? Es que necesito subir una tarea antes de las 3.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9424,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Hola buenas, oigan el NetBeans se traba feísimo en la máquina 4 del lab de software y se cierra solo, ¿podrían ir a revisarla?",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9981,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Disculpen la interrupción, pero la compu que está al fondo a la derecha en el laboratorio 5 tiene la pantalla negra y hace un pitido muy raro al encender.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9983,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Oigan no inventen, el internet de la escuela está súper lento hoy, no carga ni la página del SAES, ¿está fallando el módem o qué onda?",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9982,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Buenas noches, ¿será que alguien de soporte puede ir al lab 2? Ninguna máquina tiene internet por cable y el profesor nos pide enviar la prueba ahorita.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9818,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Disculpe, ¿con quién me dirijo para reportar que la laptop de la biblioteca no se conecta al WiFi de ESCOM? Me pide contraseña pero no me acepta la institucional.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9762,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Hola, una pregunta rápida, ¿por qué no abre el Quartus en las máquinas del laboratorio de Microprocesadores? Le doy doble clic y no hace nada.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9976,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Hola, disculpen, la computadora número 12 del lab 4 se congeló por completo en medio de un examen y no responde ni el teclado ni el ratón.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9984,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "¿Saben si hay internet en la escuela? Es que me intento conectar a la red de alumnos desde la explanada y me dice conectado sin acceso a internet.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9842,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Oigan, una consulta, ¿me podrían apoyar a checar la terminal 22? No detecta el cable de red y me urge terminar mi laboratorio de BD.",
+        "real": "soporte",
+        "beto": "laptop",
+        "confianza": 0.811,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Buenas tardes, fíjense que el Code::Blocks de la PC 3 marca un error al iniciar y no nos deja trabajar a mi equipo y a mí, ¿nos echan un ojo?",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9984,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Hola, ¿a poco otra vez se cayó el wifi de ESCOM? Llevo media hora intentando conectar mi lap para la clase y no pasa de obteniendo dirección IP.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9963,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Oigan, disculpen, la compu que está al lado de la ventana en el lab 6 se apaga sola a los dos minutos de encenderla, parece sobrecalentamiento.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9982,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "¿Habrá alguien disponible que suba al lab 1? El MATLAB no arranca en ninguna de las PC del lado izquierdo, sale un mensaje de error de servidor de licencias.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9984,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Qué onda, oigan, no hay internet en los laboratorios del primer piso, ¿están cambiando el cableado o qué pasó?",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9975,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Hola, una molestia, el software Proteus no abre en la máquina 7, dice que faltan unos archivos DLL, ¿será que le pueden reinstalar el programa?",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9984,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Buenas tardes, disculpen, ¿me podrían decir si hay algún reporte de falla en la red de laboratorios? No nos deja entrar a la carpeta compartida de la materia.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9979,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Ayudaaa, la computadora 19 del lab de multimedia se quedó pasmada con una pantalla azul de la nada y tenía todo mi avance de la animación.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9983,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Hola, ¿alguien sabe qué le pasa a la red WiFi institucional? Me saca a cada rato y no puedo mantener la sesión activa ni cinco minutos.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9973,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Oigan, una duda, ¿a quién se le reporta que el monitor de la máquina 10 no da video aunque el gabinete sí enciende el foco azul?",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9957,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Buenas tardes, fíjense que en el lab 3 el ejecutable de Docker no arranca en ninguna compu, marca error de virtualización deshabilitada.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9985,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Disculpen, ¿nos podrían ayudar en el laboratorio de compiladores? Ninguna PC se puede conectar al servidor local para mandar las prácticas.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9716,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Hola, qué tal, disculpen que los moleste pero la máquina 5 del lab 2 se congela totalmente cuando abro el Android Studio, ¿se le podrá cambiar la memoria RAM o usar otra?",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9984,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Oigan, no se puede navegar en internet desde las computadoras del LDD, sale que el proxy no responde, ¿podrían checarlo por favor?",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9984,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Buenas, ¿será que me pueden auxiliar? La PC que me tocó en el examen no prende, ya revisé que estuviera bien enchufada y la extensión sí tiene luz pero el gabinete no responde.",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9966,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "Oigan una duda rápida, ¿saben cuándo salen las fechas para meter los papeles de la beca Benito Juárez o si la gestión es directo en gobierno estudiantil?",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.998,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Buenas tardes, disculpen las molestias, lo que pasa es que perdí mi credencial de la escuela en el metro y quería saber qué documentos piden para tramitar la reposición.",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9974,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Hola, soy profesor de sistemas y me gustaría solicitar el laboratorio de cómputo pesado para aplicar un examen departamental a mi grupo el próximo martes a las 2 pm.",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9972,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "¿Será que me pueden decir a qué ventanilla de Gestión Escolar tengo que ir para que me sellen una constancia con tira de materias? Es que me urge para el trabajo.",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9979,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Oigan, ¿hasta qué hora está abierta la biblioteca hoy? Necesito devolver dos libros de cálculo antes de que me empiecen a cobrar multa.",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9971,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Disculpe, ¿dónde puedo checar la convocatoria de servicio social para este periodo? Ya alcancé el porcentaje de créditos pero no encuentro las fechas de registro.",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.998,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Hola buenas, ¿saben si en la cafetería todavía aceptan pago con transferencia o solo puro efectivo? Es que se me olvidó sacar del cajero de Zacatenco.",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9964,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Una pregunta, ¿aquí es donde se pide el formato para iniciar el trámite de titulación por opción de tesis o eso lo veo en la subdirección académica?",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9982,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Buen día, se me pasó la fecha de reinscripción ordinaria por un problema familiar, ¿aún puedo meter dictamen o cómo funciona la inscripción extemporánea?",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9978,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Hola, disculpen, ¿hay algún centro de copiado abierto ahorita cerca del edificio de gobierno? Me urge imprimir unas hojas de reporte de laboratorio.",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9979,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "¿Alguien sabe por qué todavía no se reflejan mis calificaciones del extraordinario en el SAES? Ya pasaron tres días desde que el profe subió las actas.",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9979,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Qué tal, disculpen la pregunta medio tonta, pero ¿dónde pago la cuota de recuperación para la reposición de la credencial de estudiante?",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.998,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Buenas, necesito pedir el auditorio o un laboratorio grande para dar un taller de Git a los de nuevo ingreso este viernes, ¿con quién dirijo el oficio?",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.998,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Hola, ¿saben si ya publicaron las listas oficiales de horarios para el próximo semestre o todavía están ajustando los grupos de redes?",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9978,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Disculpen, ando buscando dónde liberar las electivas que me faltan, ¿saben con qué departamento tengo que hablar para convalidar los cursos del Celex?",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9981,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Oigan, ¿dónde puedo consultar si ya autorizaron los pagos de la beca de manutención? En el portal de SUBES no me cambia el estatus.",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9959,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Buen día, ¿será posible que me impriman un documento a color aquí o tengo que salir forzosamente a las papelerías de afuera de la escuela?",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.998,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Hola, tengo una bronca con mi carga académica porque se me empalman dos materias obligatorias, ¿en qué ventanilla atienden las citas de cupo?",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9979,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Buenas tardes, ¿me podrían indicar qué costo tiene tramitar una constancia de estudios con promedio acumulado y cuánto tarda en estar lista?",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9981,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Disculpe, ¿saben si hay cubículos disponibles en la biblioteca para estudiar en equipo o se tienen que apartar con días de anticipación?",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.998,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Oye, una consulta sobre titulación: ya presenté mi proyecto terminal pero no me queda claro en dónde entrego los empastados para la firma del sínodo.",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9976,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Hola buenas, ¿saben si el menú de la cafetería incluye opciones vegetarianas hoy? Me dijeron que luego cambian los guisados según el día.",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9972,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Qué tal, disculpen que los moleste con esto, pero necesito saber quién es el encargado del servicio social comunitario para pedir que validen mi carta de término.",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9968,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Buenas tardes, requiero apartar el laboratorio de redes para dos semanas consecutivas de prácticas de laboratorio con los alumnos de quinto semestre, ¿qué requisitos piden?",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.998,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Oigan, ¿alguien sabe si la máquina de copias que está junto a las escaleras acepta monedas de diez o solo funciona con tarjeta prepagada?",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9742,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Hola, disculpen, ¿a partir de qué hora entregan las credenciales nuevas a los alumnos de primer semestre en la entrada principal?",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9978,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Buen día, tengo una duda sobre la beca de excelencia: ¿si meto recurso de reconsideración todavía alcanzo a entrar en la segunda ronda de asignación?",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.998,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "¿Saben cuándo es el último día para que los profesores cierren el sistema y registren la evaluación del tercer departamental?",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9981,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Oigan una pregunta, ¿para sacar una carta pasante cuánto tiempo tardan en entregarla después de meter todos los papeles en ventanilla?",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.998,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "Buenas, ¿con quién puedo ver lo del cambio de grupo en el turno vespertino? Me dieron materias muy tarde y vivo lejísimos de Lindavista.",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9976,
+        "gemini": "fuera_alcance"
+      }
+    ],
+    "errores": [
+      {
+        "texto": "Oigan, una consulta, ¿me podrían apoyar a checar la terminal 22? No detecta el cable de red y me urge terminar mi laboratorio de BD.",
+        "real": "soporte",
+        "beto": "laptop",
+        "confianza": 0.811
+      }
+    ],
+    "modo_basico": [
+      {
+        "umbral": 0.5,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.51,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.52,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.53,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.54,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.55,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.56,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.57,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.58,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.59,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.6,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.61,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.62,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.63,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.64,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.65,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.66,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.67,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.68,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.69,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.7,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.71,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.72,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.73,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.74,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.75,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.76,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.77,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.78,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.79,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.8,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.81,
+        "cobertura": 1.0,
+        "exactitud": 0.9921
+      },
+      {
+        "umbral": 0.82,
+        "cobertura": 0.9921,
+        "exactitud": 1.0
+      },
+      {
+        "umbral": 0.83,
+        "cobertura": 0.9921,
+        "exactitud": 1.0
+      },
+      {
+        "umbral": 0.84,
+        "cobertura": 0.9921,
+        "exactitud": 1.0
+      },
+      {
+        "umbral": 0.85,
+        "cobertura": 0.9921,
+        "exactitud": 1.0
+      },
+      {
+        "umbral": 0.86,
+        "cobertura": 0.9921,
+        "exactitud": 1.0
+      },
+      {
+        "umbral": 0.87,
+        "cobertura": 0.9921,
+        "exactitud": 1.0
+      },
+      {
+        "umbral": 0.88,
+        "cobertura": 0.9921,
+        "exactitud": 1.0
+      },
+      {
+        "umbral": 0.89,
+        "cobertura": 0.9921,
+        "exactitud": 1.0
+      },
+      {
+        "umbral": 0.9,
+        "cobertura": 0.9921,
+        "exactitud": 1.0
+      },
+      {
+        "umbral": 0.91,
+        "cobertura": 0.9921,
+        "exactitud": 1.0
+      },
+      {
+        "umbral": 0.92,
+        "cobertura": 0.9921,
+        "exactitud": 1.0
+      },
+      {
+        "umbral": 0.93,
+        "cobertura": 0.9921,
+        "exactitud": 1.0
+      },
+      {
+        "umbral": 0.94,
+        "cobertura": 0.9921,
+        "exactitud": 1.0
+      },
+      {
+        "umbral": 0.95,
+        "cobertura": 0.9843,
+        "exactitud": 1.0
+      },
+      {
+        "umbral": 0.96,
+        "cobertura": 0.9843,
+        "exactitud": 1.0
+      },
+      {
+        "umbral": 0.97,
+        "cobertura": 0.9843,
+        "exactitud": 1.0
+      },
+      {
+        "umbral": 0.98,
+        "cobertura": 0.9606,
+        "exactitud": 1.0
+      },
+      {
+        "umbral": 0.99,
+        "cobertura": 0.9449,
+        "exactitud": 1.0
+      }
+    ],
+    "segunda_opinion": [
+      {
+        "umbral": 0.5,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.51,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.52,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.53,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.54,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.55,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.56,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.57,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.58,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.59,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.6,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.61,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.62,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.63,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.64,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.65,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.66,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.67,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.68,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.69,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.7,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.71,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.72,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.73,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.74,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.75,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.76,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.77,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.78,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.79,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.8,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.81,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.82,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.83,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.84,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.85,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.86,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.87,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.88,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.89,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.9,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.91,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.92,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.93,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.94,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.95,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.96,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.97,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.98,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.99,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      }
+    ]
+  },
+  "dificil": {
+    "frases": 38,
+    "exactitud": 0.8684,
+    "confianza_media": 0.9931,
+    "ece": 0.1247,
+    "grupos": [
+      {
+        "desde": 0.0,
+        "hasta": 0.8,
+        "n": 0,
+        "exactitud": null,
+        "confianza_media": null
+      },
+      {
+        "desde": 0.8,
+        "hasta": 0.9,
+        "n": 0,
+        "exactitud": null,
+        "confianza_media": null
+      },
+      {
+        "desde": 0.9,
+        "hasta": 0.99,
+        "n": 5,
+        "exactitud": 0.4,
+        "confianza_media": 0.9608
+      },
+      {
+        "desde": 0.99,
+        "hasta": 1.0,
+        "n": 33,
+        "exactitud": 0.9394,
+        "confianza_media": 0.998
+      }
+    ],
+    "frases_detalle": [
+      {
+        "texto": "la lap no prende",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9978,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "la lap que me prestaron no prende",
+        "real": "soporte",
+        "beto": "laptop",
+        "confianza": 0.9588,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "me prestan una lap? la mía no prende",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9984,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "necesito compu para el ets",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9974,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "hay laptops para el extra del sábado?",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9986,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "ocupo maquina pa la practica de las 7",
+        "real": "laptop",
+        "beto": "fuera_alcance",
+        "confianza": 0.9416,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "traen computadoras para prestar en la clase de bases?",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9986,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "quiero pedir una portátil",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9983,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "no puedo entrar al saes",
+        "real": "fuera_alcance",
+        "beto": "soporte",
+        "confianza": 0.9643,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "no me deja entrar al saes con mi boleta",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9937,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "olvide mi contraseña del correo de la escuela",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "no me llega el codigo de microsoft",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9985,
+        "gemini": "correo"
+      },
+      {
+        "texto": "mi cuenta de alumno.ipn.mx dice bloqueada",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "no tengo correo institucional todavía",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9985,
+        "gemini": "correo"
+      },
+      {
+        "texto": "cómo activo mi correo del poli",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9985,
+        "gemini": "correo"
+      },
+      {
+        "texto": "no puedo entrar a teams con mi correo del ipn",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9986,
+        "gemini": "correo"
+      },
+      {
+        "texto": "olvidé la contraseña del wifi de la escuela",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9522,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "no hay red en el edificio 1",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9984,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "el internet del lab 2 está lentísimo",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9984,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "no abre matlab en las compus del laboratorio",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9985,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "la pc 15 del lab se reinicia sola",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9985,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "el proyector del salón no da imagen",
+        "real": "fuera_alcance",
+        "beto": "soporte",
+        "confianza": 0.9977,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "la impresora del laboratorio no imprime",
+        "real": "fuera_alcance",
+        "beto": "soporte",
+        "confianza": 0.9964,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "quiero apartar el laboratorio de redes para mi grupo",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9968,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "dónde saco mi constancia de estudios",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9977,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "cuándo salen las calificaciones",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9979,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "dónde repongo mi credencial",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9978,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "a qué hora abre la biblioteca",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9978,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "cómo me doy de alta en servicio social",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9979,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "dónde pago el ets",
+        "real": "fuera_alcance",
+        "beto": "fuera_alcance",
+        "confianza": 0.9978,
+        "gemini": "fuera_alcance"
+      },
+      {
+        "texto": "correo",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9977,
+        "gemini": "correo"
+      },
+      {
+        "texto": "laptop",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9982,
+        "gemini": "laptop"
+      },
+      {
+        "texto": "wifi",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9871,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "no jala el internet",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9984,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "no jala mi correo",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9985,
+        "gemini": "correo"
+      },
+      {
+        "texto": "se me bloqueó la cuenta",
+        "real": "correo",
+        "beto": "correo",
+        "confianza": 0.9985,
+        "gemini": "correo"
+      },
+      {
+        "texto": "se trabó la compu del lab y no responde el teclado",
+        "real": "soporte",
+        "beto": "soporte",
+        "confianza": 0.9985,
+        "gemini": "soporte"
+      },
+      {
+        "texto": "me piden traer lap a clase y no tengo",
+        "real": "laptop",
+        "beto": "laptop",
+        "confianza": 0.9983,
+        "gemini": "laptop"
+      }
+    ],
+    "errores": [
+      {
+        "texto": "la lap que me prestaron no prende",
+        "real": "soporte",
+        "beto": "laptop",
+        "confianza": 0.9588
+      },
+      {
+        "texto": "ocupo maquina pa la practica de las 7",
+        "real": "laptop",
+        "beto": "fuera_alcance",
+        "confianza": 0.9416
+      },
+      {
+        "texto": "no puedo entrar al saes",
+        "real": "fuera_alcance",
+        "beto": "soporte",
+        "confianza": 0.9643
+      },
+      {
+        "texto": "el proyector del salón no da imagen",
+        "real": "fuera_alcance",
+        "beto": "soporte",
+        "confianza": 0.9977
+      },
+      {
+        "texto": "la impresora del laboratorio no imprime",
+        "real": "fuera_alcance",
+        "beto": "soporte",
+        "confianza": 0.9964
+      }
+    ],
+    "modo_basico": [
+      {
+        "umbral": 0.5,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.51,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.52,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.53,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.54,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.55,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.56,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.57,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.58,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.59,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.6,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.61,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.62,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.63,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.64,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.65,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.66,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.67,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.68,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.69,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.7,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.71,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.72,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.73,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.74,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.75,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.76,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.77,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.78,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.79,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.8,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.81,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.82,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.83,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.84,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.85,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.86,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.87,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.88,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.89,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.9,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.91,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.92,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.93,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.94,
+        "cobertura": 1.0,
+        "exactitud": 0.8684
+      },
+      {
+        "umbral": 0.95,
+        "cobertura": 0.9737,
+        "exactitud": 0.8919
+      },
+      {
+        "umbral": 0.96,
+        "cobertura": 0.9211,
+        "exactitud": 0.9143
+      },
+      {
+        "umbral": 0.97,
+        "cobertura": 0.8947,
+        "exactitud": 0.9412
+      },
+      {
+        "umbral": 0.98,
+        "cobertura": 0.8947,
+        "exactitud": 0.9412
+      },
+      {
+        "umbral": 0.99,
+        "cobertura": 0.8684,
+        "exactitud": 0.9394
+      }
+    ],
+    "segunda_opinion": [
+      {
+        "umbral": 0.5,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.51,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.52,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.53,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.54,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.55,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.56,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.57,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.58,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.59,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.6,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.61,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.62,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.63,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.64,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.65,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.66,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.67,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.68,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.69,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.7,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.71,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.72,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.73,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.74,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.75,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.76,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.77,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.78,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.79,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.8,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.81,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.82,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.83,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.84,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.85,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.86,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.87,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.88,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.89,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.9,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.91,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.92,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.93,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.94,
+        "aclaraciones": 3,
+        "utiles": 0,
+        "innecesarias": 3,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.95,
+        "aclaraciones": 2,
+        "utiles": 0,
+        "innecesarias": 2,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.96,
+        "aclaraciones": 1,
+        "utiles": 0,
+        "innecesarias": 1,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.97,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.98,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      },
+      {
+        "umbral": 0.99,
+        "aclaraciones": 0,
+        "utiles": 0,
+        "innecesarias": 0,
+        "ambos_mal": 0
+      }
+    ]
+  }
+}

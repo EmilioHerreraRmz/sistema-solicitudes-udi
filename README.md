@@ -1,0 +1,87 @@
+# Sistema inteligente de solicitudes de la UDI (ESCOM-IPN)
+
+Trabajo Terminal **27-1-0015** — Escuela Superior de Cómputo, IPN.
+
+Plataforma web en la que alumnos y docentes describen su problema **en lenguaje natural** a un asistente conversacional. El asistente identifica el servicio que necesitan, pide solo los datos que faltan, valida las evidencias y genera un **ticket estructurado** que el personal de la Unidad de Informática atiende desde un tablero.
+
+![Asistente conversacional](documento/figuras/capturas/cap_asistente_inicio.png)
+
+## Servicios cubiertos (prueba de concepto)
+
+| Servicio | Datos que extrae el asistente | Evidencia |
+| --- | --- | --- |
+| Cuentas de correo institucional | Boleta/empleado, tipo de trámite, correo alterno, teléfono | Credencial IPN o INE |
+| Préstamo de laptops | Asignatura, docente, fecha y horario | Credencial IPN vigente |
+| Soporte técnico / redes | Ubicación, equipo/IP, tipo de falla | Captura del error |
+
+## Arquitectura
+
+![Contenedores](documento/figuras/fig_5_02_contenedores.svg)
+
+- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS 4. Responsivo (móvil y escritorio).
+- **Backend:** FastAPI, SQLAlchemy 2, PostgreSQL 16, JWT, inicio de sesión con Google (SSO).
+- **IA:**
+  - **Gemini** interpreta los mensajes y responde con la base de conocimiento.
+  - **BETO** (BERT en español) ajustado como **clasificador de intención** y como **extractor de entidades (NER)**, exportado a **ONNX** y cuantizado a int8 para correr en CPU. Sirve de segunda opinión y de respaldo cuando Gemini no está disponible (modo básico).
+- **Infraestructura local:** Docker Compose (PostgreSQL y Mailpit para las notificaciones por correo).
+
+## Resultados del clasificador de intención
+
+Sobre un conjunto de prueba difícil (frases cortas, con jerga y ambiguas):
+
+| Modelo | Exactitud | Latencia CPU |
+| --- | --- | --- |
+| TF-IDF + regresión logística | 81.6 % | ~2 ms |
+| BETO (int8, ONNX) | 86.8 % | ~6 ms |
+| Gemini | 94.7 % | ~750 ms |
+
+Detalles, calibración y la comparación del extractor en [`ia/`](ia/README.md).
+
+## Funcionalidades
+
+- Asistente conversacional que llena la solicitud a partir de mensajes libres y confirma un resumen antes de crear el ticket.
+- Ciclo de vida del ticket en 5 estados con asignación por área.
+- Roles: solicitante, personal operativo y administrador.
+- Administración de la base de conocimiento (servicios, campos y reglas) sin tocar código.
+- Panel de métricas, notificaciones por correo y almacenamiento privado de evidencias.
+
+| Tablero del personal | Métricas |
+| --- | --- |
+| ![Tablero](documento/figuras/capturas/cap_tablero.png) | ![Métricas](documento/figuras/capturas/cap_metricas.png) |
+
+## Estructura
+
+| Carpeta | Contenido |
+| --- | --- |
+| [`backend/`](backend/README.md) | API FastAPI, reglas de negocio, integración con Gemini y modelos ONNX, pruebas con pytest |
+| [`frontend/`](frontend/README.md) | Aplicación React |
+| [`ia/`](ia/README.md) | Generación de datos, entrenamiento y evaluación de los modelos BETO |
+| `db/` | Esquema, catálogos y datos de prueba de PostgreSQL |
+| `documento/figuras/` | Diagramas de diseño y capturas |
+
+## Ejecutar en local
+
+Requisitos: Docker Desktop, Python 3.12 y Node.js.
+
+```powershell
+docker compose up -d                      # PostgreSQL + Mailpit
+cd backend
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+copy .env.example .env                    # agrega GEMINI_API_KEY y un JWT_SECRET
+.\.venv\Scripts\python.exe -m uvicorn app.main:app --reload
+```
+
+```powershell
+cd frontend
+npm install
+npm run dev                               # http://localhost:5173
+```
+
+En Windows también puedes usar `Abrir TTR.cmd`, que levanta todo de una vez.
+
+> **Modelos:** los archivos ONNX de BETO (~105 MB cada uno) no están en el repositorio por el límite de tamaño de GitHub. Se regeneran con los scripts de [`ia/`](ia/README.md). Sin ellos, el asistente funciona con Gemini.
+
+## Autor
+
+**Emilio Alejandro Herrera Ramírez** — [@EmilioHerreraRmz](https://github.com/EmilioHerreraRmz)

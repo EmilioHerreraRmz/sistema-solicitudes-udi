@@ -1,0 +1,36 @@
+# Entorno local del prototipo: PostgreSQL y un buzón de correo de prueba.
+# La API (FastAPI) y el frontend (React) se agregarán como servicios aquí.
+#
+# Al crear el volumen por primera vez, PostgreSQL ejecuta en orden
+# alfabético los scripts de ./db (esquema, semilla y datos de prueba).
+# Para recargarlos desde cero:  docker compose down -v && docker compose up -d
+
+services:
+  db:
+    image: postgres:16
+    container_name: ttr-db
+    environment:
+      POSTGRES_DB: udi_solicitudes
+      POSTGRES_USER: udi
+      POSTGRES_PASSWORD: udi_local_dev   # solo para desarrollo local
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./db:/docker-entrypoint-initdb.d:ro
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U udi -d udi_solicitudes"]
+      interval: 5s
+      retries: 10
+
+  # Atrapa todos los correos que envía el sistema (RF-13) sin mandarlos a internet.
+  # Bandeja: http://localhost:8025
+  correo:
+    image: axllent/mailpit:v1.20
+    container_name: ttr-correo
+    ports:
+      - "1025:1025"   # SMTP
+      - "8025:8025"   # interfaz web
+
+volumes:
+  pgdata:

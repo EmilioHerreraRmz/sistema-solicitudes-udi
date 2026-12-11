@@ -1,0 +1,862 @@
+{
+  "hoy": "2026-11-09",
+  "prueba": {
+    "mensajes": 180,
+    "entidades": 579,
+    "reglas": {
+      "entidades": {
+        "precision": 0.7036,
+        "exhaustividad": 0.5371,
+        "f1": 0.6092
+      },
+      "datos": {
+        "micro": {
+          "precision": 0.9905,
+          "exhaustividad": 0.7371,
+          "f1": 0.8452,
+          "soporte": 426
+        },
+        "mensajes_exactos": 0.5667,
+        "por_campo": {
+          "asignatura": {
+            "precision": 1.0,
+            "exhaustividad": 0.1786,
+            "f1": 0.303,
+            "soporte": 56
+          },
+          "docente": {
+            "precision": 1.0,
+            "exhaustividad": 0.16,
+            "f1": 0.2759,
+            "soporte": 50
+          },
+          "equipo": {
+            "precision": 0.9355,
+            "exhaustividad": 0.8529,
+            "f1": 0.8923,
+            "soporte": 34
+          },
+          "fecha": {
+            "precision": 1.0,
+            "exhaustividad": 1.0,
+            "f1": 1.0,
+            "soporte": 61
+          },
+          "hora_fin": {
+            "precision": 1.0,
+            "exhaustividad": 0.9722,
+            "f1": 0.9859,
+            "soporte": 36
+          },
+          "hora_inicio": {
+            "precision": 0.9833,
+            "exhaustividad": 1.0,
+            "f1": 0.9916,
+            "soporte": 59
+          },
+          "tipo_falla": {
+            "precision": 1.0,
+            "exhaustividad": 0.8298,
+            "f1": 0.907,
+            "soporte": 47
+          },
+          "tipo_tramite": {
+            "precision": 1.0,
+            "exhaustividad": 0.8163,
+            "f1": 0.8989,
+            "soporte": 49
+          },
+          "ubicacion": {
+            "precision": 1.0,
+            "exhaustividad": 0.9706,
+            "f1": 0.9851,
+            "soporte": 34
+          }
+        }
+      },
+      "ms_mediana": 0.106
+    },
+    "beto": {
+      "entidades": {
+        "precision": 0.9089,
+        "exhaustividad": 0.9136,
+        "f1": 0.9113
+      },
+      "datos": {
+        "micro": {
+          "precision": 0.9904,
+          "exhaustividad": 0.9671,
+          "f1": 0.9786,
+          "soporte": 426
+        },
+        "mensajes_exactos": 0.9167,
+        "por_campo": {
+          "asignatura": {
+            "precision": 1.0,
+            "exhaustividad": 0.9821,
+            "f1": 0.991,
+            "soporte": 56
+          },
+          "docente": {
+            "precision": 1.0,
+            "exhaustividad": 1.0,
+            "f1": 1.0,
+            "soporte": 50
+          },
+          "equipo": {
+            "precision": 0.9706,
+            "exhaustividad": 0.9706,
+            "f1": 0.9706,
+            "soporte": 34
+          },
+          "fecha": {
+            "precision": 1.0,
+            "exhaustividad": 1.0,
+            "f1": 1.0,
+            "soporte": 61
+          },
+          "hora_fin": {
+            "precision": 1.0,
+            "exhaustividad": 0.9722,
+            "f1": 0.9859,
+            "soporte": 36
+          },
+          "hora_inicio": {
+            "precision": 0.9672,
+            "exhaustividad": 1.0,
+            "f1": 0.9833,
+            "soporte": 59
+          },
+          "tipo_falla": {
+            "precision": 0.9737,
+            "exhaustividad": 0.7872,
+            "f1": 0.8706,
+            "soporte": 47
+          },
+          "tipo_tramite": {
+            "precision": 1.0,
+            "exhaustividad": 0.9796,
+            "f1": 0.9897,
+            "soporte": 49
+          },
+          "ubicacion": {
+            "precision": 1.0,
+            "exhaustividad": 1.0,
+            "f1": 1.0,
+            "soporte": 34
+          }
+        }
+      },
+      "ms_mediana": 26.49
+    },
+    "gemini": {
+      "datos": {
+        "micro": {
+          "precision": 0.9598,
+          "exhaustividad": 0.8404,
+          "f1": 0.8961,
+          "soporte": 426
+        },
+        "mensajes_exactos": 0.7389,
+        "por_campo": {
+          "asignatura": {
+            "precision": 0.9792,
+            "exhaustividad": 0.8393,
+            "f1": 0.9038,
+            "soporte": 56
+          },
+          "docente": {
+            "precision": 1.0,
+            "exhaustividad": 0.88,
+            "f1": 0.9362,
+            "soporte": 50
+          },
+          "equipo": {
+            "precision": 0.9412,
+            "exhaustividad": 0.9412,
+            "f1": 0.9412,
+            "soporte": 34
+          },
+          "fecha": {
+            "precision": 0.9167,
+            "exhaustividad": 0.7213,
+            "f1": 0.8073,
+            "soporte": 61
+          },
+          "hora_fin": {
+            "precision": 1.0,
+            "exhaustividad": 0.8056,
+            "f1": 0.8923,
+            "soporte": 36
+          },
+          "hora_inicio": {
+            "precision": 0.9787,
+            "exhaustividad": 0.7797,
+            "f1": 0.8679,
+            "soporte": 59
+          },
+          "tipo_falla": {
+            "precision": 0.9362,
+            "exhaustividad": 0.9362,
+            "f1": 0.9362,
+            "soporte": 47
+          },
+          "tipo_tramite": {
+            "precision": 1.0,
+            "exhaustividad": 0.7755,
+            "f1": 0.8736,
+            "soporte": 49
+          },
+          "ubicacion": {
+            "precision": 0.8947,
+            "exhaustividad": 1.0,
+            "f1": 0.9444,
+            "soporte": 34
+          }
+        }
+      },
+      "ms_mediana": 888.0,
+      "errores_servicio": 1
+    }
+  },
+  "dificil": {
+    "mensajes": 56,
+    "entidades": 84,
+    "reglas": {
+      "entidades": {
+        "precision": 0.7794,
+        "exhaustividad": 0.631,
+        "f1": 0.6974
+      },
+      "datos": {
+        "micro": {
+          "precision": 1.0,
+          "exhaustividad": 0.7976,
+          "f1": 0.8874,
+          "soporte": 84
+        },
+        "mensajes_exactos": 0.7679,
+        "por_campo": {
+          "asignatura": {
+            "precision": 0.0,
+            "exhaustividad": 0.0,
+            "f1": 0.0,
+            "soporte": 7
+          },
+          "docente": {
+            "precision": 1.0,
+            "exhaustividad": 0.75,
+            "f1": 0.8571,
+            "soporte": 4
+          },
+          "equipo": {
+            "precision": 1.0,
+            "exhaustividad": 0.8571,
+            "f1": 0.9231,
+            "soporte": 7
+          },
+          "fecha": {
+            "precision": 1.0,
+            "exhaustividad": 0.9167,
+            "f1": 0.9565,
+            "soporte": 12
+          },
+          "hora_fin": {
+            "precision": 1.0,
+            "exhaustividad": 0.8571,
+            "f1": 0.9231,
+            "soporte": 7
+          },
+          "hora_inicio": {
+            "precision": 1.0,
+            "exhaustividad": 0.9091,
+            "f1": 0.9524,
+            "soporte": 11
+          },
+          "tipo_falla": {
+            "precision": 1.0,
+            "exhaustividad": 0.8333,
+            "f1": 0.9091,
+            "soporte": 18
+          },
+          "tipo_tramite": {
+            "precision": 1.0,
+            "exhaustividad": 1.0,
+            "f1": 1.0,
+            "soporte": 9
+          },
+          "ubicacion": {
+            "precision": 1.0,
+            "exhaustividad": 0.7778,
+            "f1": 0.875,
+            "soporte": 9
+          }
+        }
+      },
+      "ms_mediana": 0.062
+    },
+    "beto": {
+      "entidades": {
+        "precision": 0.697,
+        "exhaustividad": 0.8214,
+        "f1": 0.7541
+      },
+      "datos": {
+        "micro": {
+          "precision": 0.9059,
+          "exhaustividad": 0.9167,
+          "f1": 0.9112,
+          "soporte": 84
+        },
+        "mensajes_exactos": 0.8036,
+        "por_campo": {
+          "asignatura": {
+            "precision": 1.0,
+            "exhaustividad": 0.8571,
+            "f1": 0.9231,
+            "soporte": 7
+          },
+          "docente": {
+            "precision": 1.0,
+            "exhaustividad": 1.0,
+            "f1": 1.0,
+            "soporte": 4
+          },
+          "equipo": {
+            "precision": 0.5455,
+            "exhaustividad": 0.8571,
+            "f1": 0.6667,
+            "soporte": 7
+          },
+          "fecha": {
+            "precision": 0.9167,
+            "exhaustividad": 0.9167,
+            "f1": 0.9167,
+            "soporte": 12
+          },
+          "hora_fin": {
+            "precision": 1.0,
+            "exhaustividad": 1.0,
+            "f1": 1.0,
+            "soporte": 7
+          },
+          "hora_inicio": {
+            "precision": 1.0,
+            "exhaustividad": 0.9091,
+            "f1": 0.9524,
+            "soporte": 11
+          },
+          "tipo_falla": {
+            "precision": 0.9412,
+            "exhaustividad": 0.8889,
+            "f1": 0.9143,
+            "soporte": 18
+          },
+          "tipo_tramite": {
+            "precision": 1.0,
+            "exhaustividad": 0.8889,
+            "f1": 0.9412,
+            "soporte": 9
+          },
+          "ubicacion": {
+            "precision": 0.9,
+            "exhaustividad": 1.0,
+            "f1": 0.9474,
+            "soporte": 9
+          }
+        }
+      },
+      "ms_mediana": 12.59
+    },
+    "gemini": {
+      "datos": {
+        "micro": {
+          "precision": 0.9412,
+          "exhaustividad": 0.9524,
+          "f1": 0.9467,
+          "soporte": 84
+        },
+        "mensajes_exactos": 0.9107,
+        "por_campo": {
+          "asignatura": {
+            "precision": 1.0,
+            "exhaustividad": 1.0,
+            "f1": 1.0,
+            "soporte": 7
+          },
+          "docente": {
+            "precision": 1.0,
+            "exhaustividad": 1.0,
+            "f1": 1.0,
+            "soporte": 4
+          },
+          "equipo": {
+            "precision": 0.7143,
+            "exhaustividad": 0.7143,
+            "f1": 0.7143,
+            "soporte": 7
+          },
+          "fecha": {
+            "precision": 0.9091,
+            "exhaustividad": 0.8333,
+            "f1": 0.8696,
+            "soporte": 12
+          },
+          "hora_fin": {
+            "precision": 1.0,
+            "exhaustividad": 1.0,
+            "f1": 1.0,
+            "soporte": 7
+          },
+          "hora_inicio": {
+            "precision": 1.0,
+            "exhaustividad": 1.0,
+            "f1": 1.0,
+            "soporte": 11
+          },
+          "tipo_falla": {
+            "precision": 1.0,
+            "exhaustividad": 1.0,
+            "f1": 1.0,
+            "soporte": 18
+          },
+          "tipo_tramite": {
+            "precision": 1.0,
+            "exhaustividad": 1.0,
+            "f1": 1.0,
+            "soporte": 9
+          },
+          "ubicacion": {
+            "precision": 0.8182,
+            "exhaustividad": 1.0,
+            "f1": 0.9,
+            "soporte": 9
+          }
+        }
+      },
+      "ms_mediana": 919.5,
+      "errores_servicio": 0
+    }
+  },
+  "errores_dificil": [
+    {
+      "texto": "No me conecta la red del laboratorio",
+      "real": {
+        "tipo_falla": "red"
+      },
+      "reglas": {
+        "tipo_falla": "red"
+      },
+      "beto": {
+        "tipo_falla": "red",
+        "ubicacion": "laboratorio"
+      },
+      "gemini": {
+        "tipo_falla": "red"
+      }
+    },
+    {
+      "texto": "La lap no prende",
+      "real": {
+        "tipo_falla": "equipo"
+      },
+      "reglas": {
+        "tipo_falla": "equipo"
+      },
+      "beto": {
+        "equipo": "lap",
+        "tipo_falla": "equipo"
+      },
+      "gemini": {
+        "tipo_falla": "equipo"
+      }
+    },
+    {
+      "texto": "ocupo maquina pa la practica de las 7",
+      "real": {
+        "hora_inicio": "07:00"
+      },
+      "reglas": {
+        "hora_inicio": "07:00"
+      },
+      "beto": {},
+      "gemini": {
+        "hora_inicio": "07:00"
+      }
+    },
+    {
+      "texto": "lap pal jueves 10 a 12 redes con chavez",
+      "real": {
+        "fecha": "2026-11-12",
+        "hora_inicio": "10:00",
+        "hora_fin": "12:00",
+        "asignatura": "redes",
+        "docente": "chavez"
+      },
+      "reglas": {
+        "fecha": "2026-11-12"
+      },
+      "beto": {
+        "fecha": "2026-11-12",
+        "hora_inicio": "10:00",
+        "hora_fin": "12:00",
+        "asignatura": "redes",
+        "docente": "chavez"
+      },
+      "gemini": {
+        "asignatura": "redes",
+        "docente": "chavez",
+        "fecha": "2026-11-12",
+        "hora_inicio": "10:00",
+        "hora_fin": "12:00"
+      }
+    },
+    {
+      "texto": "me prestan compu mañana? tengo PLN a las 4 con la dra Salinas",
+      "real": {
+        "fecha": "2026-11-10",
+        "asignatura": "PLN",
+        "hora_inicio": "16:00",
+        "docente": "Salinas"
+      },
+      "reglas": {
+        "fecha": "2026-11-10",
+        "hora_inicio": "16:00",
+        "docente": "Salinas"
+      },
+      "beto": {
+        "fecha": "2026-11-10",
+        "hora_inicio": "16:00",
+        "docente": "Salinas"
+      },
+      "gemini": {
+        "asignatura": "PLN",
+        "docente": "Dra. Salinas",
+        "fecha": "2026-11-10",
+        "hora_inicio": "16:00"
+      }
+    },
+    {
+      "texto": "para bases de datos, profe Ortega, el lunes",
+      "real": {
+        "asignatura": "bases de datos",
+        "docente": "Ortega",
+        "fecha": "2026-11-16"
+      },
+      "reglas": {
+        "docente": "Ortega",
+        "fecha": "2026-11-16"
+      },
+      "beto": {
+        "asignatura": "bases de datos",
+        "docente": "Ortega",
+        "fecha": "2026-11-16"
+      },
+      "gemini": {
+        "asignatura": "bases de datos",
+        "docente": "Ortega",
+        "fecha": "2026-11-09"
+      }
+    },
+    {
+      "texto": "Calculo aplicado",
+      "real": {
+        "asignatura": "Calculo aplicado"
+      },
+      "reglas": {},
+      "beto": {
+        "asignatura": "Calculo aplicado"
+      },
+      "gemini": {
+        "asignatura": "Calculo aplicado"
+      }
+    },
+    {
+      "texto": "pasado mañana a las once",
+      "real": {
+        "fecha": "2026-11-11",
+        "hora_inicio": "11:00"
+      },
+      "reglas": {
+        "fecha": "2026-11-11",
+        "hora_inicio": "11:00"
+      },
+      "beto": {
+        "fecha": "2026-11-10",
+        "hora_inicio": "11:00"
+      },
+      "gemini": {
+        "fecha": "2026-11-11",
+        "hora_inicio": "11:00"
+      }
+    },
+    {
+      "texto": "Buen día, solicito un equipo portátil para la sesión de Aprendizaje de Máquina del 3/12, de 9 a 11 h.",
+      "real": {
+        "asignatura": "Aprendizaje de Máquina",
+        "fecha": "2026-12-03",
+        "hora_inicio": "09:00",
+        "hora_fin": "11:00"
+      },
+      "reglas": {
+        "fecha": "2026-12-03",
+        "hora_inicio": "09:00",
+        "hora_fin": "11:00"
+      },
+      "beto": {
+        "asignatura": "Aprendizaje de Máquina",
+        "fecha": "2026-12-03",
+        "hora_inicio": "09:00",
+        "hora_fin": "11:00"
+      },
+      "gemini": {
+        "asignatura": "Aprendizaje de Máquina",
+        "fecha": "2026-12-03",
+        "hora_inicio": "09:00",
+        "hora_fin": "11:00"
+      }
+    },
+    {
+      "texto": "una compu pa sistemas distribuidos hoy de 1 a 3",
+      "real": {
+        "asignatura": "sistemas distribuidos",
+        "fecha": "2026-11-09",
+        "hora_inicio": "13:00",
+        "hora_fin": "15:00"
+      },
+      "reglas": {
+        "fecha": "2026-11-09",
+        "hora_inicio": "13:00",
+        "hora_fin": "15:00"
+      },
+      "beto": {
+        "asignatura": "sistemas distribuidos",
+        "fecha": "2026-11-09",
+        "hora_inicio": "13:00",
+        "hora_fin": "15:00"
+      },
+      "gemini": {
+        "asignatura": "sistemas distribuidos",
+        "fecha": "2026-11-09",
+        "hora_inicio": "13:00",
+        "hora_fin": "15:00"
+      }
+    },
+    {
+      "texto": "mi clase es con el profe y es mañana",
+      "real": {
+        "fecha": "2026-11-10"
+      },
+      "reglas": {},
+      "beto": {
+        "fecha": "2026-11-10"
+      },
+      "gemini": {
+        "fecha": "2026-11-10"
+      }
+    },
+    {
+      "texto": "la de compiladores",
+      "real": {
+        "asignatura": "compiladores"
+      },
+      "reglas": {},
+      "beto": {
+        "asignatura": "compiladores"
+      },
+      "gemini": {
+        "asignatura": "compiladores"
+      }
+    },
+    {
+      "texto": "se congela la compu 7 del laboratorio de redes",
+      "real": {
+        "tipo_falla": "equipo",
+        "equipo": "compu 7",
+        "ubicacion": "laboratorio de redes"
+      },
+      "reglas": {
+        "tipo_falla": "equipo",
+        "equipo": "compu 7"
+      },
+      "beto": {
+        "tipo_falla": "equipo",
+        "equipo": "compu 7",
+        "ubicacion": "laboratorio de redes"
+      },
+      "gemini": {
+        "tipo_falla": "equipo",
+        "ubicacion": "laboratorio de redes",
+        "equipo": "compu 7"
+      }
+    },
+    {
+      "texto": "la ip es 10.100.4.25",
+      "real": {
+        "equipo": "10.100.4.25"
+      },
+      "reglas": {
+        "equipo": "10.100.4.25"
+      },
+      "beto": {
+        "equipo": "ip"
+      },
+      "gemini": {
+        "equipo": "10.100.4.25"
+      }
+    },
+    {
+      "texto": "no jala el matlab en la 14",
+      "real": {
+        "tipo_falla": "equipo",
+        "equipo": "14"
+      },
+      "reglas": {
+        "tipo_falla": "equipo"
+      },
+      "beto": {
+        "tipo_falla": "red",
+        "equipo": "14"
+      },
+      "gemini": {
+        "tipo_falla": "equipo",
+        "ubicacion": "14",
+        "equipo": "matlab"
+      }
+    },
+    {
+      "texto": "es la computadora",
+      "real": {
+        "tipo_falla": "equipo"
+      },
+      "reglas": {},
+      "beto": {
+        "equipo": "computadora"
+      },
+      "gemini": {
+        "tipo_falla": "equipo"
+      }
+    },
+    {
+      "texto": "La lap que me prestaron no prende",
+      "real": {
+        "tipo_falla": "equipo"
+      },
+      "reglas": {
+        "tipo_falla": "equipo"
+      },
+      "beto": {
+        "equipo": "lap",
+        "tipo_falla": "equipo"
+      },
+      "gemini": {
+        "tipo_falla": "equipo"
+      }
+    },
+    {
+      "texto": "salon 1105, el proyector no da imagen",
+      "real": {
+        "ubicacion": "salon 1105",
+        "tipo_falla": "equipo"
+      },
+      "reglas": {
+        "ubicacion": "salon 1105"
+      },
+      "beto": {
+        "ubicacion": "salon 1105",
+        "equipo": "proyector",
+        "tipo_falla": "equipo"
+      },
+      "gemini": {
+        "tipo_falla": "equipo",
+        "ubicacion": "salon 1105",
+        "equipo": "proyector"
+      }
+    },
+    {
+      "texto": "pantalla azul en la de inventario 45871",
+      "real": {
+        "tipo_falla": "equipo",
+        "equipo": "inventario 45871"
+      },
+      "reglas": {
+        "tipo_falla": "equipo",
+        "equipo": "inventario 45871"
+      },
+      "beto": {
+        "tipo_falla": "equipo",
+        "equipo": "inventario 45871"
+      },
+      "gemini": {
+        "tipo_falla": "equipo",
+        "ubicacion": "inventario 45871"
+      }
+    },
+    {
+      "texto": "edificio 3 tercer piso sin red desde la mañana",
+      "real": {
+        "ubicacion": "edificio 3 tercer piso",
+        "tipo_falla": "red"
+      },
+      "reglas": {
+        "ubicacion": "edificio 3",
+        "tipo_falla": "red"
+      },
+      "beto": {
+        "ubicacion": "edificio 3 tercer piso",
+        "tipo_falla": "red"
+      },
+      "gemini": {
+        "tipo_falla": "red",
+        "ubicacion": "edificio 3 tercer piso"
+      }
+    },
+    {
+      "texto": "La PC-08 del laboratorio de sistemas no reconoce el teclado",
+      "real": {
+        "equipo": "PC-08",
+        "ubicacion": "laboratorio de sistemas",
+        "tipo_falla": "equipo"
+      },
+      "reglas": {
+        "equipo": "PC-08"
+      },
+      "beto": {
+        "equipo": "PC-08",
+        "ubicacion": "laboratorio de sistemas",
+        "tipo_falla": "equipo"
+      },
+      "gemini": {
+        "tipo_falla": "equipo",
+        "ubicacion": "laboratorio de sistemas",
+        "equipo": "PC-08"
+      }
+    },
+    {
+      "texto": "la nueva",
+      "real": {
+        "tipo_tramite": "cuenta_nueva"
+      },
+      "reglas": {
+        "tipo_tramite": "cuenta_nueva"
+      },
+      "beto": {},
+      "gemini": {
+        "tipo_tramite": "cuenta_nueva"
+      }
+    },
+    {
+      "texto": "necesito una constancia para el viernes",
+      "real": {
+        "fecha": "2026-11-13"
+      },
+      "reglas": {
+        "fecha": "2026-11-13"
+      },
+      "beto": {
+        "fecha": "2026-11-13"
+      },
+      "gemini": {}
+    }
+  ]
+}

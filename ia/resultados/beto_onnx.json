@@ -1,0 +1,116 @@
+{
+  "prueba": {
+    "exactitud": 0.9921,
+    "f1_macro": 0.9923,
+    "por_clase": {
+      "correo": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 32.0
+      },
+      "laptop": {
+        "precision": 0.96875,
+        "recall": 1.0,
+        "f1-score": 0.9841269841269841,
+        "support": 31.0
+      },
+      "soporte": {
+        "precision": 1.0,
+        "recall": 0.9705882352941176,
+        "f1-score": 0.9850746268656716,
+        "support": 34.0
+      },
+      "fuera_alcance": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 30.0
+      },
+      "accuracy": 0.9921259842519685,
+      "macro avg": {
+        "precision": 0.9921875,
+        "recall": 0.9926470588235294,
+        "f1-score": 0.9923004027481639,
+        "support": 127.0
+      },
+      "weighted avg": {
+        "precision": 0.9923720472440944,
+        "recall": 0.9921259842519685,
+        "f1-score": 0.9921297151288925,
+        "support": 127.0
+      }
+    },
+    "matriz_confusion": [
+      [
+        32,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        31,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        33,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        30
+      ]
+    ]
+  },
+  "entrevista": {
+    "exactitud": 1.0,
+    "frases": [
+      {
+        "texto": "No puedo entrar a mi correo",
+        "real": "correo",
+        "predicha": "correo"
+      },
+      {
+        "texto": "Se me olvidó mi contraseña",
+        "real": "correo",
+        "predicha": "correo"
+      },
+      {
+        "texto": "Necesito una compu para mi clase de las 3",
+        "real": "laptop",
+        "predicha": "laptop"
+      },
+      {
+        "texto": "No me conecta la red del laboratorio",
+        "real": "soporte",
+        "predicha": "soporte"
+      },
+      {
+        "texto": "El WiFi no agarra",
+        "real": "soporte",
+        "predicha": "soporte"
+      },
+      {
+        "texto": "La lap no prende",
+        "real": "soporte",
+        "predicha": "soporte"
+      },
+      {
+        "texto": "No abre el software de la materia",
+        "real": "soporte",
+        "predicha": "soporte"
+      }
+    ]
+  },
+  "modelo": "BETO exportado a ONNX (CPU)",
+  "ms_por_mensaje": 25.23,
+  "ms_p95": 34.18,
+  "diferencias_con_pytorch": 0,
+  "tamano_mb": 439.7
+}

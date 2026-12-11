@@ -1,0 +1,86 @@
+{
+  "entidades": {
+    "FECHA": {
+      "campo": "fecha",
+      "tipo": "fecha"
+    },
+    "HORA_INICIO": {
+      "campo": "hora_inicio",
+      "tipo": "hora"
+    },
+    "HORA_FIN": {
+      "campo": "hora_fin",
+      "tipo": "hora"
+    },
+    "ASIGNATURA": {
+      "campo": "asignatura",
+      "tipo": "texto"
+    },
+    "DOCENTE": {
+      "campo": "docente",
+      "tipo": "texto"
+    },
+    "UBICACION": {
+      "campo": "ubicacion",
+      "tipo": "texto"
+    },
+    "EQUIPO": {
+      "campo": "equipo",
+      "tipo": "texto"
+    },
+    "TRAMITE_BLOQUEO": {
+      "campo": "tipo_tramite",
+      "tipo": "opcion",
+      "valor": "bloqueo"
+    },
+    "TRAMITE_CONTRASENA": {
+      "campo": "tipo_tramite",
+      "tipo": "opcion",
+      "valor": "contrasena"
+    },
+    "TRAMITE_NUEVA": {
+      "campo": "tipo_tramite",
+      "tipo": "opcion",
+      "valor": "cuenta_nueva"
+    },
+    "FALLA_RED": {
+      "campo": "tipo_falla",
+      "tipo": "opcion",
+      "valor": "red"
+    },
+    "FALLA_EQUIPO": {
+      "campo": "tipo_falla",
+      "tipo": "opcion",
+      "valor": "equipo"
+    }
+  },
+  "etiquetas_bio": [
+    "O",
+    "B-FECHA",
+    "I-FECHA",
+    "B-HORA_INICIO",
+    "I-HORA_INICIO",
+    "B-HORA_FIN",
+    "I-HORA_FIN",
+    "B-ASIGNATURA",
+    "I-ASIGNATURA",
+    "B-DOCENTE",
+    "I-DOCENTE",
+    "B-UBICACION",
+    "I-UBICACION",
+    "B-EQUIPO",
+    "I-EQUIPO",
+    "B-TRAMITE_BLOQUEO",
+    "I-TRAMITE_BLOQUEO",
+    "B-TRAMITE_CONTRASENA",
+    "I-TRAMITE_CONTRASENA",
+    "B-TRAMITE_NUEVA",
+    "I-TRAMITE_NUEVA",
+    "B-FALLA_RED",
+    "I-FALLA_RED",
+    "B-FALLA_EQUIPO",
+    "I-FALLA_EQUIPO"
+  ],
+  "longitud": 96,
+  "base": "dccuchile/bert-base-spanish-wwm-cased"
+}

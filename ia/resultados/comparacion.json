@@ -1,0 +1,441 @@
+{
+  "TF-IDF + regresión logística": {
+    "prueba": {
+      "exactitud": 0.9921,
+      "f1_macro": 0.9924,
+      "por_clase": {
+        "correo": {
+          "precision": 0.9696969696969697,
+          "recall": 1.0,
+          "f1-score": 0.9846153846153847,
+          "support": 32.0
+        },
+        "laptop": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 31.0
+        },
+        "soporte": {
+          "precision": 1.0,
+          "recall": 0.9705882352941176,
+          "f1-score": 0.9850746268656716,
+          "support": 34.0
+        },
+        "fuera_alcance": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 30.0
+        },
+        "accuracy": 0.9921259842519685,
+        "macro avg": {
+          "precision": 0.9924242424242424,
+          "recall": 0.9926470588235294,
+          "f1-score": 0.992422502870264,
+          "support": 127.0
+        },
+        "weighted avg": {
+          "precision": 0.9923645907897877,
+          "recall": 0.9921259842519685,
+          "f1-score": 0.992127792292324,
+          "support": 127.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          31,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          33,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          30
+        ]
+      ],
+      "ms_mediana": 1.62,
+      "errores": [
+        {
+          "texto": "Disculpe, ¿con quién me dirijo para reportar que la laptop de la biblioteca no se conecta al WiFi de ESCOM? Me pide contraseña pero no me acepta la institucional.",
+          "real": "soporte",
+          "predicha": "correo"
+        }
+      ]
+    },
+    "dificil": {
+      "exactitud": 0.8158,
+      "f1_macro": 0.818,
+      "por_clase": {
+        "correo": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1-score": 0.8571428571428571,
+          "support": 9.0
+        },
+        "laptop": {
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1-score": 0.875,
+          "support": 8.0
+        },
+        "soporte": {
+          "precision": 0.7272727272727273,
+          "recall": 0.8,
+          "f1-score": 0.7619047619047619,
+          "support": 10.0
+        },
+        "fuera_alcance": {
+          "precision": 1.0,
+          "recall": 0.6363636363636364,
+          "f1-score": 0.7777777777777778,
+          "support": 11.0
+        },
+        "accuracy": 0.8157894736842105,
+        "macro avg": {
+          "precision": 0.8380681818181819,
+          "recall": 0.827840909090909,
+          "f1-score": 0.8179563492063492,
+          "support": 38.0
+        },
+        "weighted avg": {
+          "precision": 0.8427033492822966,
+          "recall": 0.8157894736842105,
+          "f1-score": 0.8128654970760233,
+          "support": 38.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          8,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          7
+        ]
+      ],
+      "ms_mediana": 2.25,
+      "errores": [
+        {
+          "texto": "la lap que me prestaron no prende",
+          "real": "soporte",
+          "predicha": "laptop"
+        },
+        {
+          "texto": "ocupo maquina pa la practica de las 7",
+          "real": "laptop",
+          "predicha": "soporte"
+        },
+        {
+          "texto": "no puedo entrar al saes",
+          "real": "fuera_alcance",
+          "predicha": "correo"
+        },
+        {
+          "texto": "no me deja entrar al saes con mi boleta",
+          "real": "fuera_alcance",
+          "predicha": "correo"
+        },
+        {
+          "texto": "olvidé la contraseña del wifi de la escuela",
+          "real": "soporte",
+          "predicha": "correo"
+        },
+        {
+          "texto": "el proyector del salón no da imagen",
+          "real": "fuera_alcance",
+          "predicha": "soporte"
+        },
+        {
+          "texto": "la impresora del laboratorio no imprime",
+          "real": "fuera_alcance",
+          "predicha": "soporte"
+        }
+      ]
+    }
+  },
+  "BETO (ONNX, CPU)": {
+    "prueba": {
+      "exactitud": 0.9921,
+      "f1_macro": 0.9923,
+      "por_clase": {
+        "correo": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 32.0
+        },
+        "laptop": {
+          "precision": 0.96875,
+          "recall": 1.0,
+          "f1-score": 0.9841269841269841,
+          "support": 31.0
+        },
+        "soporte": {
+          "precision": 1.0,
+          "recall": 0.9705882352941176,
+          "f1-score": 0.9850746268656716,
+          "support": 34.0
+        },
+        "fuera_alcance": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 30.0
+        },
+        "accuracy": 0.9921259842519685,
+        "macro avg": {
+          "precision": 0.9921875,
+          "recall": 0.9926470588235294,
+          "f1-score": 0.9923004027481639,
+          "support": 127.0
+        },
+        "weighted avg": {
+          "precision": 0.9923720472440944,
+          "recall": 0.9921259842519685,
+          "f1-score": 0.9921297151288925,
+          "support": 127.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          31,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          33,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          30
+        ]
+      ],
+      "ms_mediana": 158.78,
+      "errores": [
+        {
+          "texto": "Oigan, una consulta, ¿me podrían apoyar a checar la terminal 22? No detecta el cable de red y me urge terminar mi laboratorio de BD.",
+          "real": "soporte",
+          "predicha": "laptop"
+        }
+      ]
+    },
+    "dificil": {
+      "exactitud": 0.8684,
+      "f1_macro": 0.8733,
+      "por_clase": {
+        "correo": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 9.0
+        },
+        "laptop": {
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1-score": 0.875,
+          "support": 8.0
+        },
+        "soporte": {
+          "precision": 0.75,
+          "recall": 0.9,
+          "f1-score": 0.8181818181818182,
+          "support": 10.0
+        },
+        "fuera_alcance": {
+          "precision": 0.8888888888888888,
+          "recall": 0.7272727272727273,
+          "f1-score": 0.8,
+          "support": 11.0
+        },
+        "accuracy": 0.868421052631579,
+        "macro avg": {
+          "precision": 0.8784722222222222,
+          "recall": 0.8755681818181817,
+          "f1-score": 0.8732954545454545,
+          "support": 38.0
+        },
+        "weighted avg": {
+          "precision": 0.8757309941520468,
+          "recall": 0.868421052631579,
+          "f1-score": 0.8679425837320575,
+          "support": 38.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          9,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          8
+        ]
+      ],
+      "ms_mediana": 82.21,
+      "errores": [
+        {
+          "texto": "la lap que me prestaron no prende",
+          "real": "soporte",
+          "predicha": "laptop"
+        },
+        {
+          "texto": "ocupo maquina pa la practica de las 7",
+          "real": "laptop",
+          "predicha": "fuera_alcance"
+        },
+        {
+          "texto": "no puedo entrar al saes",
+          "real": "fuera_alcance",
+          "predicha": "soporte"
+        },
+        {
+          "texto": "el proyector del salón no da imagen",
+          "real": "fuera_alcance",
+          "predicha": "soporte"
+        },
+        {
+          "texto": "la impresora del laboratorio no imprime",
+          "real": "fuera_alcance",
+          "predicha": "soporte"
+        }
+      ]
+    }
+  },
+  "Gemini (intérprete del asistente)": {
+    "prueba": {
+      "exactitud": 1.0,
+      "f1_macro": 1.0,
+      "matriz_confusion": [
+        [
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          31,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          34,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          30
+        ]
+      ],
+      "ms_mediana": 709.0,
+      "errores": []
+    },
+    "dificil": {
+      "exactitud": 0.9474,
+      "f1_macro": 0.9523,
+      "matriz_confusion": [
+        [
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          9
+        ]
+      ],
+      "ms_mediana": 747.0,
+      "errores": [
+        {
+          "texto": "el proyector del salón no da imagen",
+          "real": "fuera_alcance",
+          "predicha": "soporte"
+        },
+        {
+          "texto": "la impresora del laboratorio no imprime",
+          "real": "fuera_alcance",
+          "predicha": "soporte"
+        }
+      ]
+    }
+  }
+}

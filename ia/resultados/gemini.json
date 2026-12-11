@@ -1,0 +1,77 @@
+{
+  "prueba": {
+    "exactitud": 1.0,
+    "f1_macro": 1.0,
+    "matriz_confusion": [
+      [
+        32,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        31,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        34,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        30
+      ]
+    ],
+    "ms_mediana": 709.0,
+    "errores": []
+  },
+  "dificil": {
+    "exactitud": 0.9474,
+    "f1_macro": 0.9523,
+    "matriz_confusion": [
+      [
+        9,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        9
+      ]
+    ],
+    "ms_mediana": 747.0,
+    "errores": [
+      {
+        "texto": "el proyector del salón no da imagen",
+        "real": "fuera_alcance",
+        "predicha": "soporte"
+      },
+      {
+        "texto": "la impresora del laboratorio no imprime",
+        "real": "fuera_alcance",
+        "predicha": "soporte"
+      }
+    ]
+  }
+}

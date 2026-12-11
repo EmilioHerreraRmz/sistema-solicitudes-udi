@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 590" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1a1a1a">
+  <defs>
+    <marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1B365D"/>
+    </marker>
+  </defs>
+  <style>
+    .caja{fill:#ffffff;stroke:#1B365D;stroke-width:1.5}
+    .actor{fill:#1B365D;stroke:#1B365D}
+    .actor-t{fill:#ffffff;font-weight:bold;text-anchor:middle}
+    .t{text-anchor:middle}
+    .b{font-weight:bold}
+    .s{font-size:13px;fill:#3a4a5c}
+    .l{stroke:#1B365D;stroke-width:1.6;fill:none;marker-end:url(#f)}
+    .ld{stroke:#00A3E0;stroke-width:1.6;fill:none;stroke-dasharray:5 4;marker-end:url(#f)}
+  </style>
+
+  <!-- Solicitante -->
+  <rect class="actor" x="20" y="230" width="130" height="60" rx="8"/>
+  <text class="actor-t" x="85" y="265">Solicitante</text>
+
+  <path class="l" d="M150,248 H246"/>
+  <text class="t s" x="198" y="212">Mensaje</text>
+  <text class="t s" x="198" y="226">en lenguaje</text>
+  <text class="t s" x="198" y="240">natural</text>
+  <path class="l" d="M250,274 H154"/>
+  <text class="t s" x="198" y="292">Preguntas y</text>
+  <text class="t s" x="198" y="306">respuestas</text>
+
+  <!-- Asistente -->
+  <rect x="250" y="60" width="330" height="420" rx="10" fill="#EEF3F8" stroke="#1B365D" stroke-width="1.5"/>
+  <text class="t b" x="415" y="86" font-size="16">Asistente conversacional</text>
+
+  <rect class="caja" x="270" y="102" width="290" height="74" rx="6"/>
+  <text class="t b" x="415" y="122">1. Interpretación del mensaje</text>
+  <text class="t s" x="415" y="142">Gemini: servicio, datos y respuesta</text>
+  <text class="t s" x="415" y="160">BETO: segunda opinión y respaldo</text>
+
+  <rect class="caja" x="270" y="196" width="290" height="60" rx="6"/>
+  <text class="t b" x="415" y="220">2. Validación con reglas</text>
+  <text class="t s" x="415" y="240">datos obligatorios, formatos y área</text>
+
+  <rect class="caja" x="270" y="276" width="290" height="60" rx="6"/>
+  <text class="t b" x="415" y="300">3. Datos faltantes y evidencias</text>
+  <text class="t s" x="415" y="320">pregunta solo lo que falta</text>
+
+  <rect class="caja" x="270" y="356" width="290" height="60" rx="6"/>
+  <text class="t b" x="415" y="380">4. Resumen y confirmación</text>
+  <text class="t s" x="415" y="400">el usuario revisa y confirma</text>
+
+  <path class="l" d="M415,176 V192"/>
+  <path class="l" d="M415,256 V272"/>
+  <path class="l" d="M415,336 V352"/>
+  <path class="ld" d="M560,306 H570 V139 H564"/>
+  <text class="s" x="582" y="222" transform="rotate(90 582 222)" text-anchor="middle">hasta completar</text>
+
+  <!-- Base de conocimiento -->
+  <path d="M290,515 a125,10 0 0 1 250,0 v45 a125,10 0 0 1 -250,0 z" fill="#ffffff" stroke="#1B365D" stroke-width="1.5"/>
+  <path d="M290,515 a125,10 0 0 0 250,0" fill="none" stroke="#1B365D" stroke-width="1.5"/>
+  <text class="t b" x="415" y="544">Base de conocimiento</text>
+  <text class="t s" x="415" y="561">servicios, campos, documentos, artículos</text>
+  <path class="l" d="M415,505 V484"/>
+
+  <!-- Administrador -->
+  <rect class="actor" x="20" y="510" width="130" height="55" rx="8"/>
+  <text class="actor-t" x="85" y="542">Administrador</text>
+  <path class="l" d="M150,537 H286"/>
+  <text class="t s" x="218" y="528">configura</text>
+
+  <!-- Ticket -->
+  <rect class="caja" x="630" y="355" width="140" height="62" rx="6"/>
+  <text class="t b" x="700" y="380">Ticket con folio</text>
+  <text class="t s" x="700" y="399">estado: Recibida</text>
+  <path class="l" d="M560,386 H626"/>
+
+  <!-- Áreas -->
+  <rect class="caja" x="630" y="190" width="140" height="120" rx="6"/>
+  <text class="t b" x="700" y="212">Área responsable</text>
+  <text class="t s" x="700" y="236">Correo institucional</text>
+  <text class="t s" x="700" y="254">Préstamos</text>
+  <text class="t s" x="700" y="272">Mantenimiento</text>
+  <text class="t s" x="700" y="290">Redes</text>
+  <path class="l" d="M700,355 V314"/>
+  <text class="s" x="708" y="338">enrutamiento</text>
+
+  <!-- Personal -->
+  <rect class="actor" x="810" y="190" width="130" height="120" rx="8"/>
+  <text class="actor-t" x="875" y="232">Personal UDI</text>
+  <text class="t" x="875" y="256" font-size="13" fill="#ffffff">toma, avanza,</text>
+  <text class="t" x="875" y="272" font-size="13" fill="#ffffff">comenta y</text>
+  <text class="t" x="875" y="288" font-size="13" fill="#ffffff">reasigna</text>
+  <path class="l" d="M770,250 H806"/>
+
+  <!-- Seguimiento -->
+  <path class="ld" d="M875,190 V30 H85 V226"/>
+  <text class="t s" x="480" y="22">Correo en cada cambio de estado y seguimiento en la plataforma</text>
+
+  <!-- Métricas -->
+  <rect class="caja" x="630" y="510" width="140" height="55" rx="6"/>
+  <text class="t b" x="700" y="533">Métricas</text>
+  <text class="t s" x="700" y="551">para el administrador</text>
+  <path class="l" d="M700,417 V506"/>
+</svg>

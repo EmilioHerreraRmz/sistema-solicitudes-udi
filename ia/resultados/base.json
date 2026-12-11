@@ -1,0 +1,115 @@
+{
+  "prueba": {
+    "exactitud": 0.9921,
+    "f1_macro": 0.9924,
+    "por_clase": {
+      "correo": {
+        "precision": 0.9696969696969697,
+        "recall": 1.0,
+        "f1-score": 0.9846153846153847,
+        "support": 32.0
+      },
+      "laptop": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 31.0
+      },
+      "soporte": {
+        "precision": 1.0,
+        "recall": 0.9705882352941176,
+        "f1-score": 0.9850746268656716,
+        "support": 34.0
+      },
+      "fuera_alcance": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 30.0
+      },
+      "accuracy": 0.9921259842519685,
+      "macro avg": {
+        "precision": 0.9924242424242424,
+        "recall": 0.9926470588235294,
+        "f1-score": 0.992422502870264,
+        "support": 127.0
+      },
+      "weighted avg": {
+        "precision": 0.9923645907897877,
+        "recall": 0.9921259842519685,
+        "f1-score": 0.992127792292324,
+        "support": 127.0
+      }
+    },
+    "matriz_confusion": [
+      [
+        32,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        31,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        33,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        30
+      ]
+    ]
+  },
+  "entrevista": {
+    "exactitud": 1.0,
+    "frases": [
+      {
+        "texto": "No puedo entrar a mi correo",
+        "real": "correo",
+        "predicha": "correo"
+      },
+      {
+        "texto": "Se me olvidó mi contraseña",
+        "real": "correo",
+        "predicha": "correo"
+      },
+      {
+        "texto": "Necesito una compu para mi clase de las 3",
+        "real": "laptop",
+        "predicha": "laptop"
+      },
+      {
+        "texto": "No me conecta la red del laboratorio",
+        "real": "soporte",
+        "predicha": "soporte"
+      },
+      {
+        "texto": "El WiFi no agarra",
+        "real": "soporte",
+        "predicha": "soporte"
+      },
+      {
+        "texto": "La lap no prende",
+        "real": "soporte",
+        "predicha": "soporte"
+      },
+      {
+        "texto": "No abre el software de la materia",
+        "real": "soporte",
+        "predicha": "soporte"
+      }
+    ]
+  },
+  "modelo": "TF-IDF + regresión logística",
+  "segundos_entrenamiento": 0.54,
+  "ms_por_mensaje": 1.12,
+  "frases_entrenamiento": 959
+}

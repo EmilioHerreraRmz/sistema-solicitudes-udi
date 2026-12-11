@@ -1,0 +1,56 @@
+{"texto": "No puedo entrar a mi correo", "entidades": [], "origen": "entrevista"}
+{"texto": "Se me olvidó mi contraseña", "entidades": [{"inicio": 0, "fin": 26, "tipo": "TRAMITE_CONTRASENA"}], "origen": "entrevista"}
+{"texto": "Necesito una compu para mi clase de las 3", "entidades": [{"inicio": 40, "fin": 41, "tipo": "HORA_INICIO"}], "origen": "entrevista"}
+{"texto": "No me conecta la red del laboratorio", "entidades": [{"inicio": 0, "fin": 20, "tipo": "FALLA_RED"}], "origen": "entrevista"}
+{"texto": "El WiFi no agarra", "entidades": [{"inicio": 0, "fin": 17, "tipo": "FALLA_RED"}], "origen": "entrevista"}
+{"texto": "La lap no prende", "entidades": [{"inicio": 7, "fin": 16, "tipo": "FALLA_EQUIPO"}], "origen": "entrevista"}
+{"texto": "No abre el software de la materia", "entidades": [{"inicio": 0, "fin": 19, "tipo": "FALLA_EQUIPO"}], "origen": "entrevista"}
+{"texto": "ocupo maquina pa la practica de las 7", "entidades": [{"inicio": 36, "fin": 37, "tipo": "HORA_INICIO"}], "origen": "manual"}
+{"texto": "lap pal jueves 10 a 12 redes con chavez", "entidades": [{"inicio": 8, "fin": 14, "tipo": "FECHA"}, {"inicio": 15, "fin": 17, "tipo": "HORA_INICIO"}, {"inicio": 20, "fin": 22, "tipo": "HORA_FIN"}, {"inicio": 23, "fin": 28, "tipo": "ASIGNATURA"}, {"inicio": 33, "fin": 39, "tipo": "DOCENTE"}], "origen": "manual"}
+{"texto": "me prestan compu mañana? tengo PLN a las 4 con la dra Salinas", "entidades": [{"inicio": 17, "fin": 23, "tipo": "FECHA"}, {"inicio": 31, "fin": 34, "tipo": "ASIGNATURA"}, {"inicio": 41, "fin": 42, "tipo": "HORA_INICIO"}, {"inicio": 54, "fin": 61, "tipo": "DOCENTE"}], "origen": "manual"}
+{"texto": "necesito laptop el 20 de nov de 13:00 a 15:00", "entidades": [{"inicio": 19, "fin": 28, "tipo": "FECHA"}, {"inicio": 32, "fin": 37, "tipo": "HORA_INICIO"}, {"inicio": 40, "fin": 45, "tipo": "HORA_FIN"}], "origen": "manual"}
+{"texto": "para bases de datos, profe Ortega, el lunes", "entidades": [{"inicio": 5, "fin": 19, "tipo": "ASIGNATURA"}, {"inicio": 27, "fin": 33, "tipo": "DOCENTE"}, {"inicio": 38, "fin": 43, "tipo": "FECHA"}], "origen": "manual"}
+{"texto": "de 8:30 a 10", "entidades": [{"inicio": 3, "fin": 7, "tipo": "HORA_INICIO"}, {"inicio": 10, "fin": 12, "tipo": "HORA_FIN"}], "origen": "manual"}
+{"texto": "hasta las 6 la regreso", "entidades": [{"inicio": 10, "fin": 11, "tipo": "HORA_FIN"}], "origen": "manual"}
+{"texto": "el viernes", "entidades": [{"inicio": 3, "fin": 10, "tipo": "FECHA"}], "origen": "manual"}
+{"texto": "Calculo aplicado", "entidades": [{"inicio": 0, "fin": 16, "tipo": "ASIGNATURA"}], "origen": "manual"}
+{"texto": "con la maestra Itzel Ramos", "entidades": [{"inicio": 15, "fin": 26, "tipo": "DOCENTE"}], "origen": "manual"}
+{"texto": "pasado mañana a las once", "entidades": [{"inicio": 0, "fin": 13, "tipo": "FECHA"}, {"inicio": 20, "fin": 24, "tipo": "HORA_INICIO"}], "origen": "manual"}
+{"texto": "Buen día, solicito un equipo portátil para la sesión de Aprendizaje de Máquina del 3/12, de 9 a 11 h.", "entidades": [{"inicio": 56, "fin": 78, "tipo": "ASIGNATURA"}, {"inicio": 83, "fin": 87, "tipo": "FECHA"}, {"inicio": 92, "fin": 93, "tipo": "HORA_INICIO"}, {"inicio": 96, "fin": 100, "tipo": "HORA_FIN"}], "origen": "manual"}
+{"texto": "hoy en la tarde como a las 5", "entidades": [{"inicio": 0, "fin": 3, "tipo": "FECHA"}, {"inicio": 27, "fin": 28, "tipo": "HORA_INICIO"}], "origen": "manual"}
+{"texto": "una compu pa sistemas distribuidos hoy de 1 a 3", "entidades": [{"inicio": 13, "fin": 34, "tipo": "ASIGNATURA"}, {"inicio": 35, "fin": 38, "tipo": "FECHA"}, {"inicio": 42, "fin": 43, "tipo": "HORA_INICIO"}, {"inicio": 46, "fin": 47, "tipo": "HORA_FIN"}], "origen": "manual"}
+{"texto": "mi clase es con el profe y es mañana", "entidades": [{"inicio": 30, "fin": 36, "tipo": "FECHA"}], "origen": "manual"}
+{"texto": "la de compiladores", "entidades": [{"inicio": 6, "fin": 18, "tipo": "ASIGNATURA"}], "origen": "manual"}
+{"texto": "el martes de 7 a 8:30", "entidades": [{"inicio": 3, "fin": 9, "tipo": "FECHA"}, {"inicio": 13, "fin": 14, "tipo": "HORA_INICIO"}, {"inicio": 17, "fin": 21, "tipo": "HORA_FIN"}], "origen": "manual"}
+{"texto": "la pc 12 del lab 3 no prende", "entidades": [{"inicio": 3, "fin": 8, "tipo": "EQUIPO"}, {"inicio": 13, "fin": 18, "tipo": "UBICACION"}, {"inicio": 19, "fin": 28, "tipo": "FALLA_EQUIPO"}], "origen": "manual"}
+{"texto": "no hay internet en el 2104", "entidades": [{"inicio": 0, "fin": 15, "tipo": "FALLA_RED"}, {"inicio": 22, "fin": 26, "tipo": "UBICACION"}], "origen": "manual"}
+{"texto": "se congela la compu 7 del laboratorio de redes", "entidades": [{"inicio": 0, "fin": 10, "tipo": "FALLA_EQUIPO"}, {"inicio": 14, "fin": 21, "tipo": "EQUIPO"}, {"inicio": 26, "fin": 46, "tipo": "UBICACION"}], "origen": "manual"}
+{"texto": "lab 5 maquina 22", "entidades": [{"inicio": 0, "fin": 5, "tipo": "UBICACION"}, {"inicio": 6, "fin": 16, "tipo": "EQUIPO"}], "origen": "manual"}
+{"texto": "la ip es 10.100.4.25", "entidades": [{"inicio": 9, "fin": 20, "tipo": "EQUIPO"}], "origen": "manual"}
+{"texto": "en la biblioteca el wifi esta lentisimo", "entidades": [{"inicio": 6, "fin": 16, "tipo": "UBICACION"}, {"inicio": 17, "fin": 39, "tipo": "FALLA_RED"}], "origen": "manual"}
+{"texto": "no jala el matlab en la 14", "entidades": [{"inicio": 0, "fin": 17, "tipo": "FALLA_EQUIPO"}, {"inicio": 24, "fin": 26, "tipo": "EQUIPO"}], "origen": "manual"}
+{"texto": "es de red", "entidades": [{"inicio": 6, "fin": 9, "tipo": "FALLA_RED"}], "origen": "manual"}
+{"texto": "es la computadora", "entidades": [{"inicio": 6, "fin": 17, "tipo": "FALLA_EQUIPO"}], "origen": "manual"}
+{"texto": "La lap que me prestaron no prende", "entidades": [{"inicio": 24, "fin": 33, "tipo": "FALLA_EQUIPO"}], "origen": "manual"}
+{"texto": "salon 1105, el proyector no da imagen", "entidades": [{"inicio": 0, "fin": 10, "tipo": "UBICACION"}, {"inicio": 25, "fin": 37, "tipo": "FALLA_EQUIPO"}], "origen": "manual"}
+{"texto": "pantalla azul en la de inventario 45871", "entidades": [{"inicio": 0, "fin": 13, "tipo": "FALLA_EQUIPO"}, {"inicio": 23, "fin": 39, "tipo": "EQUIPO"}], "origen": "manual"}
+{"texto": "edificio 3 tercer piso sin red desde la mañana", "entidades": [{"inicio": 0, "fin": 22, "tipo": "UBICACION"}, {"inicio": 23, "fin": 30, "tipo": "FALLA_RED"}], "origen": "manual"}
+{"texto": "el cable de red del lab 2 no sirve", "entidades": [{"inicio": 0, "fin": 15, "tipo": "FALLA_RED"}, {"inicio": 20, "fin": 25, "tipo": "UBICACION"}], "origen": "manual"}
+{"texto": "La PC-08 del laboratorio de sistemas no reconoce el teclado", "entidades": [{"inicio": 3, "fin": 8, "tipo": "EQUIPO"}, {"inicio": 13, "fin": 36, "tipo": "UBICACION"}, {"inicio": 37, "fin": 59, "tipo": "FALLA_EQUIPO"}], "origen": "manual"}
+{"texto": "no me deja conectarme a la red ESCOM", "entidades": [{"inicio": 0, "fin": 30, "tipo": "FALLA_RED"}], "origen": "manual"}
+{"texto": "me bloquearon el correo", "entidades": [{"inicio": 0, "fin": 13, "tipo": "TRAMITE_BLOQUEO"}], "origen": "manual"}
+{"texto": "no me acuerdo de la contra del institucional", "entidades": [{"inicio": 0, "fin": 26, "tipo": "TRAMITE_CONTRASENA"}], "origen": "manual"}
+{"texto": "soy de nuevo ingreso y no tengo correo", "entidades": [{"inicio": 23, "fin": 38, "tipo": "TRAMITE_NUEVA"}], "origen": "manual"}
+{"texto": "dice cuenta suspendida", "entidades": [{"inicio": 5, "fin": 22, "tipo": "TRAMITE_BLOQUEO"}], "origen": "manual"}
+{"texto": "perdi mi contraseña y el codigo de verificacion no me llega", "entidades": [{"inicio": 0, "fin": 19, "tipo": "TRAMITE_CONTRASENA"}], "origen": "manual"}
+{"texto": "quiero que me den de alta mi cuenta @alumno", "entidades": [{"inicio": 11, "fin": 35, "tipo": "TRAMITE_NUEVA"}], "origen": "manual"}
+{"texto": "bloqueada", "entidades": [{"inicio": 0, "fin": 9, "tipo": "TRAMITE_BLOQUEO"}], "origen": "manual"}
+{"texto": "la nueva", "entidades": [{"inicio": 3, "fin": 8, "tipo": "TRAMITE_NUEVA"}], "origen": "manual"}
+{"texto": "cuando abren inscripciones", "entidades": [], "origen": "manual"}
+{"texto": "necesito una constancia para el viernes", "entidades": [{"inicio": 32, "fin": 39, "tipo": "FECHA"}], "origen": "manual"}
+{"texto": "hola buenas tardes", "entidades": [], "origen": "manual"}
+{"texto": "si", "entidades": [], "origen": "manual"}
+{"texto": "gracias!!", "entidades": [], "origen": "manual"}
+{"texto": "a que hora cierran la udi", "entidades": [], "origen": "manual"}
+{"texto": "no puedo entrar al saes", "entidades": [], "origen": "manual"}
+{"texto": "el profe no ha subido calificaciones", "entidades": [], "origen": "manual"}

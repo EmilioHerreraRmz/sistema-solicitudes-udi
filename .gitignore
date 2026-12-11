@@ -1,0 +1,36 @@
+# --- Secretos y configuración local ---
+.env
+.env.local
+*.env
+!.env.example
+
+# --- Dependencias y entornos ---
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# --- Builds ---
+frontend/dist/
+
+# --- Modelos entrenados (archivos de 100-420 MB; se regeneran con ia/) ---
+ia/modelos/
+backend/modelos/**/*.onnx
+backend/modelos/**/*.bin
+backend/modelos/**/*.safetensors
+
+# --- Archivos subidos por usuarios (evidencias) ---
+backend/almacen/
+
+# --- Entrega académica: PDFs, disco y documento (solo se publican las figuras) ---
+/*.pdf
+disco/
+documento/*
+!documento/figuras/
+
+# --- Sistema ---
+.DS_Store
+Thumbs.db
+desktop.ini

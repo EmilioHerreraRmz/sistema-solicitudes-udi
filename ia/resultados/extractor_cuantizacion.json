@@ -1,0 +1,34 @@
+{
+  "adoptado": "int8",
+  "diferencias_con_pytorch": 0,
+  "fp32": {
+    "prueba": {
+      "precision": 0.9005,
+      "exhaustividad": 0.9223,
+      "f1": 0.9113,
+      "ms_mediana": 124.38
+    },
+    "dificil": {
+      "precision": 0.68,
+      "exhaustividad": 0.8095,
+      "f1": 0.7391,
+      "ms_mediana": 80.96
+    }
+  },
+  "int8": {
+    "prueba": {
+      "precision": 0.9089,
+      "exhaustividad": 0.9136,
+      "f1": 0.9113,
+      "ms_mediana": 73.06
+    },
+    "dificil": {
+      "precision": 0.697,
+      "exhaustividad": 0.8214,
+      "f1": 0.7541,
+      "ms_mediana": 31.61
+    }
+  },
+  "fp32_mb": 437.4,
+  "adoptado_mb": 110.1
+}
