@@ -8,7 +8,9 @@ Plataforma web en la que alumnos y docentes describen su problema **en lenguaje 
 
 > **In English:** A full-stack help-desk system for a university IT unit. Students describe their problem in plain Spanish to a chat assistant, which identifies the service, asks only for missing data, validates attachments and creates a structured ticket. Built with FastAPI, PostgreSQL and React/TypeScript. Uses Gemini for language understanding, plus two fine-tuned BETO (Spanish BERT) models exported to ONNX/int8 for intent classification and entity extraction, which act as a second opinion and as an offline fallback. Includes 154 automated backend tests.
 
-![Asistente conversacional](documento/figuras/capturas/cap_asistente_inicio.png)
+![Demostración: la alumna describe en una frase lo que necesita, el asistente extrae los datos, pide la credencial y registra la solicitud](documento/figuras/demo_asistente.gif)
+
+<sub>Una sola frase basta: el asistente identifica el servicio, extrae asignatura, docente, fecha y horario, pide la credencial y registra la solicitud. (Datos y credencial ficticios.)</sub>
 
 ## Servicios cubiertos (prueba de concepto)
 
