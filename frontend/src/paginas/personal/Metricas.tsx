@@ -21,7 +21,9 @@ export default function Metricas() {
   const { usuario } = useSesion()
   const [dias, setDias] = useState<(typeof PERIODOS)[number]>(30)
   const [datos, setDatos] = useState<DatosMetricas | null>(null)
-  const [cargando, setCargando] = useState(false)
+  // Periodo de la última respuesta recibida: mientras no coincida con el elegido, se está cargando
+  const [diasCargados, setDiasCargados] = useState<number | null>(null)
+  const cargando = diasCargados !== dias
   const [error, setError] = useState('')
   const [verTabla, setVerTabla] = useState(false)
 
@@ -29,11 +31,10 @@ export default function Metricas() {
     const hasta = new Date()
     const desde = new Date(hasta.getTime() - (dias - 1) * 86_400_000)
     let vigente = true
-    setCargando(true)
     api.get<DatosMetricas>(`/metricas?desde=${isoLocal(desde)}&hasta=${isoLocal(hasta)}`)
       .then((m) => { if (vigente) { setDatos(m); setError('') } })
       .catch((e) => vigente && setError(e.message))
-      .finally(() => vigente && setCargando(false))
+      .finally(() => vigente && setDiasCargados(dias))
     return () => { vigente = false }
   }, [dias])
 

@@ -39,17 +39,17 @@ export default function Asistente() {
     api.get<TicketResumen[]>('/tickets/mios').then((t) => setActivas(t.filter((x) => esAbierto(x.estado)))).catch(() => {})
   }, [])
 
-  const nueva = useCallback(async () => {
-    try {
-      const c = await api.post<Conversacion>('/conversaciones')
-      localStorage.setItem(CLAVE_CONVERSACION, String(c.id))
-      setError('')
-      setConv(c)
-      setTexto('')
-      entrada.current?.focus()
-    } catch (err) {
-      setError(err instanceof ErrorApi ? err.message : 'No se pudo iniciar la conversación')
-    }
+  // El estado se actualiza solo al llegar la respuesta, así que puede llamarse desde un efecto
+  const nueva = useCallback(() => {
+    api.post<Conversacion>('/conversaciones')
+      .then((c) => {
+        localStorage.setItem(CLAVE_CONVERSACION, String(c.id))
+        setError('')
+        setConv(c)
+        setTexto('')
+        entrada.current?.focus()
+      })
+      .catch((err) => setError(err instanceof ErrorApi ? err.message : 'No se pudo iniciar la conversación'))
   }, [])
 
   // Retoma la conversación guardada o abre una nueva

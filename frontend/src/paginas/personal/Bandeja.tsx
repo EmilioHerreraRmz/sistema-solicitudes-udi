@@ -32,25 +32,28 @@ export default function Bandeja() {
   const [error, setError] = useState('')
   const [actualizando, setActualizando] = useState(false)
 
-  const cargar = useCallback(async () => {
-    setActualizando(true)
+  // El estado se actualiza solo al llegar la respuesta, así que puede llamarse desde un efecto
+  const cargar = useCallback(() => {
     const params = new URLSearchParams()
     if (servicio) params.set('servicio', servicio)
     if (area) params.set('area', area)
-    try {
-      const [t, m] = await Promise.all([
-        api.get<TicketResumen[]>(`/tickets?${params}`),
-        api.get<Metricas>('/metricas'),
-      ])
-      setTickets(t)
-      setMetricas(m)
-      setError('')
-    } catch (e) {
-      setError(e instanceof Error ? e.message : 'No se pudo cargar la bandeja')
-    } finally {
-      setActualizando(false)
-    }
+    return Promise.all([
+      api.get<TicketResumen[]>(`/tickets?${params}`),
+      api.get<Metricas>('/metricas'),
+    ])
+      .then(([t, m]) => {
+        setTickets(t)
+        setMetricas(m)
+        setError('')
+      })
+      .catch((e) => setError(e instanceof Error ? e.message : 'No se pudo cargar la bandeja'))
   }, [servicio, area])
+
+  // Botón «Actualizar»: muestra el ícono girando mientras llega la respuesta
+  const actualizar = () => {
+    setActualizando(true)
+    void cargar().finally(() => setActualizando(false))
+  }
 
   useEffect(() => {
     void cargar()
@@ -82,7 +85,7 @@ export default function Bandeja() {
           <h1 className="text-xl font-bold text-escom-700">Panel de operaciones</h1>
           <p className="text-sm text-slate-500">{esAdmin ? 'Todas las áreas' : `Área: ${areasUsuario}`} · últimos 30 días</p>
         </div>
-        <button onClick={() => void cargar()} className="flex items-center gap-1.5 text-xs text-slate-500 hover:text-escom-700">
+        <button onClick={actualizar} className="flex items-center gap-1.5 text-xs text-slate-500 hover:text-escom-700">
           <RefreshCw className={`size-3.5 ${actualizando ? 'animate-spin' : ''}`} /> Actualizar
         </button>
       </div>
