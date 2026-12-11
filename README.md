@@ -4,6 +4,8 @@ Trabajo Terminal **27-1-0015** — Escuela Superior de Cómputo, IPN.
 
 Plataforma web en la que alumnos y docentes describen su problema **en lenguaje natural** a un asistente conversacional. El asistente identifica el servicio que necesitan, pide solo los datos que faltan, valida las evidencias y genera un **ticket estructurado** que el personal de la Unidad de Informática atiende desde un tablero.
 
+> **In English:** A full-stack help-desk system for a university IT unit. Students describe their problem in plain Spanish to a chat assistant, which identifies the service, asks only for missing data, validates attachments and creates a structured ticket. Built with FastAPI, PostgreSQL and React/TypeScript. Uses Gemini for language understanding, plus two fine-tuned BETO (Spanish BERT) models exported to ONNX/int8 for intent classification and entity extraction, which act as a second opinion and as an offline fallback. Includes 154 automated backend tests.
+
 ![Asistente conversacional](documento/figuras/capturas/cap_asistente_inicio.png)
 
 ## Servicios cubiertos (prueba de concepto)
@@ -35,7 +37,16 @@ Sobre un conjunto de prueba difícil (frases cortas, con jerga y ambiguas):
 | BETO (int8, ONNX) | 86.8 % | ~6 ms |
 | Gemini | 94.7 % | ~750 ms |
 
-Detalles, calibración y la comparación del extractor en [`ia/`](ia/README.md).
+El extractor de datos BETO alcanza un F1 de 0.979 en la prueba general, frente a 0.845 de las reglas escritas a mano y 0.896 de Gemini. Detalles, calibración y la comparación completa en [`ia/`](ia/README.md).
+
+## Decisiones técnicas
+
+- **Gemini como intérprete principal, BETO como respaldo.** BETO no supera a Gemini en exactitud, pero responde en milisegundos y sin internet. Si Gemini no está disponible (cuota agotada, caída o sin conexión), el asistente sigue funcionando en un modo básico con los modelos propios.
+- **Desconfiar de la confianza del modelo.** En la prueba difícil, BETO acierta el 86.8 % de las veces, pero reporta una confianza media del 99.3 %. Por eso solo se usa como segunda opinión: si contradice a Gemini con confianza alta, el asistente pregunta al usuario en lugar de adivinar.
+- **Cuantización a int8.** El clasificador pasa de 440 MB a 111 MB y su latencia baja a la mitad (de 11 a 6 ms) sin perder exactitud, lo que permite correrlo en CPU dentro del mismo servidor de la API.
+- **Privacidad ante el modelo externo.** Antes de cada llamada a Gemini, los correos, boletas, teléfonos y nombres se sustituyen por marcadores (`[correo 1]`) y se restituyen al recibir la respuesta; esos datos no salen del servidor.
+- **Datos de entrenamiento sintéticos con prueba realista.** El conjunto de entrenamiento se generó con Gemini, por lo que la prueba sintética no distingue entre modelos (todos ~99 %). Para compararlos de verdad se escribió a mano un conjunto difícil, con jerga, frases cortas y casos ambiguos.
+- **Pruebas automatizadas.** 154 pruebas de la API con pytest corren contra PostgreSQL real dentro de una transacción que se revierte, así que no dejan datos.
 
 ## Funcionalidades
 
@@ -53,7 +64,7 @@ Detalles, calibración y la comparación del extractor en [`ia/`](ia/README.md).
 
 | Carpeta | Contenido |
 | --- | --- |
-| [`backend/`](backend/README.md) | API FastAPI, reglas de negocio, integración con Gemini y modelos ONNX, pruebas con pytest |
+| [`backend/`](backend/README.md) | API FastAPI, reglas de negocio, integración con Gemini y modelos ONNX, 154 pruebas con pytest |
 | [`frontend/`](frontend/README.md) | Aplicación React |
 | [`ia/`](ia/README.md) | Generación de datos, entrenamiento y evaluación de los modelos BETO |
 | `db/` | Esquema, catálogos y datos de prueba de PostgreSQL |

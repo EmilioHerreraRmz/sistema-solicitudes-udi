@@ -44,10 +44,11 @@ Entornos (desde esta carpeta):
 - `prueba_dificil.csv`: 38 frases escritas a mano, cortas, con jerga y ambiguas.
 
 La prueba sintética no distingue entre modelos (todos ~99 %) porque comparte
-generador con el entrenamiento. La prueba difícil sí. **Pendiente:** un
-conjunto de frases reales (encuesta a alumnos o histórico de correos de la UDI)
-para la evaluación final de RNF-06; al tenerlo, se agrega como `origen=encuesta`,
-se repiten los pasos 2 a 7 y se comparan los resultados.
+generador con el entrenamiento. La prueba difícil sí.
+
+**Trabajo futuro:** evaluar con frases reales de usuarios (por ejemplo, una
+encuesta a alumnos o el histórico de correos de la UDI). Basta con agregarlas
+con `origen=encuesta` y repetir los pasos 2 a 7 para comparar los resultados.
 
 ## Resultados actuales
 

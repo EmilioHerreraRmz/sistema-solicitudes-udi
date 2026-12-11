@@ -34,3 +34,7 @@ documento/*
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# --- Notas internas y duplicados ---
+CONTEXT.md
+/mockups/
